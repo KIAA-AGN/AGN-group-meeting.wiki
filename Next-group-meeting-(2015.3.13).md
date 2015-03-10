@@ -8,6 +8,6 @@ Content:
 
 For example:
 
-* Qian Yang: Suzy F. Jones et al. 2015. ArXiv:1503.02561 [Submillimetre observations of WISE/radio-selected AGN and their environments](http://arxiv.org/pdf/1503.02561v1.pdf)
+Qian Yang: Suzy F. Jones et al. 2015. ArXiv:1503.02561 [Submillimetre observations of WISE/radio-selected AGN and their environments](http://arxiv.org/pdf/1503.02561v1.pdf)
 
 3. Project progress discussion if you want.
