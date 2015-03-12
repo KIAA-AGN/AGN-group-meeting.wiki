@@ -8,6 +8,6 @@ Content:
 
    For example:
    
-   Qian Yang: ArXiv:1503.02561; Suzy F. Jones et al. 2015. [Submillimetre observations of WISE/radio-selected AGN and their environments](http://arxiv.org/pdf/1503.02561v1.pdf)
+   Qian Yang: arXiv:1503.03076; C. J. Grier et al. 2015. [The Sloan Digital Sky Survey Reverberation Mapping Project: Rapid CIV Broad Absorption Line Variability](http://arxiv.org/pdf/1503.03076)
 
 3. Project progress discussion if you want.
