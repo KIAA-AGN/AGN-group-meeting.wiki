@@ -1,6 +1,6 @@
 Program progress/ArXiv paper:
 
-* Wang Shu: [Looking below the floor: constraints on the AGN radio luminosity functions at low power](http://arxiv.org/pdf/1503.01259.pdf)
+* Wang Shu: [The first ultraviolet quasar stacked spectrum at z=2.4 from WFC3](http://arxiv.org/pdf/1503.02075.pdf)
 
 * Qiong Li: I'll give a report about WLQs, especially selection criteria for samples. References:   
 1.[Optically Identified BL Lacertae Objects from the Sloan Digital Sky Survey](http://iopscience.iop.org/1538-3881/129/6/2542/)    
