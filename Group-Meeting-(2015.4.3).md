@@ -1,5 +1,7 @@
 Program progress/ArXiv paper:
 
+* Shangguan: sorry I am late. I shall report my work this week.
+
 * Wang Shu: I'll report "[The first ultraviolet quasar stacked spectrum at z=2.4 from WFC3](http://arxiv.org/pdf/1503.02075.pdf)"
 
 * Qiong Li: I'll give a report about WLQs, especially selection criteria for samples. References:   
