@@ -1,3 +1,3 @@
-PrYogram progress/ArXiv paper:
+Program progress/ArXiv paper:
 
 Yali: Recent work
