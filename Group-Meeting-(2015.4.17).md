@@ -1,0 +1,1 @@
+Yali Shao: talk about the thesis proposal(you are welcome to give me suggestions and ask me questions)
