@@ -1,1 +1,2 @@
 Project progress or ArXiv papers:
+* Qian Yang [arXiv:1505.07669](http://arxiv.org/pdf/1505.07669.pdf) Imaging the cold molecular gas in SDSS J1148 + 5251 at z = 6.4
