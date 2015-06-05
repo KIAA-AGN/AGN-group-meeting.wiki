@@ -3,4 +3,4 @@ Project progress or ArXiv papers:
 
 * Yulin Zhao: [Arxiv:1505.07419] (http://arxiv.org/abs/1505.07419)   Chiaberge et al.2015 -- Radio Loud AGNs are Mergers
 
-* Wang Shu：[arxiv::1505.06733v1](http://arxiv.org/abs/1505.06733v1) Active galactic nuclei flicker: an observational estimate of the duration of black hole growth phases of ~1e5 years Kevin Schawinski et al.2015
+* Wang Shu：[arxiv:1505.06733v1](http://arxiv.org/abs/1505.06733v1) Active galactic nuclei flicker: an observational estimate of the duration of black hole growth phases of ~1e5 years Kevin Schawinski et al.2015
