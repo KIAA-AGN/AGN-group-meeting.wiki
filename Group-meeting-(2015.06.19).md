@@ -8,3 +8,5 @@ Qian: [ArXiv:1410.7397](http://arxiv.org/pdf/1410.7397v1.pdf) WISE photometry fo
 Shangguan: I talk about my work on binary AGNs.
 
 Yali: [ALMA and Herschel reveal that AGN and main-sequence galaxies have different star formation rate distributions](http://arxiv.org/abs/1506.05459)
+
+Yulin: [The Star Formation and AGN luminosity relation: Predictions from a semi-analytical model](http://arxiv.org/pdf/1505.07245.pdf)
