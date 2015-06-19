@@ -6,3 +6,5 @@ Rui: ArXiv paper --
 Qian: [ArXiv:1410.7397](http://arxiv.org/pdf/1410.7397v1.pdf) WISE photometry for 400 million SDSS sources
 
 Shangguan: I talk about my work on binary AGNs.
+
+Yali: [ALMA and Herschel reveal that AGN and main-sequence galaxies have different star formation rate distributions](http://arxiv.org/abs/1506.05459)
