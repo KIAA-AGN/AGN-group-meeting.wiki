@@ -4,4 +4,3 @@ Shangguan: [The Starburst-AGN connection: quenching the fire and feeding the bea
 
 Wujin:[Multiple AGN in the crowded field of the compact group SDSSJ0959+1259](http://arxiv.org/abs/1507.04517)
 
-DongXiaoyi:[Multiple AGN in the crowded field of the compact group SDSSJ0959+1259](http://arxiv.org/abs/1507.04517)
