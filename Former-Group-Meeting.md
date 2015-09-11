@@ -1,5 +1,4 @@
-
-20150911:
+# 20150911
 
 Rui:[SPECTROSCOPIC STUDIES OF AN ULTRALUMINOUS SUPERSOFT X-RAY SOURCE IN M81](http://arxiv.org/abs/1508.07651)
 
@@ -8,4 +7,182 @@ Yali: [Cold Dust Emission from X-ray AGN in the SCUBA-2 Cosmology Legacy Survey:
 Shangguan: [A Large Systematic Search for Close Supermassive Binary and Rapidly Recoiling Black Holes - II. Continued Spectroscopic Monitoring and Optical Flux Variability](http://arxiv.org/abs/1509.02575)
 
 ***
+# 20150904
 
+Jiayi: I will introduce my recent work, which is some simulation tests on the spectral decomposition technique I previously used.
+
+Shu Wang:[Arxiv:1508.01033](http://arxiv.org/abs/1508.01033):The link between accretion mode and environment in radio-loud active galaxies
+
+Rui:[SPECTROSCOPIC STUDIES OF AN ULTRALUMINOUS SUPERSOFT X-RAY SOURCE IN M81](http://arxiv.org/abs/1508.07651)
+
+***
+# 20150814
+
+Xiaoyi Dong: [Star formation properties of sub-mJy radio sources](http://arxiv.org/abs/1508.01905v1) 
+
+Yulin Zhao : Progress report
+
+***
+# 20150807
+
+Yulin: [An evolutionary missing link? A modest-mass early-type galaxy hosting an over-sized nuclear black hole](http://arxiv.org/pdf/1508.00698.pdf)
+
+
+Yali: [Dissecting the complex environment of a distant quasar with MUSE](http://arxiv.org/abs/1507.07919v1)
+
+
+Jiayi: [A rise in the ionizing photons in star-forming galaxies over the past 5 billion years](http://arxiv.org/abs/1507.07932)
+
+***
+# 20150731
+
+Shangguan: [A systematic search for close supermassive black hole binaries in the Catalina Real-Time Transient Survey](http://arxiv.org/abs/1507.07603)
+
+QianYang: Bayesian High-Redshift Quasar Classification from Optical and Mid-IR Photometry (Gordon T. Richards et al.) [Arxiv: 1507.07788](http://arxiv.org/pdf/1507.07788.pdf)
+
+***
+# 20150724
+
+Shangguan: [The Starburst-AGN connection: quenching the fire and feeding the beast](http://arxiv.org/abs/1507.05983) (This paper looks very coarse, but its topic is interesting! Hope not to be a bad choice...)
+
+Wujin:[Multiple AGN in the crowded field of the compact group SDSSJ0959+1259](http://arxiv.org/abs/1507.04517)
+
+***
+# 20150710
+
+Wujin: [First discoveries of z~6 quasars with the Kilo Degree Survey and VISTA Kilo-Degree Infrared Galaxy survey(arxiv:1507.00726)](http://arxiv.org/abs/1507.00726)
+
+Rui:[The naked nuclei of LINERs](http://arxiv.org/abs/1507.00164)
+
+Yali: [The over-massive black hole in NGC 1277: New constraints from molecular gas kinematics](http://arxiv.org/abs/1507.02292v1)
+
+***
+# 20150703
+
+Yali: talk about paper -- [Cosmic star formation history and AGN evolution near and far: from AKARI to SPICA](http://arxiv.org/abs/1506.08820)
+
+Wang Shu: talk about [arXiv:1506.07173v1](http://arxiv.org/abs/1506.07173v1): The Brightest Ly Emitter: Pop III or Black Hole?
+
+Yulin: [BALDASSARE_2015_A ~50,000 solar mass black hole in the nucleus of RGG 118](http://arxiv.org/abs/1506.07531v1)
+
+***
+# 20150626
+
+Rui: [ArXiv paper: Supermassive Black Holes with High Accretion Rates in Active Galactic Nuclei. IV. Hβ Time Lags and Implications for Super-Eddington Accretion](http://arxiv.org/abs/1504.01844)
+
+Shangguan: I shall talk about the progress of last week.
+
+Qian: Recent work.
+
+***
+# 20150619
+
+Rui: ArXiv paper -- 
+[The dust sublimation radius as an outer envelope to the bulk of the narrow Fe Kalpha line emission in Type 1 AGN](http://arxiv.org/abs/1502.02661v2)
+
+Qian: [ArXiv:1410.7397](http://arxiv.org/pdf/1410.7397v1.pdf) WISE photometry for 400 million SDSS sources
+
+Shangguan: I talk about my work on binary AGNs.
+
+Yali: [ALMA and Herschel reveal that AGN and main-sequence galaxies have different star formation rate distributions](http://arxiv.org/abs/1506.05459)
+
+Yulin: [The Star Formation and AGN luminosity relation: Predictions from a semi-analytical model](http://arxiv.org/pdf/1505.07245.pdf)
+
+***
+# 20150605
+
+Shangguan: [Formation of S0 galaxies through mergers: Explaining angular momentum and concentration change from spirals to S0s](http://arxiv.org/abs/1506.00640)
+
+Yali Shao: [ALMA detection of a disc-dominated [C II] emission line at z=4.6 in the luminous QSO J1554+1937](http://arxiv.org/abs/1505.05262v1)
+
+Jin Wu: [Z>~7 galaxies with red Spitzer/IRAC [3.6]-[4.5] colors in the full CANDELS data set: the brightest-known galaxies at Z~7-9 and a probable spectroscopic confirmation at Z=7.48](http://arxiv.org/abs/1506.00854)
+
+Xiaoyi Dong: [Hyper-luminous Dust Obscured Galaxies discovered by the Hyper Suprime-Cam on Subaru and WISE](http://arxiv.org/pdf/1506.00320v1.pdf)
+
+***
+# 20150529
+
+* Qian Yang [arXiv:1505.07669](http://arxiv.org/pdf/1505.07669.pdf) Imaging the cold molecular gas in SDSS J1148 + 5251 at z = 6.4
+
+* Yulin Zhao: [Arxiv:1505.07419] (http://arxiv.org/abs/1505.07419)   Chiaberge et al.2015 -- Radio Loud AGNs are Mergers
+
+* Wang Shu：[arxiv:1505.06733v1](http://arxiv.org/abs/1505.06733v1) Active galactic nuclei flicker: an observational estimate of the duration of black hole growth phases of ~1e5 years Kevin Schawinski et al.2015
+
+***
+# 20150522
+
+Yali Shao: [Star formation and the interstellar medium in z>6 UV-luminous Lyman-break galaxies](http://arxiv.org/abs/1504.05875v1)
+
+Jin Wu: [Galaxy formation at z > 3 revealed by narrow-band selected [OIII] emission line galaxies](http://arxiv.org/abs/1505.02410)
+
+***
+# 20150515
+
+* Wang Shu: [Arxiv:1505.01153v1: The most obscured AGN in the COSMOS field](http://arxiv.org/pdf/1505.01153v1.pdf)
+* Yang Qian: [Liu et al. 2001: ACTIVE GALACTIC NUCLEUS PAIRS FROM THE SLOAN DIGITAL SKY SURVEY. I. THE FREQUENCY ON ∼5–100 kpc SCALES](http://iopscience.iop.org/0004-637X/737/2/101/)
+* Qiong Li: I'll give a report about SED of radio-quite weak emission line QSOs and radio-quite BL Lacs. It's the follow-up of this paper:
+ MNRAS 448, 1463–1470 (2015)[Intranight Optical Variability of Radio-Quiet Weak Emission Line Quasars-III](http://mnras.oxfordjournals.org/content/448/2/1463.full.pdf)  
+
+* Yulin Zhao: [ Correlation between Galaxy Mergers and Luminous Active Galactic Nuclei](http://adsabs.harvard.edu/abs/2015ApJ...804...34H)
+
+***
+# 20150424
+
+Yali Shao: talk about the thesis proposal(you are welcome to give me suggestions and ask me questions)
+
+Jin Wu:[arxiv:1504.01127](http://arxiv.org/abs/1504.01127) Comparing narrow and broad-line AGNs, in a new diagnostic diagram for emission-line galaxies based on WISE data
+
+***
+# 20150417
+
+* Shangguan: two related papers. [arXiv: 1504.02787](http://cn.arxiv.org/abs/1504.02787): Double tidal disruptions in galactic nuclei & [arXiv: 1503.04870](http://cn.arxiv.org/abs/1503.04870): A tidal disruption flare in a massive galaxy? Implications for the fuelling mechanisms of nuclear black holes
+* WangShu [arxiv paper: 1504.03427](http://arxiv.org/pdf/1504.03427.pdf):Bias in CIV-based quasar black hole mass scaling relationships from reverberation mapped samples
+* Qian Yang [Arxiv:1504.03264] (http://arxiv.org/pdf/1504.03264.pdf) DES J0454−4448: Discovery of the First Luminous z >= 6 Quasar from the Dark Energy Survey, [Arxiv:1504.03857](http://arxiv.org/pdf/1504.03857.pdf) Automated physical classification in the SDSS DR10. A catalogue of candidate Quasars.
+* Qiong Li: MNRAS 448, 1463–1470 (2015)[Intranight Optical Variability of Radio-Quiet Weak Emission Line Quasars-III](http://mnras.oxfordjournals.org/content/448/2/1463.full.pdf)            
+References:   
+1.[Intranight Optical Variability of Radio-Quiet Weak Emission Line Quasars](http://mnras.oxfordjournals.org/content/430/2/1302.full.pdf)           
+2.[Intranight Optical Variability of Radio-Quiet Weak Emission Line Quasars-II](http://mnras.oxfordjournals.org/content/441/1/726.full.pdf)     
+
+***
+# 20150410
+
+* Yali: Recent work
+* WuJin: [arxiv: 1504.01104](http://arxiv.org/abs/1504.01104)
+Obscuration in AGNs: near-infrared luminosity relations and dust colors
+* Xiaoyi Dong: [Coronal-line Forest AGN: the best view of the inner edge of the AGN torus?](http://mnras.oxfordjournals.org/cgi/doi/10.1093/mnras/stv113),[Intermediate Inclinations of Type 2 Coronal-Line Forest AGN](http://xxx.tau.ac.il/abs/1504.01663)
+
+***
+# 20150403
+
+* Shangguan: sorry I am late. I shall report my work this week.
+
+* Wang Shu: I'll report "[The first ultraviolet quasar stacked spectrum at z=2.4 from WFC3](http://arxiv.org/pdf/1503.02075.pdf)"
+
+* Qiong Li: I'll give a report about WLQs, especially selection criteria for samples. References:   
+1.[Optically Identified BL Lacertae Objects from the Sloan Digital Sky Survey](http://iopscience.iop.org/1538-3881/129/6/2542/)    
+2.[High-redshift SDSS Quasars with Weak Emission Lines](http://iopscience.iop.org/0004-637X/699/1/782/)     
+3.[Optically Selected BL Lacertae Candidates from the Sloan Digital Sky Survey Data Release Seven](http://iopscience.iop.org/1538-3881/139/2/390/)
+
+* Qian Yang: [arXiv:1504.00058](http://arxiv.org/pdf/1504.00058.pdf) Rest-frame Optical Spectra and Black Hole Masses of 3<z<6 Quasars 
+
+***
+# 20150327
+
+* Jin Wu:[arxiv:1503.04214](http://arxiv.org/abs/1503.04214) Constraining the radio-loud fraction of quasars at z>5.5
+
+* Yali Shao:[arXiv:1503.02561v1](http://arxiv.org/abs/1503.02561v1) Submillimetre observations of WISE/radio-selected AGN and their environments
+
+* Yulin Zhao: [COOLING, AGN FEEDBACK AND STAR FORMATION IN SIMULATED COOL-CORE GALAXY CLUSTERS](http://arxiv.org/pdf/1503.02660v1.pdf)
+
+* Xiaoyi Dong: [arXiv:1503.06792v1](http://arxiv.org/pdf/1503.06792v1.pdf) On the Cosmic Evolution of Fe/Mg in QSO Absorption Line Systems
+
+***
+# 20150313
+
+1. A brief introduction of yourself and your research.
+
+2. Project progress discussion or Paper discussion:
+   
+   Shangguan: [arXiv:1503.02083](http://cn.arxiv.org/abs/1503.02083): A Periodically Varying Luminous Quasar at z=2 from the Pan-STARRS1 Medium Deep Survey: A Candidate Supermassive Black Hole Binary in the Gravitational Wave-Driven Regime
+
+   Qian Yang: [arXiv:1503.03076](http://arxiv.org/pdf/1503.03076); C. J. Grier et al. 2015. The Sloan Digital Sky Survey Reverberation Mapping Project: Rapid CIV Broad Absorption Line Variability
