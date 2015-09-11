@@ -8,4 +8,4 @@ The incoming group meeting is on Sep. 18, 2015. The paper to be discussed are:
 
 *
 
-The records of former group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Former-Group-Meeting)
+The records of former group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Former-Group-Meeting)
