@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Sep. 18, 2015. The schedule of the meeting is:
 
-*
+* Yulin: [Are Compton-Thick AGN the Missing Link Between Mergers and Black Hole Growth?](http://arxiv.org/abs/1509.03629#)
 
 *
 
