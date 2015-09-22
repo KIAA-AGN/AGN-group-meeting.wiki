@@ -1,6 +1,6 @@
 Welcome to the AGN-group-meeting wiki!
 
-The incoming group meeting is on Sep. 25, 2015. The schedule of the meeting is:
+The incoming group meeting is on Oct. 9, 2015. The schedule of the meeting is:
 
 * Yali: [The X-Ray to Mid-Infrared Relation of AGN at High Luminosity](http://arxiv.org/abs/1506.00162v1)
 
