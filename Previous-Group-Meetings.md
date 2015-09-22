@@ -1,4 +1,13 @@
 ***
+# 20150922
+
+Yulin: [Are Compton-Thick AGN the Missing Link Between Mergers and Black Hole Growth?](http://arxiv.org/abs/1509.03629#)
+
+Qiong: [The Origin of Double-Peaked Narrow Lines in Active Galactic Nuclei I: Very Large Array Detections of Dual AGNs and AGN Outflows](http://arxiv.org/abs/1509.04291)
+
+Jin: [Quasar Classification Using Color and Variability](http://arxiv.org/abs/1508.04121)
+
+***
 # 20150911
 
 Rui:[SPECTROSCOPIC STUDIES OF AN ULTRALUMINOUS SUPERSOFT X-RAY SOURCE IN M81](http://arxiv.org/abs/1508.07651)
