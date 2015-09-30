@@ -4,7 +4,7 @@ The incoming group meeting is on Oct. 2, 2015. The schedule of the meeting is:
 
 * Yulin: [Low redshift quasars in the SDSS Stripe 82. Host galaxy colors and close environment](http://arxiv.org/abs/1509.07605)
 
-* 
+* Luis: [A Herschel Study of 24 micron-Selected AGNs and Their Host Galaxies](http://arxiv.org/abs/1508.02459) and [The Relation between Luminous AGNs and Star Formation in Their Host Galaxies](http://arxiv.org/abs/1508.02453)
 
 * 
 
