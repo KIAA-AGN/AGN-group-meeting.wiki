@@ -1,4 +1,12 @@
 ***
+# 20151009
+
+* Yali: [The X-Ray to Mid-Infrared Relation of AGN at High Luminosity](http://arxiv.org/abs/1506.00162v1)
+* Jin: [Pan-STARRS1 variability of XMM-COSMOS AGN. I. Impact on photometric redshifts](http://arxiv.org/abs/1510.01739)
+* Jiayi: [A Systematic Search for Changing-Look Quasars in SDSS](http://arxiv.org/abs/1509.08393)
+* Luis: [Quasar Host Environments: The view from Planck](http://arxiv
+
+***
 # 20151002
 
 * Yulin: [Low redshift quasars in the SDSS Stripe 82. Host galaxy colors and close environment](http://arxiv.org/abs/1509.07605)
