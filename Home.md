@@ -5,7 +5,7 @@ The incoming group meeting is on Oct. 16, 2015. The schedule of the meeting is:
 CAS meeting talk practice sign up:
 
 * Shangguan: An HST imaging study of kpc-scale binary AGNs
-* 
+* Yulin: Evolutionary Link between Type 1 and Type 2 Quasars 
 * 
 * 
 
