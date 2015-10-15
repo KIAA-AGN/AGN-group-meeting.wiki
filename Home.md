@@ -6,7 +6,7 @@ CAS meeting talk practice sign up:
 
 * Shangguan: An HST imaging study of kpc-scale binary AGNs
 * Yulin: Evolutionary Link between Type 1 and Type 2 Quasars 
-* 
+* Rui: A Chandra Archive Survey of Nearby AGNs
 * 
 
 
