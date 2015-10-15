@@ -7,7 +7,7 @@ CAS meeting talk practice sign up:
 * Shangguan: An HST imaging study of kpc-scale binary AGNs
 * Yulin: Evolutionary Link between Type 1 and Type 2 Quasars 
 * Rui: A Chandra Archive Survey of Nearby AGNs
-* Hua: How to Measure a Bulge?
+* Hua: How to Measure a Bulge
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Group-Meetings)
