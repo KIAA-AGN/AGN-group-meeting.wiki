@@ -1,4 +1,15 @@
 ***
+# 20151016
+
+CAS meeting talk practice sign up:
+
+* Shangguan: An HST imaging study of kpc-scale binary AGNs
+* Yulin: Evolutionary Link between Type 1 and Type 2 Quasars 
+* Rui: A Chandra Archive Survey of Nearby AGNs
+* Hua: How to Measure a Bulge
+* Chu: Use 2-D photometric decomposition to study the MBH-Mbulge scaling relation of nearby massive ellipticals
+
+***
 # 20151009
 
 * Yali: [The X-Ray to Mid-Infrared Relation of AGN at High Luminosity](http://arxiv.org/abs/1506.00162v1)
