@@ -1,4 +1,10 @@
 ***
+# 20151023
+
+* Minghao Yue: Observational Evidence of Wind-Driven Mass Loss in Accretion Disks of Quasars (Working Report)
+* Shangguan: I will try to compare these two papers: [[O III]λ5007 and X-ray Properties of a Complete Sample of Hard X-ray Selected AGNs in the Local Universe](http://arxiv.org/abs/1510.03153v1) and [BAT AGN Spectroscopic Survey II: X-ray Emission and High Ionization Optical Emission Lines](http://arxiv.org/abs/1509.05425)
+
+***
 # 20151016
 
 CAS meeting talk practice sign up:
