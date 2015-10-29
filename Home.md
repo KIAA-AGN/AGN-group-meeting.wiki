@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Oct. 30, 2015. The schedule of the meeting is:
 
-* 
+* Yulin : [ACCRETION RATES OF RED QUASARS FROM THE HYDROGEN Pβ LINE](http://arxiv.org/pdf/1510.03887.pdf)
 * 
 * 
 
