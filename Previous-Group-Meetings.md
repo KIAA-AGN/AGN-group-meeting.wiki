@@ -1,4 +1,11 @@
 ***
+# 20151030
+
+* Yulin : [ACCRETION RATES OF RED QUASARS FROM THE HYDROGEN Pβ LINE](http://arxiv.org/pdf/1510.03887.pdf)
+* Yali : [ALMA resolves extended star formation in high-z AGN host galaxies](http://arxiv.org/abs/1510.06740v1) 
+* WangShu: [Investigating AGN Black Hole Masses and the M-σ_e relation for Low Surface Brightness Galaxies](http://arxiv.org/abs/1510.07743)
+
+***
 # 20151023
 
 * Minghao Yue: Observational Evidence of Wind-Driven Mass Loss in Accretion Disks of Quasars (Working Report)
