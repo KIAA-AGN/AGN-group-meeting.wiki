@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Nov. 6, 2015. The schedule of the meeting is:
 
-* Shangguan: [Do the Most Massive Black Holes at z=2 Grow via Major Mergers?](http://arxiv.org/abs/1510.08461)
+* Shangguan: [The KMOS AGN Survey at High redshift (KASHz): the prevalence and drivers of ionised outflows in the host galaxies of X-ray AGN](http://arxiv.org/abs/1511.00008)
 * Yali: [Star formation in quasar hosts and the origin of radio emission in radio-quiet quasars](http://arxiv.org/abs/1511.00013)
 * 
 
