@@ -9,4 +9,6 @@ The incoming group meeting is on Nov. 6, 2015. The schedule of the meeting is:
 * Yulin: [Infrared Time Lags for the Periodic Quasar PG 1302-102](http://arxiv.org/abs/1511.01515)
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Group-Meetings)
 
-A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
+
+
+* A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
