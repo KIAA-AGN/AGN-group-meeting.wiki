@@ -1,4 +1,13 @@
 ***
+# 20151106
+
+* Linhua: observation schedule for next year and two recent papers ([arXiv:1511.01519](http://arxiv.org/abs/1511.01519) and [arXiv:1511.01520](http://arxiv.org/abs/1511.01520)).
+* Shangguan: [Constraints on Individual Supermassive Black Hole Binaries from Pulsar Timing Array Limits on Continuous Gravitational Waves](http://arxiv.org/abs/1510.08472)
+* Yali: [Star formation in quasar hosts and the origin of radio emission in radio-quiet quasars](http://arxiv.org/abs/1511.00013)
+* Jin: [Observational Aspects of Galactic Accretion at Redshift 3.3](http://arxiv.org/abs/1511.00694)
+* Yulin: [Infrared Time Lags for the Periodic Quasar PG 1302-102](http://arxiv.org/abs/1511.01515)
+
+***
 # 20151030
 
 * Yulin : [ACCRETION RATES OF RED QUASARS FROM THE HYDROGEN Pβ LINE](http://arxiv.org/pdf/1510.03887.pdf)
