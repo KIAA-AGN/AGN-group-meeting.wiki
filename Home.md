@@ -1,6 +1,6 @@
 Welcome to the AGN-group-meeting wiki!
 
-The incoming group meeting is on Nov. 6, 2015. The schedule of the meeting is:
+The incoming group meeting is on Nov. 13, 2015. The schedule of the meeting is:
 
 * 
 * 
