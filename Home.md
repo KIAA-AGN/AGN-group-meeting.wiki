@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Nov. 13, 2015. The schedule of the meeting is:
 
-* 
+* Qiong: [The far-infrared emitting region in local galaxies and QSOs: Size and scaling relations](http://arxiv.org/abs/1511.02075)
 * 
 * 
 * 
