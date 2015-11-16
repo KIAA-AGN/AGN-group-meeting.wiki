@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Nov. 20, 2015. The schedule of the meeting is:
 
-* 
+* Shangguan: I might go through this series of papers about NuSTAR survey: [arXiv:1511.04186](http://arxiv.org/abs/1511.04186), [arXiv:1511.04185](http://arxiv.org/abs/1511.04185), [arXiv:1511.04184](http://arxiv.org/abs/1511.04184) and [arXiv:1511.04183](http://arxiv.org/abs/1511.04183)
 * 
 * 
 * 
