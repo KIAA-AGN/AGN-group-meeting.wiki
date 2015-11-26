@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on Nov. 27, 2015. The schedule of the meeting is:
 
 * Shangguan: [Star formation black hole growth and dusty tori in the most luminous AGNs at z=2-3.5](http://arxiv.org/abs/1511.07876)
-* 
+* Shu Wang: [The Global Implications of the Hard Excess II: Analysis of the Local population of Radio Quiet AGN](http://arxiv.org/abs/1511.07107)
 * 
 * 
 
