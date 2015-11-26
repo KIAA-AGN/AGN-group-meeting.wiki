@@ -1,4 +1,9 @@
 ***
+# 20151120
+* Shangguan: [Measures of galaxy dust and gas mass with Herschel photometry and prospects for ALMA](http://arxiv.org/abs/1511.05147). I think this series of papers about NuSTAR survey ([arXiv:1511.04186](http://arxiv.org/abs/1511.04186), [arXiv:1511.04185](http://arxiv.org/abs/1511.04185), [arXiv:1511.04184](http://arxiv.org/abs/1511.04184) and [arXiv:1511.04183](http://arxiv.org/abs/1511.04183)) is also interesting, but probably do not have time to go through them.
+* WuJin: [The Contribution of Host Galaxies to the Infrared Energy Output of z≳5.0 QUASARS](http://arxiv.org/abs/1511.05938)
+
+***
 # 20151113
 
 * Qiong: [The far-infrared emitting region in local galaxies and QSOs: Size and scaling relations](http://arxiv.org/abs/1511.02075)
