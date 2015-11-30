@@ -1,4 +1,9 @@
 ***
+# 20151127
+* Shangguan: [Star formation black hole growth and dusty tori in the most luminous AGNs at z=2-3.5](http://arxiv.org/abs/1511.07876)
+* Shu Wang: [The Global Implications of the Hard Excess II: Analysis of the Local population of Radio Quiet AGN](http://arxiv.org/abs/1511.07107)
+
+***
 # 20151120
 * Shangguan: [Measures of galaxy dust and gas mass with Herschel photometry and prospects for ALMA](http://arxiv.org/abs/1511.05147). I think this series of papers about NuSTAR survey ([arXiv:1511.04186](http://arxiv.org/abs/1511.04186), [arXiv:1511.04185](http://arxiv.org/abs/1511.04185), [arXiv:1511.04184](http://arxiv.org/abs/1511.04184) and [arXiv:1511.04183](http://arxiv.org/abs/1511.04183)) is also interesting, but probably do not have time to go through them.
 * WuJin: [The Contribution of Host Galaxies to the Infrared Energy Output of z≳5.0 QUASARS](http://arxiv.org/abs/1511.05938)
