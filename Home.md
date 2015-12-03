@@ -5,7 +5,7 @@ The incoming group meeting is on Dec. 4, 2015. The schedule of the meeting is:
 
 * Yali: [Rest-frame Optical Properties of Luminous 1.5<z<3.5 Quasars: the Hbeta-[OIII] Region](http://arxiv.org/abs/1512.00005) 
 
-* 
+* Yulin: [Merger Signatures in the Dynamics of Star-forming Gas](http://arxiv.org/abs/1511.08481)
 
 * 
 
