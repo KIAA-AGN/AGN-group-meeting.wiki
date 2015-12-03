@@ -7,7 +7,7 @@ The incoming group meeting is on Dec. 4, 2015. The schedule of the meeting is:
 
 * Yulin: [Merger Signatures in the Dynamics of Star-forming Gas](http://arxiv.org/abs/1511.08481)
 
-* 
+* Jin: [Using the Inferred Halpha Emission from z~4-5 Galaxies to Measure the Lyman-Continuum Photon Production Efficiency xi_{ion}: Implications for the Escape Fraction](http://arxiv.org/abs/1511.08504)
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
 
