@@ -1,7 +1,7 @@
 Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Dec. 4, 2015. The schedule of the meeting is:
-* 
+* Shangguan: [Young tidal dwarf galaxies cannot be used to probe dark matter in galaxies](http://arxiv.org/abs/1512.02227)
 * 
 * 
 * 
