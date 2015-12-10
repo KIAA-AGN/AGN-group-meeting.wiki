@@ -1,4 +1,11 @@
 ***
+# 20151204
+* Shangguan: [The Relationship between black hole accretion and host star formation in dusty AGNs](http://arxiv.org/abs/1511.06761)
+* Yali: [Highly-excited CO emission in APM08279+5255 at z=3.9](http://arxiv.org/abs/astro-ph/0702669) 
+* Yulin: [Merger Signatures in the Dynamics of Star-forming Gas](http://arxiv.org/abs/1511.08481)
+* Jin: [Rest-frame Optical Properties of Luminous 1.5<z<3.5 Quasars: the Hbeta-[OIII] Region](http://arxiv.org/abs/1512.00005)
+
+***
 # 20151127
 * Shangguan: [Star formation black hole growth and dusty tori in the most luminous AGNs at z=2-3.5](http://arxiv.org/abs/1511.07876)
 * Shu Wang: [The Global Implications of the Hard Excess II: Analysis of the Local population of Radio Quiet AGN](http://arxiv.org/abs/1511.07107)
