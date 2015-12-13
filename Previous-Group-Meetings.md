@@ -1,4 +1,10 @@
 ***
+# 20151211
+* Shangguan: [Young tidal dwarf galaxies cannot be used to probe dark matter in galaxies](http://arxiv.org/abs/1512.02227)
+* Qiong: [Herschel Far-Infrared Photometry of the Swift Burst Alert Telescope Active Galactic Nuclei Sample of the Local Universe. II. SPIRE Observations](http://arxiv.org/pdf/1512.02733.pdf)
+* Yulin: [The MUSE view of QSO PG1307+085: An elliptical galaxy on the MBH−σ∗ relation interacting with its group environment](http://arxiv.org/abs/1510.03864)
+
+***
 # 20151204
 * Shangguan: [The Relationship between black hole accretion and host star formation in dusty AGNs](http://arxiv.org/abs/1511.06761)
 * Yali: [Highly-excited CO emission in APM08279+5255 at z=3.9](http://arxiv.org/abs/astro-ph/0702669) 
