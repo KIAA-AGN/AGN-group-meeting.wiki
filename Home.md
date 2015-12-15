@@ -1,7 +1,7 @@
 Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Dec. 18, 2015. The schedule of the meeting is:
-* 
+* Yali: [Discovery of extreme [OIII]5007A outflows in high-redshift red quasars](http://arxiv.org/abs/1512.02642)
 * 
 * 
 * 
