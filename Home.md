@@ -1,7 +1,7 @@
 Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Dec. 18, 2015. The schedule of the meeting is:
-* Yali: [Discovery of extreme [OIII]5007A outflows in high-redshift red quasars](http://arxiv.org/abs/1512.02642)
+* Yali: [ALMA maps the Star-Forming Regions in a Dense Gas Disk at z~3](http://arxiv.org/abs/1505.05148v1)
 * Man: #some results of my recent work# Environment-dependence of AGN activity in SDSS
 * Yulin : [THE HOST GALAXY OF THE QUASAR HE 04502958](http://iopscience.iop.org/article/10.1086/510846/pdf)
 * Shu: [PROBING THE INNERMOST REGIONS OF AGN JETS AND THEIR MAGNETIC FIELDS WITH RADIOASTRON. I. IMAGING BL LACERTAE AT 21 MICROARCSECOND RESOLUTION](http://arxiv.org/pdf/1512.04690.pdf)
