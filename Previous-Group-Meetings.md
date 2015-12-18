@@ -1,4 +1,10 @@
 ***
+# 20151218
+* Yali: [ALMA maps the Star-Forming Regions in a Dense Gas Disk at z~3](http://arxiv.org/abs/1505.05148v1)
+* Man: #some results of my recent work# Environment-dependence of AGN activity in SDSS
+* Yulin : [THE HOST GALAXY OF THE QUASAR HE 04502958](http://iopscience.iop.org/article/10.1086/510846/pdf)
+* Shu: [PROBING THE INNERMOST REGIONS OF AGN JETS AND THEIR MAGNETIC FIELDS WITH RADIOASTRON. I. IMAGING BL LACERTAE AT 21 MICROARCSECOND RESOLUTION](http://arxiv.org/pdf/1512.04690.pdf)
+***
 # 20151211
 * Shangguan: [Young tidal dwarf galaxies cannot be used to probe dark matter in galaxies](http://arxiv.org/abs/1512.02227)
 * Qiong: [Herschel Far-Infrared Photometry of the Swift Burst Alert Telescope Active Galactic Nuclei Sample of the Local Universe. II. SPIRE Observations](http://arxiv.org/pdf/1512.02733.pdf)
