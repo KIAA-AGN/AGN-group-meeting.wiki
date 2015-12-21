@@ -1,7 +1,7 @@
 Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Dec. 25, 2015. The schedule of the meeting is:
-* 
+* Zhefu: [arXiv:1506.07535](http://arxiv.org/abs/1506.07535)
 * 
 * 
 * 
