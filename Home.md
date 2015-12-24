@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on Dec. 25, 2015. The schedule of the meeting is:
 * Zhefu: [The Sloan Digital Sky Survey Reverberation Mapping Project: Post-Starburst Signatures in Quasar Host Galaxies at z < 1](http://arxiv.org/abs/1506.07535)
 * Qiong: [A SCUBA-2 survey of FeLoBAL QSOs: Are FeLoBALs in a ‘transition phase’ between ULIRGs and QSOs?](http://arxiv.org/pdf/1512.05784.pdf)
-* 
+* Shangguan: [Star formation laws in the Andromeda galaxy: gas, stars, metals and the surface density of star formation](http://arxiv.org/abs/1512.06675)
 * 
 
 
