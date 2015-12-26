@@ -1,4 +1,11 @@
 ***
+# 20151225
+* Zhefu: [The Sloan Digital Sky Survey Reverberation Mapping Project: Post-Starburst Signatures in Quasar Host Galaxies at z < 1](http://arxiv.org/abs/1506.07535)
+* Qiong: [A SCUBA-2 survey of FeLoBAL QSOs: Are FeLoBALs in a ‘transition phase’ between ULIRGs and QSOs?](http://arxiv.org/pdf/1512.05784.pdf)
+* Shangguan: [Star formation laws in the Andromeda galaxy: gas, stars, metals and the surface density of star formation](http://arxiv.org/abs/1512.06675)
+* Jin:[Faint COSMOS AGN at z~3.3 - I. Black Hole Properties and Constraints on Early Black Hole Growth](http://arxiv.org/abs/1512.06261)
+
+***
 # 20151218
 * Yali: [ALMA maps the Star-Forming Regions in a Dense Gas Disk at z~3](http://arxiv.org/abs/1505.05148v1)
 * Man: #some results of my recent work# Environment-dependence of AGN activity in SDSS
