@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Jan. 08, 2016. The schedule of the meeting is:
 * Yali: [Early Science with the Large Millimeter Telescope: CO and [C II] Emission in the z=4.3 AzTEC J095942.9+022938 (COSMOS AzTEC-1)](http://arxiv.org/abs/1508.05425)
-* 
+* Zhang:[Gamma rays from the quasar PKS 1441+25: story of an escape](http://arxiv.org/abs/1512.04434)
 * 
 * 
 
