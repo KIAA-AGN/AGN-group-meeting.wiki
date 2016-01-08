@@ -1,4 +1,11 @@
 ***
+# 20160108
+* Yali: [Early Science with the Large Millimeter Telescope: CO and [C II] Emission in the z=4.3 AzTEC J095942.9+022938 (COSMOS AzTEC-1)](http://arxiv.org/abs/1508.05425)
+* Zhang:[The Origin of UV-optical Variability in AGN and Test of Disc Models: XMM-Newton and ground based observations of NGC4395](http://arxiv.org/abs/1601.00215)
+* Yulin: [Evidence for Merger Remnants in Early-Type Host Galaxies of Low-Redshift QSOs](http://adsabs.harvard.edu/abs/2008ApJ...677..846B)
+* Shu:[Broad-band spectral energy distribution of 3000 Angstroem break quasars from the Sloan Digital Sky Survey](http://arxiv.org/abs/1601.00544)
+
+***
 # 20151225
 * Zhefu: [The Sloan Digital Sky Survey Reverberation Mapping Project: Post-Starburst Signatures in Quasar Host Galaxies at z < 1](http://arxiv.org/abs/1506.07535)
 * Qiong: [A SCUBA-2 survey of FeLoBAL QSOs: Are FeLoBALs in a ‘transition phase’ between ULIRGs and QSOs?](http://arxiv.org/pdf/1512.05784.pdf)
