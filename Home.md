@@ -2,7 +2,9 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Jan. 15, 2016. The schedule of the meeting is:
 * 
-* 
+Yingjie 
+[AGN host galaxy mass function in COSMOS](http://arxiv.org/pdf/1601.02091.pdf)
+[ZFOURGE catalogue of AGN candidates](http://arxiv.org/pdf/1601.02016.pdf)
 * 
 * 
 
