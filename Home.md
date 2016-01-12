@@ -2,9 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Jan. 15, 2016. The schedule of the meeting is:
 * 
-Yingjie 
-[AGN host galaxy mass function in COSMOS: is AGN feedback responsible for the mass-quenching of galaxies?](http://arxiv.org/pdf/1601.02091.pdf)
-
+Yingjie [AGN host galaxy mass function in COSMOS: is AGN feedback responsible for the mass-quenching of galaxies?](http://arxiv.org/pdf/1601.02091.pdf)  
 [ZFOURGE catalogue of AGN candidates: an enhancement of 160µm-derived star-formation rates in
 active galaxies to z = 3.2](http://arxiv.org/pdf/1601.02016.pdf)
 * 
