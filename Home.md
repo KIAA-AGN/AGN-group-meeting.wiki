@@ -5,6 +5,7 @@ The incoming group meeting is on Jan. 15, 2016. The schedule of the meeting is:
 Yingjie [AGN host galaxy mass function in COSMOS: is AGN feedback responsible for the mass-quenching of galaxies?](http://arxiv.org/pdf/1601.02091.pdf)      
 [ZFOURGE catalogue of AGN candidates: an enhancement of 160µm-derived star-formation rates in
 active galaxies to z = 3.2](http://arxiv.org/pdf/1601.02016.pdf)
+* Shangguan: [The SCUBA-2 Cosmology Legacy Survey: Multi-wavelengths counterparts to 103 submillimeter galaxies in the UKIDSS-UDS field](http://arxiv.org/abs/1601.02630)
 * 
 * 
 
