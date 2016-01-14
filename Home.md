@@ -6,7 +6,7 @@ Yingjie [AGN host galaxy mass function in COSMOS: is AGN feedback responsible fo
 [ZFOURGE catalogue of AGN candidates: an enhancement of 160µm-derived star-formation rates in
 active galaxies to z = 3.2](http://arxiv.org/pdf/1601.02016.pdf)
 * Shangguan: [The SCUBA-2 Cosmology Legacy Survey: Multi-wavelengths counterparts to 103 submillimeter galaxies in the UKIDSS-UDS field](http://arxiv.org/abs/1601.02630)
-* 
+* Feige: [A Constraint on Quasar Clustering at z=5 from a Binary Quasar](http://arxiv.org/pdf/1601.03056v1.pdf)
 * 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
