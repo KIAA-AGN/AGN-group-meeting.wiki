@@ -7,7 +7,7 @@ Yingjie [AGN host galaxy mass function in COSMOS: is AGN feedback responsible fo
 active galaxies to z = 3.2](http://arxiv.org/pdf/1601.02016.pdf)
 * Shangguan: [The SCUBA-2 Cosmology Legacy Survey: Multi-wavelengths counterparts to 103 submillimeter galaxies in the UKIDSS-UDS field](http://arxiv.org/abs/1601.02630)
 * Feige: [A Constraint on Quasar Clustering at z=5 from a Binary Quasar](http://arxiv.org/pdf/1601.03056v1.pdf)
-* 
+* Zhicong: [The formation of submillimetre-bright galaxies from gas infall over a billion years](http://www.nature.com/nature/journal/v525/n7570/full/nature15383.html)
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
 
