@@ -1,4 +1,13 @@
 ***
+# 20160115
+* Yingjie [AGN host galaxy mass function in COSMOS: is AGN feedback responsible for the mass-quenching of galaxies?](http://arxiv.org/pdf/1601.02091.pdf)      
+[ZFOURGE catalogue of AGN candidates: an enhancement of 160µm-derived star-formation rates in
+active galaxies to z = 3.2](http://arxiv.org/pdf/1601.02016.pdf)
+* Shangguan: [The SCUBA-2 Cosmology Legacy Survey: Multi-wavelengths counterparts to 103 submillimeter galaxies in the UKIDSS-UDS field](http://arxiv.org/abs/1601.02630)
+* Feige: [A Constraint on Quasar Clustering at z=5 from a Binary Quasar](http://arxiv.org/pdf/1601.03056v1.pdf)
+* Zhicong: [The formation of submillimetre-bright galaxies from gas infall over a billion years](http://www.nature.com/nature/journal/v525/n7570/full/nature15383.html)
+
+***
 # 20160108
 * Yali: [Early Science with the Large Millimeter Telescope: CO and [C II] Emission in the z=4.3 AzTEC J095942.9+022938 (COSMOS AzTEC-1)](http://arxiv.org/abs/1508.05425)
 * Zhang:[The Origin of UV-optical Variability in AGN and Test of Disc Models: XMM-Newton and ground based observations of NGC4395](http://arxiv.org/abs/1601.00215)
