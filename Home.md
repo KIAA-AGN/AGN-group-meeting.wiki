@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Feb. 26, 2016. The schedule of the meeting is:
 
-* 
+* Shangguan: It seems they solve the "missing satellite" and "too big to fail" problem! [Reconciling dwarf galaxies with LCDM cosmology: Simulating a realistic population of satellites around a Milky Way-mass galaxy](http://arxiv.org/abs/1602.05957)
 * 
 * 
 * 
