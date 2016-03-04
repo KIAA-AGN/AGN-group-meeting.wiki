@@ -1,4 +1,13 @@
 ***
+# 20160304
+* Qiong:[SXDF-ALMA 2 arcmin^2 Deep Survey: 1.1-mm Number Counts](http://arxiv.org/pdf/1602.08167v1.pdf)     
+* Jinyi:
+[BROAD H_beta EMISSION-LINE VARIABILITY IN A SAMPLE OF 102 LOCAL ACTIVE GALAXIES](http://arxiv.org/abs/1603.00035v1)
+* Yulin: [Distributions of quasar hosts on the galaxy main-sequence plane](http://arxiv.org/abs/1602.05363v1)
+* Minghao:[Mid-infrared interferometry of Seyfert galaxies: Challenging the Standard Model](http://arxiv.org/abs/1602.09131)
+* Shangguan: Recent results
+
+***
 # 20160226
 * Shangguan: It seems they solve the "missing satellite" and "too big to fail" problem! [Reconciling dwarf galaxies with LCDM cosmology: Simulating a realistic population of satellites around a Milky Way-mass galaxy](http://arxiv.org/abs/1602.05957)
 * WuJin: Recent work: multi-fiber spectrum pipeline for m2fs
