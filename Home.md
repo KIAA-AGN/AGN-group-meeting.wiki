@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Mar. 11, 2016. The schedule of the meeting is:
 
-* 
+* Shangguan: [Tracing black hole accretion with SED decomposition and IR lines: from local galaxies to the high-z Universe](http://arxiv.org/abs/1603.02818)
 * 
 * 
 * 
