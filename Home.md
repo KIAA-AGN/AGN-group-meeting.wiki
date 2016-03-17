@@ -5,7 +5,7 @@ The incoming group meeting is on Mar. 18, 2016. The schedule of the meeting is:
 * 
 * 
 * 
-*
+* 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
 
