@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Mar. 18, 2016. The schedule of the meeting is:
 
-* 
+* Jin: [Insights into Quasar UV Spectra Using Unsupervised Clustering Analysis](http://arxiv.org/abs/1603.03318)
 * 
 * 
 * 
