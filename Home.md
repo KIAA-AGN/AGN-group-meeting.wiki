@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on Mar. 25, 2016. The schedule of the meeting is:
 
 * Shangguan: [AGN are cooler than you think: the intrinsic far-IR emission from QSOs](http://arxiv.org/abs/1603.05278)
-* 
+* Shu: [Heavily Reddened z~2 Type 1 Quasars II: H-alpha Star Formation Constraints from SINFONI IFU Observations](http://arxiv.org/abs/1603.06419)
 * 
 * 
 
