@@ -1,4 +1,10 @@
 ***
+# 20160318
+* Jin: [Insights into Quasar UV Spectra Using Unsupervised Clustering Analysis](http://arxiv.org/abs/1603.03318)
+* Feige: recent progress
+* Yulin:[ Villar-Martín2012 -- 	 Mergers and interactions in Sloan Digital Sky Survey type 2 quasars at z˜ 0.3-0.4. SDSS J143027.66-005614.8: a case study](http://adsabs.harvard.edu/abs/2012MNRAS.423...80V)
+
+***
 # 20160311
 * Shangguan: [Tracing black hole accretion with SED decomposition and IR lines: from local galaxies to the high-z Universe](http://arxiv.org/abs/1603.02818)
 * Yali: [Resolved gas kinematics in a sample of low-redshift high star-formation rate galaxies](http://arxiv.org/abs/1602.00737v2)
