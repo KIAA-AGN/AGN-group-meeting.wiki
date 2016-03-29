@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Mar. 25, 2016. The schedule of the meeting is:
 
-* Shangguan: [The nuclear and integrated far-infrared emission of nearby Seyfert galaxies](http://arxiv.org/abs/1603.04235)
+* 
 * 
 * 
 * 
