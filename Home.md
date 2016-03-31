@@ -1,8 +1,8 @@
 Welcome to the AGN-group-meeting wiki!
 
-The incoming group meeting is on Mar. 25, 2016. The schedule of the meeting is:
+The incoming group meeting is on Mar. 31, 2016. The schedule of the meeting is:
 
-* 
+* Jin:[The Composite Spectrum of BOSS Quasars Selected for Studies of the Lyman-alpha Forest](http://arxiv.org/abs/1603.08626)
 * 
 * 
 * 
