@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on Mar. 31, 2016. The schedule of the meeting is:
 
 * Jin:[The Composite Spectrum of BOSS Quasars Selected for Studies of the Lyman-alpha Forest](http://arxiv.org/abs/1603.08626)
-* 
+* Yulin: [Morphologies of z ˜ 0.7 AGN host galaxies in CANDELS: no trend of merger incidence with AGN luminosity](http://adsabs.harvard.edu/abs/2014MNRAS.439.3342V)
 * 
 * 
 
