@@ -1,4 +1,9 @@
 ***
+# 20160331
+* Jin:[The Composite Spectrum of BOSS Quasars Selected for Studies of the Lyman-alpha Forest](http://arxiv.org/abs/1603.08626)
+* Yulin: [Morphologies of z ˜ 0.7 AGN host galaxies in CANDELS: no trend of merger incidence with AGN luminosity](http://adsabs.harvard.edu/abs/2014MNRAS.439.3342V)
+
+***
 # 20160325
 * Shangguan: [AGN are cooler than you think: the intrinsic far-IR emission from QSOs](http://arxiv.org/abs/1603.05278)
 * Shu: [Heavily Reddened z~2 Type 1 Quasars II: H-alpha Star Formation Constraints from SINFONI IFU Observations](http://arxiv.org/abs/1603.06419)
