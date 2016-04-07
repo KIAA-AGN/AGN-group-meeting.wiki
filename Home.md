@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Apr. 8, 2016. The schedule of the meeting is:
 
-* 
+* Feige[A 17-billion-solar-mass black hole in a group galaxy with a diffuse core](http://arxiv.org/abs/1604.01400)
 * 
 * 
 * 
