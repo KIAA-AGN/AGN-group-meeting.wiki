@@ -1,4 +1,9 @@
 ***
+# 20160408
+* Feige, [A 17-billion-solar-mass black hole in a group galaxy with a diffuse core](http://arxiv.org/abs/1604.01400)
+* Yulin: [ Villforth_2015_The Host Galaxies and Narrow-Line Regions of Four Double-Peaked [OIII] AGNs](http://adsabs.harvard.edu/abs/2015AJ....149...92V)
+
+***
 # 20160331
 * Jin:[The Composite Spectrum of BOSS Quasars Selected for Studies of the Lyman-alpha Forest](http://arxiv.org/abs/1603.08626)
 * Yulin: [Morphologies of z ˜ 0.7 AGN host galaxies in CANDELS: no trend of merger incidence with AGN luminosity](http://adsabs.harvard.edu/abs/2014MNRAS.439.3342V)
