@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on Apr. 15, 2016. The schedule of the meeting is:
 
 * Shangguan: [Star Formation and AGN Activity in Galaxy Clusters from z=1−2: a Multi-wavelength Analysis Featuring Herschel/PACS](http://arxiv.org/abs/1604.03564)
-* 
+* Jin: [Evidence that most type 1 AGN are reddened by dust](http://arxiv.org/abs/1603.06948)
 * 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
