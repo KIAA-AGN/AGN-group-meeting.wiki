@@ -1,5 +1,10 @@
 ***
 # 20160422
+* Shu: [Kinematically Identified Recoiling Supermassive Black Hole Candidates in SDSS QSOs with z < 0.25](http://arxiv.org/abs/1604.05604)
+* Shangguan: [Molecular gas in low-metallicity starburst galaxies:. Scaling relations and the CO-to-H2 conversion factor](http://adsabs.harvard.edu/abs/2016A%26A...588A..23A)
+
+***
+# 20160415
 * Shangguan: [Star Formation and AGN Activity in Galaxy Clusters from z=1−2: a Multi-wavelength Analysis Featuring Herschel/PACS](http://arxiv.org/abs/1604.03564)
 * Jiayi: [Embedded star formation in the extended narrow line region of Centaurus A: extreme mixing observed by MUSE](http://arxiv.org/abs/1604.03891)
 
