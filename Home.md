@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Apr. 29, 2016. The schedule of the meeting is:
 
-* 
+* Yali: ULAS J1319+0950 Tilted Ring Model
 * 
 * 
 
