@@ -1,4 +1,9 @@
 ***
+# 20160429
+* Yali: ULAS J1319+0950 Tilted Ring Model
+* Yulin: [Schawinski2011_HST WFC3/IR Observations of Active Galactic Nucleus Host Galaxies at z ~ 2: Supermassive Black Holes Grow in Disk Galaxies](http://adsabs.harvard.edu/abs/2011ApJ...727L..31S)
+
+***
 # 20160422
 * Shu: [Kinematically Identified Recoiling Supermassive Black Hole Candidates in SDSS QSOs with z < 0.25](http://arxiv.org/abs/1604.05604)
 * Shangguan: [Molecular gas in low-metallicity starburst galaxies:. Scaling relations and the CO-to-H2 conversion factor](http://adsabs.harvard.edu/abs/2016A%26A...588A..23A)
