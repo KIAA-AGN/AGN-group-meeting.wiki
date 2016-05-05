@@ -1,2 +1,2 @@
 ## May 5, 2016
-* [The most-luminous heavily-obscured quasars have a high merger fraction: morphological study of WISE-selected hot dust-obscured galaxies](http://arxiv.org/abs/1605.00661v1): this is not a unknown fact, though... [Shangguan]
+* [The most-luminous heavily-obscured quasars have a high merger fraction: morphological study of WISE-selected hot dust-obscured galaxies](http://arxiv.org/abs/1605.00661v1): this is not an unknown fact, though... [Shangguan]
