@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on May. 6, 2016. The schedule of the meeting is:
 
-* 
+* Shangguan: [Gas-to-dust mass ratios in local galaxies over a 2 dex metallicity range](http://www.aanda.org/articles/aa/abs/2014/03/aa22803-13/aa22803-13.html)
 * 
 * 
 
