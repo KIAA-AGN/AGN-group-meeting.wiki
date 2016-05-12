@@ -1,4 +1,11 @@
 ***
+# 20160506
+* Shangguan: [Gas-to-dust mass ratios in local galaxies over a 2 dex metallicity range](http://www.aanda.org/articles/aa/abs/2014/03/aa22803-13/aa22803-13.html)
+* Guo Yucheng: [Line and continuum variability in active galaxies](http://ads.bao.ac.cn/abs/2015MNRAS.454.2918R)
+* Qiong: [THE HAWAII SCUBA-2 LENSING CLUSTER SURVEY: NUMBER COUNTS AND SUBMILLIMETER FLUX RATIOS](http://arxiv.org/pdf/1605.00046.pdf)
+* Minghao: [Clustering, Cosmology and a New Era of Black Hole Demographics – I. The Conditional Luminosity Function of Active Galactic Nuclei](http://arxiv.org/abs/1604.08218)
+
+***
 # 20160429
 * Yali: ULAS J1319+0950 Tilted Ring Model
 * Yulin: [Schawinski2011_HST WFC3/IR Observations of Active Galactic Nucleus Host Galaxies at z ~ 2: Supermassive Black Holes Grow in Disk Galaxies](http://adsabs.harvard.edu/abs/2011ApJ...727L..31S)
