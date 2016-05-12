@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on May. 13, 2016. The schedule of the meeting is:
 
-* 
+* Feige: [Cosmic Reionization On Computers. Properties of the Post-reionization IGM](http://arxiv.org/abs/1605.03183)
 * 
 * 
 * 
