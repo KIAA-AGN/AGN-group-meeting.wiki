@@ -1,4 +1,10 @@
 ***
+# 20160513
+* Feige: [Cosmic Reionization On Computers. Properties of the Post-reionization IGM](http://arxiv.org/abs/1605.03183)
+* Jin:[Evidence that most type 1 AGN are reddened by dust](http://arxiv.org/abs/1603.06948)
+* Yulin: [SDSSJ085431.18+173730.5: THE FIRST COMPACT ELLIPTICAL GALAXY HOSTING AN ACTIVE NUCLEUS](http://adsabs.harvard.edu/abs/2016ApJ...820L..19P)
+
+***
 # 20160506
 * Shangguan: [Gas-to-dust mass ratios in local galaxies over a 2 dex metallicity range](http://www.aanda.org/articles/aa/abs/2014/03/aa22803-13/aa22803-13.html)
 * Guo Yucheng: [Line and continuum variability in active galaxies](http://ads.bao.ac.cn/abs/2015MNRAS.454.2918R)
