@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on May. 20, 2016. The schedule of the meeting is:
 
 * Shangguan: [The evolution of the dust and gas content in galaxies](http://adsabs.harvard.edu/abs/2014A%26A...562A..30S)
-* 
+* Yali: Use PDR Toolbox to constrain PDR H nucleus density and incident FUV intensity of high z quasar host galaxies.
 * 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
