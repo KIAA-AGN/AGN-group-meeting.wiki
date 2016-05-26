@@ -1,4 +1,10 @@
 ***
+# 20160520
+* Shangguan: [The evolution of the dust and gas content in galaxies](http://adsabs.harvard.edu/abs/2014A%26A...562A..30S)
+* Jiayi: [Multi-epoch Spectroscopy of Dwarf Galaxies with AGN Signatures: Identifying Sources with Persistent Broad H-alpha Emission](http://arxiv.org/abs/1605.05731v1)
+* Yali: Use PDR Toolbox to constrain PDR H nucleus density and incident FUV intensity of high z quasar host galaxies.
+
+***
 # 20160513
 * Feige: [Cosmic Reionization On Computers. Properties of the Post-reionization IGM](http://arxiv.org/abs/1605.03183)
 * Jin:[Evidence that most type 1 AGN are reddened by dust](http://arxiv.org/abs/1603.06948)
