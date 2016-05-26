@@ -1,10 +1,9 @@
 Welcome to the AGN-group-meeting wiki!
 
-The incoming group meeting is on May. 20, 2016. The schedule of the meeting is:
+The incoming group meeting is on May. 27, 2016. The schedule of the meeting is:
 
-* Shangguan: [The evolution of the dust and gas content in galaxies](http://adsabs.harvard.edu/abs/2014A%26A...562A..30S)
-* Jiayi: [Multi-epoch Spectroscopy of Dwarf Galaxies with AGN Signatures: Identifying Sources with Persistent Broad H-alpha Emission](http://arxiv.org/abs/1605.05731v1)
-* Yali: Use PDR Toolbox to constrain PDR H nucleus density and incident FUV intensity of high z quasar host galaxies.
+* Shangguan: [Suppressing star formation in quiescent galaxies with supermassive black hole winds](http://www.nature.com/nature/journal/v533/n7604/full/nature18006.html?WT.ec_id=NATURE-20160526&spMailingID=51458273&spUserID=MTExNzU2ODMwNTgyS0&spJobID=923132954&spReportId=OTIzMTMyOTU0S0)
+* 
 * 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
