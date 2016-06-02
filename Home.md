@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on May. 27, 2016. The schedule of the meeting is:
 
 * Ziyan: [A survey of the cold molecular gas in gravitationally lensed star-forming galaxies at z>2](http://arxiv.org/abs/1602.00652v1)
-* 
+* Yulin: [ Major Galaxy Mergers Only Trigger the Most Luminous Active Galactic Nuclei](http://adsabs.harvard.edu/abs/2012ApJ...758L..39T)
 * 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
