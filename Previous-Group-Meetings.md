@@ -1,4 +1,10 @@
 ***
+# 20160527
+* Shangguan: [Suppressing star formation in quiescent galaxies with supermassive black hole winds](http://www.nature.com/nature/journal/v533/n7604/full/nature18006.html?WT.ec_id=NATURE-20160526&spMailingID=51458273&spUserID=MTExNzU2ODMwNTgyS0&spJobID=923132954&spReportId=OTIzMTMyOTU0S0)
+* Yanxia: [Faint COSMOS AGN at z~3.3 - I. Black Hole Properties and Constraints on Early Black Hole Growth]
+(http://arxiv.org/abs/1512.04551)
+
+***
 # 20160520
 * Shangguan: [The evolution of the dust and gas content in galaxies](http://adsabs.harvard.edu/abs/2014A%26A...562A..30S)
 * Jiayi: [Multi-epoch Spectroscopy of Dwarf Galaxies with AGN Signatures: Identifying Sources with Persistent Broad H-alpha Emission](http://arxiv.org/abs/1605.05731v1)
