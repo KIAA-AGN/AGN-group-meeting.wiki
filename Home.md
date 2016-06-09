@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on Jun. 10, 2016. The schedule of the meeting is:
 
 * Yulin: [Megamaser Disks Reveal a Broad Distribution of Black Hole Mass in Spiral Galaxies](http://arxiv.org/abs/1606.00018)
-* 
+* Jinyi: [Lyman-alpha and CIII] Emission in z=7-9 Galaxies: Accelerated Reionization Around Luminous Star Forming Systems?](http://arxiv.org/abs/1606.01304)
 * 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
