@@ -1,4 +1,9 @@
 ***
+# 20160610
+* Jinyi: [Lyman-alpha and CIII\] Emission in z=7-9 Galaxies: Accelerated Reionization Around Luminous Star Forming Systems?](http://arxiv.org/abs/1606.01304)
+* Shangguan: [A deep ALMA image of the Hubble Ultra Deep Field](http://arxiv.org/abs/1606.00227)
+
+***
 # 20160603
 * Ziyan: [A survey of the cold molecular gas in gravitationally lensed star-forming galaxies at z>2](http://arxiv.org/abs/1602.00652v1)
 * Yulin: [ Major Galaxy Mergers Only Trigger the Most Luminous Active Galactic Nuclei](http://adsabs.harvard.edu/abs/2012ApJ...758L..39T)
