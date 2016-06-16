@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on Jun. 17, 2016. The schedule of the meeting is:
 
 * Shangguan: Herschel PACS aperture photometry
-* Yulin: TBD
+* Yulin: [The Horizon-AGN Simulation: Morphological Diversity of Galaxies Promoted by AGN feedback](http://adsabs.harvard.edu/abs/2016arXiv160603086D)
 * 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
