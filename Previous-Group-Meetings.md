@@ -1,4 +1,9 @@
 ***
+# 20160617
+* Shangguan: Herschel PACS aperture photometry
+* Yulin: [The Horizon-AGN Simulation: Morphological Diversity of Galaxies Promoted by AGN feedback](http://adsabs.harvard.edu/abs/2016arXiv160603086D)
+
+***
 # 20160610
 * Jinyi: [Lyman-alpha and CIII\] Emission in z=7-9 Galaxies: Accelerated Reionization Around Luminous Star Forming Systems?](http://arxiv.org/abs/1606.01304)
 * Shangguan: [A deep ALMA image of the Hubble Ultra Deep Field](http://arxiv.org/abs/1606.00227)
