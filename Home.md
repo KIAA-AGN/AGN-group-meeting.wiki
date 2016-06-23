@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on Jun. 24, 2016. The schedule of the meeting is:
 
 * Shangguan: [Relativistic reverberation in the accretion flow of a tidal disruption event](http://www.nature.com/nature/journal/vaop/ncurrent/full/nature18007.html)
-* 
+* Yali: [ALMA Redshift 4 Survey](http://arxiv.org/abs/1606.06252v1)
 * 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
