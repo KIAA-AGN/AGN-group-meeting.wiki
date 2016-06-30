@@ -1,4 +1,10 @@
 ***
+# 20160624
+* Shangguan: [The dustier early-type galaxies deviate from late-type galaxies' scaling relations](http://arxiv.org/abs/1606.04867)
+* Yali: [ALMA Redshift 4 Survey](http://arxiv.org/abs/1606.06252v1)
+* Shu: [Method for Determining AGN Accretion Phase in Field Galaxies](http://arxiv.org/abs/1606.05138)
+
+***
 # 20160617
 * Shangguan: Herschel PACS aperture photometry
 * Yulin: [The Horizon-AGN Simulation: Morphological Diversity of Galaxies Promoted by AGN feedback](http://adsabs.harvard.edu/abs/2016arXiv160603086D)
