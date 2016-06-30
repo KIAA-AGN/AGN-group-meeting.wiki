@@ -1,10 +1,10 @@
 Welcome to the AGN-group-meeting wiki!
 
-The incoming group meeting is on Jun. 24, 2016. The schedule of the meeting is:
+The incoming group meeting is on Jul. 1, 2016. The schedule of the meeting is:
 
-* Shangguan: [The dustier early-type galaxies deviate from late-type galaxies' scaling relations](http://arxiv.org/abs/1606.04867)
-* Yali: [ALMA Redshift 4 Survey](http://arxiv.org/abs/1606.06252v1)
-* Shu: [Method for Determining AGN Accretion Phase in Field Galaxies](http://arxiv.org/abs/1606.05138)
+* 
+* 
+* 
 
 The schedule of current group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki)
 
