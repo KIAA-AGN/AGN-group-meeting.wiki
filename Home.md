@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Jul. 1, 2016. The schedule of the meeting is:
 
-* 
+* Hua: [The Black Hole - Bulge Mass Relation in Megamaser Host Galaxies](http://iopscience.iop.org/article/10.3847/0004-637X/825/1/3/meta)
 * 
 * 
 
