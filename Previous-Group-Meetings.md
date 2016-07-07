@@ -1,4 +1,9 @@
 ***
+# 20160701
+* Hua: [The Black Hole - Bulge Mass Relation in Megamaser Host Galaxies](http://iopscience.iop.org/article/10.3847/0004-637X/825/1/3/meta)
+* Shangguan: A brief introduction of Herschel SPIRE photometry
+
+***
 # 20160624
 * Shangguan: [The dustier early-type galaxies deviate from late-type galaxies' scaling relations](http://arxiv.org/abs/1606.04867)
 * Yali: [ALMA Redshift 4 Survey](http://arxiv.org/abs/1606.06252v1)
