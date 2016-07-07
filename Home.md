@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Jul. 8, 2016. The schedule of the meeting is:
 
-* 
+* Jin: [Outflows Driven by Quasars in High-Redshift Galaxies with Radiation Hydrodynamics](http://arxiv.org/abs/1606.06281)
 * 
 * 
 
