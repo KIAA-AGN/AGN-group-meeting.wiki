@@ -2,7 +2,7 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Jul. 8, 2016. The schedule of the meeting is:
 
-* Shangguan: Dust Emission of Quasar host galaxies (practive the talk for Jingguangxia meeting).
+* Shangguan: Dust Emission of Quasar host galaxies (practice for Jingguangxia meeting talk).
 * 
 *
 
