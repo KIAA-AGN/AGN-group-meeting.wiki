@@ -1,4 +1,9 @@
 ***
+# 2016078
+* Jin: [Outflows Driven by Quasars in High-Redshift Galaxies with Radiation Hydrodynamics](http://arxiv.org/abs/1606.06281)
+* Shangguan: [Sub-kpc ALMA imaging of compact star-forming galaxies at z~2.5: revealing the formation of dense galactic cores in the progenitors of compact quiescent galaxies](http://arxiv.org/abs/1607.01011v1)
+
+***
 # 20160701
 * Hua: [The Black Hole - Bulge Mass Relation in Megamaser Host Galaxies](http://iopscience.iop.org/article/10.3847/0004-637X/825/1/3/meta)
 * Shangguan: A brief introduction of Herschel SPIRE photometry
