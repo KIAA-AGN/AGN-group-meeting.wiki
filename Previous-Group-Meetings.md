@@ -1,5 +1,10 @@
 ***
-# 2016078
+# 20160715
+* Shangguan: Dust Emission from the Quasar host galaxies (practice for Jingguangxia meeting talk)
+* Qiong: [SXDF-ALMA 2 Arcmin^2 Deep Survey: Resolving and Characterizing the Infrared Extragalactic Background Light Down to 0.5 mJy](http://arxiv.org/abs/1607.02331v1)
+
+***
+# 20160708
 * Jin: [Outflows Driven by Quasars in High-Redshift Galaxies with Radiation Hydrodynamics](http://arxiv.org/abs/1606.06281)
 * Shangguan: [Sub-kpc ALMA imaging of compact star-forming galaxies at z~2.5: revealing the formation of dense galactic cores in the progenitors of compact quiescent galaxies](http://arxiv.org/abs/1607.01011v1)
 
