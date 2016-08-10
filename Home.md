@@ -2,7 +2,8 @@ Welcome to the AGN-group-meeting wiki!
 
 The incoming group meeting is on Aug. 12, 2016. The schedule of the meeting is:
 
-* 
+* Man.:[The evolution of post-starburst galaxies from z = 2 to z = 0.5]
+(http://arxiv.org/pdf/1608.00588v1.pdf)
 * 
 * 
 
