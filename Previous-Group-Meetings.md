@@ -1,4 +1,9 @@
 ***
+# 20160812
+* Man.:[The evolution of post-starburst galaxies from z = 2 to z = 0.5](http://arxiv.org/pdf/1608.00588v1.pdf)
+* Shangguan: [Extreme star formation events in quasar hosts over 0.5<z<4](http://arxiv.org/abs/1607.06459)
+
+***
 # 20160715
 * Shangguan: Dust Emission from the Quasar host galaxies (practice for Jingguangxia meeting talk)
 * Qiong: [SXDF-ALMA 2 Arcmin^2 Deep Survey: Resolving and Characterizing the Infrared Extragalactic Background Light Down to 0.5 mJy](http://arxiv.org/abs/1607.02331v1)
