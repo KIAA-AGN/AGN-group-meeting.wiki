@@ -1,4 +1,10 @@
 ***
+# 20160819
+* Man.:[The Evolution of the Fractions of Quiescent and Star-forming Galaxies as a Function of Stellar Mass Since z=3: Increasing Importance of Massive, Dusty Star-forming Galaxies in the Early Universe](http://arxiv.org/abs/1606.04090)
+* Feige: [The Pan-STARRS1 distant z>5.6 quasar survey: more than 100 quasars within the first Gyr of the universe] (http://arxiv.org/abs/1608.03279v1)
+* Yulin: [Major mergers are not significant drivers of star formation or morphological transformation around the epoch of peak cosmic star formation](http://arxiv.org/abs/1608.03892v1)
+
+***
 # 20160812
 * Man.:[The evolution of post-starburst galaxies from z = 2 to z = 0.5](http://arxiv.org/pdf/1608.00588v1.pdf)
 * Shangguan: [Extreme star formation events in quasar hosts over 0.5<z<4](http://arxiv.org/abs/1607.06459)
