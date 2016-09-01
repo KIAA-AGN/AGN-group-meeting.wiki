@@ -1,4 +1,9 @@
 ***
+# 20160826
+* Shangguan: [The MOSDEF survey: AGN multi-wavelength identification, selection biases and host galaxy properties](http://arxiv.org/abs/1608.05890v1)
+* Dou Jing: [Star Formation and Gas Accretion in Nearby Galaxies](http://arxiv.org/pdf/1608.06735.pdf)
+
+***
 # 20160819
 * Man.:[The Evolution of the Fractions of Quiescent and Star-forming Galaxies as a Function of Stellar Mass Since z=3: Increasing Importance of Massive, Dusty Star-forming Galaxies in the Early Universe](http://arxiv.org/abs/1606.04090)
 * Feige: [The Pan-STARRS1 distant z>5.6 quasar survey: more than 100 quasars within the first Gyr of the universe] (http://arxiv.org/abs/1608.03279v1)
