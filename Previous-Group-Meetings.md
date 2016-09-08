@@ -1,4 +1,9 @@
 ***
+# 20160902
+* Hua: [Evidence of Bar-induced Secular Evolution in the Inner Regions of Stellar Discs in Galaxies: What Shapes Disc Galaxies?](http://mnras.oxfordjournals.org/cgi/content/short/462/4/3430?rss=1)
+* Yanxia: [Tracing the reionization epoch with ALMA: [CII] emission in z~7 galaxies] (http://arxiv.org/abs/1608.08837)
+
+***
 # 20160826
 * Shangguan: [The MOSDEF survey: AGN multi-wavelength identification, selection biases and host galaxy properties](http://arxiv.org/abs/1608.05890v1)
 * Dou Jing: [Star Formation and Gas Accretion in Nearby Galaxies](http://arxiv.org/pdf/1608.06735.pdf)
