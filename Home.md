@@ -3,7 +3,7 @@ Welcome to the AGN-group-meeting wiki!
 The incoming group meeting is on Sept. 9, 2016. The schedule of the meeting is:
 
 * Shangguan: [MUSE Reveals a Recent Merger in the Post-starburst Host Galaxy of the TDE ASASSN-14li](http://arxiv.org/abs/1609.00013)
-* 
+* Yulin: [Delayed triggering of radio Active Galactic Nuclei in gas-rich minor mergers in the local Universe](http://arxiv.org/abs/1608.04178)
 * 
 
 
