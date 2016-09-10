@@ -7,7 +7,7 @@ The incoming group meeting is on Sept. 16, 2016. The schedule of the meeting is:
 * 
 
 
-The schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
+The recent schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Group-Meetings)
 
