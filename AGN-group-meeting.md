@@ -4,6 +4,7 @@
 
 **Next one**: Sept. 16, 2016 
 
+***
 ### Schedule
 
 * 
