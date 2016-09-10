@@ -2,7 +2,7 @@
 
 **Venue**: 1st seminar room, KIAA
 
-**Next group meeting**: Sept. 16, 2016 
+**Next one**: Sept. 16, 2016 
 
 ### Schedule
 
