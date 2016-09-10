@@ -1,5 +1,5 @@
 ***
-### This is the group meeting schedule for 2016~2017 1st semester.
+### This is the AGN group meeting schedule for 2016~2017 1st semester.
 #### General suggestions:
 * One _junior students_ (undergraduates, 1st-3rd year graduates) provides a talk every month.
 * One _senior students_ (4th, 5th graduates and postdocs) provides a talk every two weeks.
