@@ -11,6 +11,3 @@
 # September
 ## 0916
 * Shangguan
-* 
-* 
-* 
