@@ -1,9 +1,9 @@
 ### Time: 
-  Every Friday 13:30~15:30
+  * Friday 13:30~15:30
 ### Venue: 
-  1st seminar room, KIAA
+  * 1st seminar room, KIAA
 ### Next group meeting
-  Sept. 16, 2016 
+  * Sept. 16, 2016 
 ### Schedule
 
 * 
