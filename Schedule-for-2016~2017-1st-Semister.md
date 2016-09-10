@@ -1,1 +1,1 @@
-# This is the schedule for 
+# Group Meeting Schedule
