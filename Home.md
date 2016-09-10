@@ -1,6 +1,6 @@
 Welcome to the AGN-group-meeting wiki!
 
-The incoming group meeting is on Sept. 9, 2016. The schedule of the meeting is:
+The incoming group meeting is on Sept. 16, 2016. The schedule of the meeting is:
 
 * 
 * 
