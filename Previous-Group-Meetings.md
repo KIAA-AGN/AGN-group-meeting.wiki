@@ -1,4 +1,10 @@
 ***
+# 20160909
+* Shangguan: [MUSE Reveals a Recent Merger in the Post-starburst Host Galaxy of the TDE ASASSN-14li](http://arxiv.org/abs/1609.00013)
+* Yulin: [Delayed triggering of radio Active Galactic Nuclei in gas-rich minor mergers in the local Universe](http://arxiv.org/abs/1608.04178)
+* Luis: [Is there a connection between Broad Absorption Line Quasars and Narrow Line Seyfert 1 galaxies?](http://arxiv.org/abs/1412.8256)
+
+***
 # 20160902
 * Hua: [Evidence of Bar-induced Secular Evolution in the Inner Regions of Stellar Discs in Galaxies: What Shapes Disc Galaxies?](http://mnras.oxfordjournals.org/cgi/content/short/462/4/3430?rss=1)
 * Yanxia: [Tracing the reionization epoch with ALMA: [CII] emission in z~7 galaxies] (http://arxiv.org/abs/1608.08837)
