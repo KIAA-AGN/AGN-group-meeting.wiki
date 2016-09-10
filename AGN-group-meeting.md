@@ -1,7 +1,9 @@
-### Time: Every Friday 13:30~15:30
-### Venue: 1st seminar room, KIAA
-
-### The incoming group meeting is on Sept. 16, 2016. The schedule of the meeting is:
+### Time: 
+Every Friday 13:30~15:30
+### Venue: 
+1st seminar room, KIAA
+### Next group meeting is on Sept. 16, 2016 
+### Schedule
 
 * 
 * 
