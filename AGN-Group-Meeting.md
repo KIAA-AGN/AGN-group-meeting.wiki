@@ -5,8 +5,8 @@
 ***
 ### Schedule (Sept. 16, 2016)
 
-* 
-* 
+* Shangguan: [The physical properties of Spitzer/IRS galaxies derived from their UV to 22 μm spectral energy distribution](http://arxiv.org/abs/1609.03040v1)
+* Shu: 
 * 
 
 
