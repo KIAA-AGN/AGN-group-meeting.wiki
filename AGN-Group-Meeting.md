@@ -3,7 +3,7 @@
 **Venue**: 1st seminar room, KIAA
 
 ***
-### Schedule (Sept. 23, 2016)
+### Schedule (Sept. 16, 2016)
 
 * 
 * 
