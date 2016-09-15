@@ -7,7 +7,7 @@
 
 * Shangguan: [The physical properties of Spitzer/IRS galaxies derived from their UV to 22 μm spectral energy distribution](http://arxiv.org/abs/1609.03040v1)
 * Shu: 
-* 
+* Yanxia:[The evolution of star formation histories of quiescent galaxies](http://arxiv.org/abs/1609.03572v1)
 
 
 The recent schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
