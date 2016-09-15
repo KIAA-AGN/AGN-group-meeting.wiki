@@ -6,7 +6,7 @@
 ### Schedule (Sept. 16, 2016)
 
 * Shangguan: [The physical properties of Spitzer/IRS galaxies derived from their UV to 22 μm spectral energy distribution](http://arxiv.org/abs/1609.03040v1)
-* Shu: 
+* Shu: [Observational Signatures of High-Redshift Quasars and Local Relics of Black Hole Seeds](http://arxiv.org/abs/1609.03562)
 * Yanxia:[The evolution of star formation histories of quiescent galaxies](http://arxiv.org/abs/1609.03572v1)
 
 
