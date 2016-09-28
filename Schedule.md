@@ -9,7 +9,12 @@
 * The rough schedule of the group meetings are determined at the _beginning_ of each month.
 
 
+# October
+* 1014: 
+* 1021: 
+* 1028: 
+
 # September
 * 0916: Shangguan Jinyi, Wang Shu, ...
 * 0923: No group meeting (Undergraduate symposium).
-* 0930: Shangguan,Yali, Smitha, Li Qiong...
+* 0930: No group meeting (BHOLE workshop).
