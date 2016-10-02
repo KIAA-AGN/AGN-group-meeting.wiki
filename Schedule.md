@@ -10,9 +10,9 @@
 
 
 # October
-* 1014: 
+* 1014: Shangguan, 
 * 1021: 
-* 1028: 
+* 1028: Shangguan, 
 
 # September
 * 0916: Shangguan Jinyi, Wang Shu, ...
