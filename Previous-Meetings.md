@@ -1,4 +1,10 @@
 ***
+# 20160916
+* Shangguan: [The physical properties of Spitzer/IRS galaxies derived from their UV to 22 μm spectral energy distribution](http://arxiv.org/abs/1609.03040v1) and [The Superluminous Transient ASASSN-15lh as a Tidal Disruption Event from a Kerr Black Hole](http://arxiv.org/abs/1609.02927)
+* Shu: [Observational Signatures of High-Redshift Quasars and Local Relics of Black Hole Seeds](http://arxiv.org/abs/1609.03562)
+* Yanxia:[The evolution of star formation histories of quiescent galaxies](http://arxiv.org/abs/1609.03572v1)
+
+***
 # 20160909
 * Shangguan: [MUSE Reveals a Recent Merger in the Post-starburst Host Galaxy of the TDE ASASSN-14li](http://arxiv.org/abs/1609.00013)
 * Yulin: [Delayed triggering of radio Active Galactic Nuclei in gas-rich minor mergers in the local Universe](http://arxiv.org/abs/1608.04178)
