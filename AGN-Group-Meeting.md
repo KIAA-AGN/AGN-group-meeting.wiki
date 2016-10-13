@@ -5,7 +5,7 @@
 ***
 ### Schedule (Oct. 14, 2016)
 
-* Shangguan: A selective review of EAAGN workshop
+* Shangguan: A selective review of EAAGN workshop and some recent progress
 * Yucheng: [The CALYMHA survey: Lya luminosity function and global escape fraction of Lya photons at z=2.23](http://adsabs.harvard.edu/abs/2016arXiv160905897S)
 * 
 
