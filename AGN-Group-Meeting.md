@@ -5,7 +5,7 @@
 ***
 ### Schedule (Oct. 14, 2016)
 
-* 
+* Shangguan: A selective review of EAAGN workshop
 * 
 * 
 
