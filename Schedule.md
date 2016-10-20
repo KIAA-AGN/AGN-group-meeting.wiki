@@ -11,7 +11,7 @@
 
 # October
 * 1014: Shangguan, Yucheng Guo
-* 1021: Feige Wang, Jinyi Yang, Jin Wu
+* 1021: Feige Wang, Jinyi Yang, Jin Wu, Jianan Li
 * 1028: Shangguan, 
 
 # September
