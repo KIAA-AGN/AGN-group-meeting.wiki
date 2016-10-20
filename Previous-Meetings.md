@@ -1,4 +1,9 @@
 ***
+# 20161014
+* Shangguan: A selective review of EAAGN workshop and some recent progress
+* Yucheng: [The CALYMHA survey: Lya luminosity function and global escape fraction of Lya photons at z=2.23](http://adsabs.harvard.edu/abs/2016arXiv160905897S)
+
+***
 # 20160916
 * Shangguan: [The physical properties of Spitzer/IRS galaxies derived from their UV to 22 μm spectral energy distribution](http://arxiv.org/abs/1609.03040v1) and [The Superluminous Transient ASASSN-15lh as a Tidal Disruption Event from a Kerr Black Hole](http://arxiv.org/abs/1609.02927)
 * Shu: [Observational Signatures of High-Redshift Quasars and Local Relics of Black Hole Seeds](http://arxiv.org/abs/1609.03562)
