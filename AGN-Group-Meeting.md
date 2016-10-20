@@ -6,8 +6,8 @@
 ### Schedule (Oct. 21, 2016)
 
 * Jin Wu : Second version pipeline of m2fs
-* 
-* 
+* Feige:[Extremely Red Quasars in BOSS](https://arxiv.org/abs/1609.07241)
+* Jinyi:[Chemical abundances of the Damped Lyman Alpha systems in the XQ-100 survey](https://arxiv.org/abs/1609.05968)
 
 The recent schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
 
