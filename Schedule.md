@@ -11,6 +11,7 @@
 
 ***
 # November
+* 1104: No group meeting (CAS annual meeting)
 * 1111: 
 * 1118: 
 * 1125: 
