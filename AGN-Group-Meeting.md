@@ -6,7 +6,7 @@
 ### Schedule (Oct. 28, 2016)
 
 * Shangguan: recent progress on the study of PG quasars
-* 
+* Yanxia: What produces the far-infrared/submm emission in the most luminous QSOs? (https://arxiv.org/abs/1610.07947)
 * 
 
 The recent schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
