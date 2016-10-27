@@ -12,9 +12,9 @@
 ***
 # November
 * 1104: No group meeting (CAS annual meeting)
-* 1111: 
+* 1111: Yulin Zhao
 * 1118: 
-* 1125: 
+* 1125: Yulin Zhao 
 
 # October
 * 1014: Shangguan, Yucheng Guo
