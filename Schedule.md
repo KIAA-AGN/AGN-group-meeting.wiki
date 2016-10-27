@@ -9,6 +9,13 @@
 * The rough schedule of the group meetings are determined at the _beginning_ of each month.
 
 
+***
+## 2016
+# November
+* 1111: 
+* 1118: 
+* 1125: 
+
 # October
 * 1014: Shangguan, Yucheng Guo
 * 1021: Feige Wang, Jinyi Yang, Jin Wu, Jianan Li
