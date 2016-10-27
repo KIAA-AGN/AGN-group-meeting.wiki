@@ -5,7 +5,7 @@
 ***
 ### Schedule (Oct. 28, 2016)
 
-* 
+* Shangguan: recent progress on the study of PG quasars
 * 
 * 
 
