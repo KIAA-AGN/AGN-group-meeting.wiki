@@ -1,4 +1,11 @@
 ***
+# 20161021
+* Jin Wu : Second version pipeline of m2fs
+* Feige:[Extremely Red Quasars in BOSS](https://arxiv.org/abs/1609.07241)
+* Jinyi:[Chemical abundances of the Damped Lyman Alpha systems in the XQ-100 survey](https://arxiv.org/abs/1609.05968)
+* Jianan:[Large Molecular Gas Reservoirs in Ancestors of Milky Way-Mass Galaxies 9 Billion Years Ago](https://arxiv.org/abs/1610.05313)
+
+***
 # 20161014
 * Shangguan: A selective review of EAAGN workshop and some recent progress
 * Yucheng: [The CALYMHA survey: Lya luminosity function and global escape fraction of Lya photons at z=2.23](http://adsabs.harvard.edu/abs/2016arXiv160905897S)
