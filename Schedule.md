@@ -12,9 +12,9 @@
 ***
 # November
 * 1104: No group meeting (CAS annual meeting)
-* 1111: Yulin Zhao, 
-* 1118: Shangguan, 
-* 1125: Yulin Zhao, 
+* 1111: No group meeting (Kavli forum)
+* 1118: Yulin Zhao, 
+* 1125: Shangguan, 
 
 # October
 * 1014: Shangguan, Yucheng Guo
