@@ -8,7 +8,7 @@
 * Shangguan: recent progress on the study of PG quasars
 * Yanxia: What produces the far-infrared/submm emission in the most luminous QSOs? (https://arxiv.org/abs/1610.07947)
 * Qiong Li: A Sightseeing Tour of mm Interferometry
-* Shu Wang: Lyα and UV Sizes of Green Pea Galaxies(https://arxiv.org/abs/1610.05767v1)
+* Shu Wang: [Lyα and UV Sizes of Green Pea Galaxies](https://arxiv.org/abs/1610.05767v1)
 
 The recent schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
 
