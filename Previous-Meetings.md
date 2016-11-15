@@ -1,4 +1,10 @@
 ***
+#20161028
+* Shangguan: recent progress on the study of PG quasars
+* Qiong Li: A Sightseeing Tour of mm Interferometry
+* Shu Wang: [Lyα and UV Sizes of Green Pea Galaxies](https://arxiv.org/abs/1610.05767v1)
+
+***
 # 20161021
 * Jin Wu : Second version pipeline of m2fs
 * Feige:[Extremely Red Quasars in BOSS](https://arxiv.org/abs/1609.07241)
