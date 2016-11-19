@@ -1,4 +1,9 @@
 ***
+#20161118
+* Feige: [No overdensity of Lyman Alpha Emitting Galaxies around a quasar at z~5.7](https://arxiv.org/abs/1611.02870)
+* Shangguan: PG quasars with HST images and [Herschel-ATLAS: Revealing dust build-up and decline across gas, dust and stellar mass selected samples: I. Scaling relations](https://arxiv.org/abs/1610.01038)
+
+***
 #20161028
 * Shangguan: recent progress on the study of PG quasars
 * Qiong Li: A Sightseeing Tour of mm Interferometry
