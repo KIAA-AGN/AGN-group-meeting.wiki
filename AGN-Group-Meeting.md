@@ -6,7 +6,7 @@
 ### Schedule (Nov. 25, 2016)
 
 * Yulin: [Host galaxies of luminous z∼0.6 quasars: Major mergers are not prevalent at the highest AGN luminosities](https://arxiv.org/abs/1611.06236)
-* 
+* Shangguan: [The Spatially Resolved [CII] Cooling Line Deficit in Galaxies](https://arxiv.org/abs/1611.01521)
 * 
 
 The recent schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
