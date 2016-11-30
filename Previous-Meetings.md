@@ -1,4 +1,11 @@
 ***
+#20161125
+* Yulin: [Host galaxies of luminous z∼0.6 quasars: Major mergers are not prevalent at the highest AGN luminosities](https://arxiv.org/abs/1611.06236)
+* Shangguan: [The Spatially Resolved [CII] Cooling Line Deficit in Galaxies](https://arxiv.org/abs/1611.01521)
+* Yucheng: [Statistical properties of diffuse Lyα haloes around star-forming galaxies at z ˜ 2](http://ads.bao.ac.cn/abs/2016MNRAS.457.2318M)
+* Qiong Li: [AGN-enhanced outflows in star-forming galaxies at 1.7<z<4.6: the low-ionization gas perspective](https://arxiv.org/abs/1611.05884)
+
+***
 #20161118
 * Feige: [No overdensity of Lyman Alpha Emitting Galaxies around a quasar at z~5.7](https://arxiv.org/abs/1611.02870)
 * Shangguan: PG quasars with HST images and [Herschel-ATLAS: Revealing dust build-up and decline across gas, dust and stellar mass selected samples: I. Scaling relations](https://arxiv.org/abs/1610.01038)
