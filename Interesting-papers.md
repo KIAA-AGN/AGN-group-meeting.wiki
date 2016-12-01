@@ -1,4 +1,10 @@
 ***
+#### 20161201
+[The Stellar Initial Mass Function in Early-Type Galaxies from Absorption Line Spectroscopy. III. Radial Gradients](https://arxiv.org/abs/1611.09859v1)
+
+[The Complete Infrared View of Active Galactic Nuclei from the 70-month Swift/BAT Catalog](https://arxiv.org/abs/1611.09858v1)
+
+***
 #### 20161129
 [Mass-Metallicity Relation for Local Analogs of High-Redshift galaxies: Implications for the Evolution of the Mass-Metallicity Relations](https://arxiv.org/abs/1611.08595v1)
 
