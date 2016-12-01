@@ -4,6 +4,8 @@
 
 [The Complete Infrared View of Active Galactic Nuclei from the 70-month Swift/BAT Catalog](https://arxiv.org/abs/1611.09858v1)
 
+[High Gas Surface Densities yet Low UV Attenuation in z ∼ 1 Disc Galaxies](https://arxiv.org/abs/1611.09938v1)
+
 ***
 #### 20161129
 [Mass-Metallicity Relation for Local Analogs of High-Redshift galaxies: Implications for the Evolution of the Mass-Metallicity Relations](https://arxiv.org/abs/1611.08595v1)
