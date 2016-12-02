@@ -10,11 +10,15 @@
 
 
 ***
+
+# December: 
+* 1209: Yulin Zhao
+
 # November
 * 1104: No group meeting (CAS annual meeting)
 * 1111: No group meeting (Kavli forum)
-* 1118: Yulin Zhao, Feige, 
-* 1125: Shangguan, 
+* 1118: Feige, 
+* 1125: Shangguan, Yulin Zhao
 
 # October
 * 1014: Shangguan, Yucheng Guo
