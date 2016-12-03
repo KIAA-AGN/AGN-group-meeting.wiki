@@ -1,4 +1,11 @@
 ***
+#20161202
+* Niankun: [Mass-Metallicity Relation for Local Analogs of High-Redshift galaxies: Implications for the Evolution of the Mass-Metallicity Relations](https://arxiv.org/abs/1611.08595)
+* Qian Yang: [Spectral Evolution in High Redshift Quasars from the Final BOSS Sample](https://arxiv.org/pdf/1611.08884v1.pdf)
+* Jianan Li:[The spatially resolved star formation relation in two HI-rich galaxies with central post-starburst signature](https://arxiv.org/abs/1611.07672)
+
+
+***
 #20161125
 * Yulin: [Host galaxies of luminous z∼0.6 quasars: Major mergers are not prevalent at the highest AGN luminosities](https://arxiv.org/abs/1611.06236)
 * Shangguan: [The Spatially Resolved [CII] Cooling Line Deficit in Galaxies](https://arxiv.org/abs/1611.01521)
