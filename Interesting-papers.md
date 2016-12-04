@@ -2,6 +2,8 @@
 #### 20161202
 [Evidence for a constant IMF as a function of radius in two massive ETGs](https://arxiv.org/abs/1612.00364v1)
 
+[The Stellar Initial Mass Function in Early-Type Galaxies From Absorption Line Spectroscopy. IV. A Super-Salpeter IMF in the center of NGC 1407 from Non-Parametric Models](https://arxiv.org/abs/1612.00013v1)
+
 [Kinematics of the ionized and molecular gas in nearby luminous infrared interacting galaxies](https://arxiv.org/abs/1611.03863v2)
 
 ***
