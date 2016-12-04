@@ -1,4 +1,10 @@
 ***
+#### 20161202
+[Evidence for a constant IMF as a function of radius in two massive ETGs](https://arxiv.org/abs/1612.00364v1)
+
+[Kinematics of the ionized and molecular gas in nearby luminous infrared interacting galaxies](https://arxiv.org/abs/1611.03863v2)
+
+***
 #### 20161201
 [The Stellar Initial Mass Function in Early-Type Galaxies from Absorption Line Spectroscopy. III. Radial Gradients](https://arxiv.org/abs/1611.09859v1)
 
