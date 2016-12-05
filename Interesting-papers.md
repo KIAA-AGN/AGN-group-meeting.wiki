@@ -1,4 +1,8 @@
 ***
+#### 20161205
+[Quasar Host Galaxies and the MSMBH - σ∗ Relation](https://arxiv.org/abs/1612.00528v1)
+
+***
 #### 20161202
 [ALMA Observations Show Major Mergers Among the Host Galaxies of Fast-growing, High-redshift Supermassive Black Holes](https://arxiv.org/abs/1612.00010v1)
 
