@@ -1,5 +1,7 @@
 ***
 #### 20161202
+[ALMA Observations Show Major Mergers Among the Host Galaxies of Fast-growing, High-redshift Supermassive Black Holes](https://arxiv.org/abs/1612.00010v1)
+
 [Evidence for a constant IMF as a function of radius in two massive ETGs](https://arxiv.org/abs/1612.00364v1)
 
 [The Stellar Initial Mass Function in Early-Type Galaxies From Absorption Line Spectroscopy. IV. A Super-Salpeter IMF in the center of NGC 1407 from Non-Parametric Models](https://arxiv.org/abs/1612.00013v1)
