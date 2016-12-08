@@ -5,7 +5,7 @@
 ***
 ### Schedule (Dec. 9, 2016)
 * Yuming: [Hiding in Plain Sight - Recovering Clusters of Galaxies with the Strongest AGN in Their Cores](https://arxiv.org/pdf/1611.07996v1.pdf)
-* 
+* Yanxia: [SDSS-IV MaNGA: The Impact of Diffuse Ionized Gas on Emission-line Ratios, Interpretation of Diagnostic Diagrams, and Gas Metallicity Measurements] (https://arxiv.org/pdf/1612.02000v1.pdf)
 * 
 
 The recent schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
