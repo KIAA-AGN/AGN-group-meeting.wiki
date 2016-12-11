@@ -4,6 +4,8 @@
 
 [Recalibration of the MBH−σ⋆ Relation for AGN](https://arxiv.org/abs/1612.02815v1)
 
+[AGNfitter: A Bayesian MCMC Approach to Fitting Spectral Energy Distributions of AGNs](http://iopscience.iop.org/0004-637X/833/1/98)
+
 ***
 #### 20161208
 [A massive, quiescent, population II galaxy at a redshift of 2.1](https://arxiv.org/abs/1612.02001v1)
