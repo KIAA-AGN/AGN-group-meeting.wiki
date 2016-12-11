@@ -1,4 +1,14 @@
 ***
+#### 20161209
+[Obscured Active Galactic Nuclei triggered in compact star-forming galaxies](https://arxiv.org/abs/1612.02429v1)
+
+[Recalibration of the MBH−σ⋆ Relation for AGN](https://arxiv.org/abs/1612.02815v1)
+
+***
+#### 20161208
+[A massive, quiescent, population II galaxy at a redshift of 2.1](https://arxiv.org/abs/1612.02001v1)
+
+***
 #### 20161205
 [Quasar Host Galaxies and the MSMBH - σ∗ Relation](https://arxiv.org/abs/1612.00528v1)
 
