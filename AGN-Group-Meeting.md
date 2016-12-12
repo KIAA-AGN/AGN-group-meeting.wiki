@@ -4,7 +4,7 @@
 
 ***
 ### Schedule (Dec. 16, 2016)
-* 
+* Shangguan: [Obscured Active Galactic Nuclei triggered in compact star-forming galaxies](https://arxiv.org/abs/1612.02429v1) and [AGNfitter: A Bayesian MCMC Approach to Fitting Spectral Energy Distributions of AGNs](http://iopscience.iop.org/0004-637X/833/1/98)
 * 
 * 
 
