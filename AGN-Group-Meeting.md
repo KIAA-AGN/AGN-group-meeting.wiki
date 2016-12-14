@@ -4,7 +4,7 @@
 
 ***
 ### Schedule (Dec. 16, 2016)
-* Shangguan: [AGNfitter: A Bayesian MCMC Approach to Fitting Spectral Energy Distributions of AGNs](http://iopscience.iop.org/0004-637X/833/1/98)
+* Shangguan: [Herschel far-infrared photometry of the Swift Burst Alert Telescope active galactic nuclei sample of the local universe - III. Global star-forming properties and the lack of a connection to nuclear activity](https://arxiv.org/abs/1612.03941v1) and [AGNfitter: A Bayesian MCMC Approach to Fitting Spectral Energy Distributions of AGNs](http://iopscience.iop.org/0004-637X/833/1/98)
 * 
 * 
 
