@@ -2,6 +2,10 @@
 #### 20161214
 [Herschel far-infrared photometry of the Swift Burst Alert Telescope active galactic nuclei sample of the local universe - III. Global star-forming properties and the lack of a connection to nuclear activity](https://arxiv.org/abs/1612.03941v1)
 
+[Silicate Dust in Active Galactic Nuclei](https://arxiv.org/abs/1612.04293v1)
+
+[How to get cool in the heat: comparing analytic models of hot, cold, and cooling gas in haloes and galaxies with EAGLE](https://arxiv.org/abs/1608.04389v2)
+
 ***
 #### 20161213
 [AGN-Host Connection at 0.5<z<2.5: A rapid evolution of AGN fraction in red galaxies during the last 10 Gyr](https://arxiv.org/abs/1612.03179v1)
