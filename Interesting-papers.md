@@ -4,6 +4,8 @@
 
 [ALMA observations of atomic carbon in z~4 dusty star-forming galaxies](https://arxiv.org/abs/1612.04380v1)
 
+[iPTF Discovery of the Rapid "Turn On" of a Luminous Quasar](https://arxiv.org/abs/1612.04830v1)
+
 ***
 #### 20161214
 [Herschel far-infrared photometry of the Swift Burst Alert Telescope active galactic nuclei sample of the local universe - III. Global star-forming properties and the lack of a connection to nuclear activity](https://arxiv.org/abs/1612.03941v1)
