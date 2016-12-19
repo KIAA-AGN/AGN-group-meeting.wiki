@@ -1,3 +1,7 @@
+***
+#### 20161219
+[The Size Evolution of Star-forming Galaxies Since z~7 Using ZFOURGE](https://arxiv.org/abs/1612.05262v1)
+
 *** 
 #### 20161216
 [Active Galactic Nuclei from HeII: a more complete census of AGN in SDSS galaxies yields a new population of low-luminosity AGN in highly star-forming galaxies](https://arxiv.org/abs/1612.04815v1)
