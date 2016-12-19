@@ -1,4 +1,10 @@
 ***
+#20161216
+* Yuanhang: [The assembly of ‘normal’ galaxies at z ∼ 7 probed by ALMA](http://mnras.oxfordjournals.org/content/452/1/54.full#xref-ref-38-1)
+* Shangguan: [Herschel far-infrared photometry of the Swift Burst Alert Telescope active galactic nuclei sample of the local universe - III. Global star-forming properties and the lack of a connection to nuclear activity](https://arxiv.org/abs/1612.03941v1) and [AGNfitter: A Bayesian MCMC Approach to Fitting Spectral Energy Distributions of AGNs](http://iopscience.iop.org/0004-637X/833/1/98)
+* Jinyi Yang: [Mg II Absorption at 2<z<7 with Magellan/FIRE, III. Full Statistics of Absorption Towards 100 High-Redshift QSOs](https://arxiv.org/abs/1612.02829)
+
+***
 #20161209
 * Yuming: [Hiding in Plain Sight - Recovering Clusters of Galaxies with the Strongest AGN in Their Cores](https://arxiv.org/pdf/1611.07996v1.pdf)
 * Yanxia: [SDSS-IV MaNGA: The Impact of Diffuse Ionized Gas on Emission-line Ratios, Interpretation of Diagnostic Diagrams, and Gas Metallicity Measurements] (https://arxiv.org/pdf/1612.02000v1.pdf)
