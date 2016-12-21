@@ -1,6 +1,7 @@
 ***
 #### 20161220
 [Fading AGN Candidates: AGN Histories and Outflow Signatures](https://arxiv.org/abs/1612.06006v1)
+[When Feedback Fails: The Scaling and Saturation of Star Formation Efficiency](https://arxiv.org/abs/1612.05635v1)
 
 ***
 #### 20161219
