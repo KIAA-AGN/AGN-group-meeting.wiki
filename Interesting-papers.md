@@ -1,4 +1,10 @@
 ***
+#### 20161221
+[Does feedback help or hinder star formation? The effect of photoionisation on star formation in Giant Molecular Clouds](https://arxiv.org/abs/1612.06381v1)
+
+[Testing the presence of multiple photometric components in nearby early-type galaxies using SDSS](https://arxiv.org/abs/1612.06495v1)
+
+***
 #### 20161220
 [Fading AGN Candidates: AGN Histories and Outflow Signatures](https://arxiv.org/abs/1612.06006v1)
 
