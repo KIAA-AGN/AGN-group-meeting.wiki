@@ -1,4 +1,8 @@
 ***
+#### 20161220
+[Fading AGN Candidates: AGN Histories and Outflow Signatures](https://arxiv.org/abs/1612.06006v1)
+
+***
 #### 20161219
 [The Size Evolution of Star-forming Galaxies Since z~7 Using ZFOURGE](https://arxiv.org/abs/1612.05262v1)
 
