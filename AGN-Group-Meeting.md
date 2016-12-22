@@ -4,7 +4,7 @@
 
 ***
 ### Schedule (Dec. 23, 2016)
-* 
+* Shu:[iPTF Discovery of the Rapid "Turn On" of a Luminous Quasar](https://arxiv.org/abs/1612.04830v1)
 * 
 * 
 
