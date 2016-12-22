@@ -6,7 +6,7 @@
 ### Schedule (Dec. 23, 2016)
 * Shu: [iPTF Discovery of the Rapid "Turn On" of a Luminous Quasar](https://arxiv.org/abs/1612.04830v1)
 * Feige: Pan-STARRS survey
-* 
+* Jianan: [ALMA observations of atomic carbon in z~4 dusty star-forming galaxies](https://arxiv.org/abs/1612.04380)
 
 
 The recent schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
