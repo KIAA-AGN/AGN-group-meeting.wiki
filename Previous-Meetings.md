@@ -1,4 +1,10 @@
 ***
+#20161223
+* Shu: [iPTF Discovery of the Rapid "Turn On" of a Luminous Quasar](https://arxiv.org/abs/1612.04830v1)
+* Feige: Pan-STARRS survey
+* Jianan: [ALMA observations of atomic carbon in z~4 dusty star-forming galaxies](https://arxiv.org/abs/1612.04380)
+
+***
 #20161216
 * Yuanhang: [The assembly of ‘normal’ galaxies at z ∼ 7 probed by ALMA](http://mnras.oxfordjournals.org/content/452/1/54.full#xref-ref-38-1)
 * Shangguan: [Herschel far-infrared photometry of the Swift Burst Alert Telescope active galactic nuclei sample of the local universe - III. Global star-forming properties and the lack of a connection to nuclear activity](https://arxiv.org/abs/1612.03941v1) and [AGNfitter: A Bayesian MCMC Approach to Fitting Spectral Energy Distributions of AGNs](http://iopscience.iop.org/0004-637X/833/1/98)
