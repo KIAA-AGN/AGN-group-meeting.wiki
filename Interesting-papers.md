@@ -1,6 +1,11 @@
 ***
 #### 20161228
 [Molecular outflows in local ULIRGs: energetics from multi-transition OH analysis](https://arxiv.org/abs/1612.08181v1)
+[Chandra Survey of Nearby Galaxies: The Catalog](https://arxiv.org/abs/1612.08507v1)
+
+***
+#### 20161222
+[Dust-Deficient Palomar-Green Quasars and the Diversity of AGN Intrinsic IR Emission](https://arxiv.org/abs/1612.06857v1)
 
 ***
 #### 20161221
