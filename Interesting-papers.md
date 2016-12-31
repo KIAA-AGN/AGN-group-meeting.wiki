@@ -1,4 +1,8 @@
 ***
+#### 20161230
+[Detection of Time Lags Between Quasar Continuum Emission Bands based on Pan-STARRS Light-curves](https://arxiv.org/abs/1612.08747v1)
+
+***
 #### 20161228
 [Molecular outflows in local ULIRGs: energetics from multi-transition OH analysis](https://arxiv.org/abs/1612.08181v1)
 
