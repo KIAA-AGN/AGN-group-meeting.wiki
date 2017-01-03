@@ -6,6 +6,8 @@
 
 [A universal minimal mass scale for present-day central black holes](https://arxiv.org/abs/1701.00415v1)
 
+[Deep-HiTS: Rotation Invariant Convolutional Neural Network for Transient Detection](https://arxiv.org/abs/1701.00458v1)
+
 ***
 #### 20161230
 [Detection of Time Lags Between Quasar Continuum Emission Bands based on Pan-STARRS Light-curves](https://arxiv.org/abs/1612.08747v1)
