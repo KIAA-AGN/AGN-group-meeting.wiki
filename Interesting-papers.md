@@ -2,6 +2,10 @@
 #### 20170103
 [A Method to Measure the Unbiased Decorrelation Timescale of the AGN Variable Signal from Structure Functions](https://arxiv.org/abs/1701.00005v1)
 
+[The European Far-Infrared Space Roadmap](https://arxiv.org/abs/1701.00366v1)
+
+[A universal minimal mass scale for present-day central black holes](https://arxiv.org/abs/1701.00415v1)
+
 ***
 #### 20161230
 [Detection of Time Lags Between Quasar Continuum Emission Bands based on Pan-STARRS Light-curves](https://arxiv.org/abs/1612.08747v1)
