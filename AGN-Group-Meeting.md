@@ -4,8 +4,8 @@
 
 ***
 ### Schedule (Dec. 30, 2016)
-* Shangguan: [Dust-Deficient Palomar-Green Quasars and the Diversity of AGN Intrinsic IR Emission](https://arxiv.org/abs/1612.06857v1)
-* Yanxia: Work progress in measuring PAH emissions. 
+* 
+* 
 * 
 
 
