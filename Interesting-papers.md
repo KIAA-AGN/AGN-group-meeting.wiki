@@ -1,4 +1,14 @@
 ***
+#### 20170105
+[A direct localization of a fast radio burst and its host](http://www.nature.com/nature/journal/v541/n7635/full/nature20797.html)
+
+***
+#### 20170104
+[A New Compton-thick AGN in our Cosmic Backyard: Unveiling the Buried Nucleus in NGC 1448 with NuSTAR](https://arxiv.org/abs/1701.00497)
+
+[ALMA reveals Strong [CII] emission in a galaxy embedded in a giant Lyman-alpha blob at z=3.1](https://arxiv.org/abs/1701.00043v1)
+
+***
 #### 20170103
 [A Method to Measure the Unbiased Decorrelation Timescale of the AGN Variable Signal from Structure Functions](https://arxiv.org/abs/1701.00005v1)
 
