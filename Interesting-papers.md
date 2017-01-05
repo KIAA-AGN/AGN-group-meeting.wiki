@@ -2,6 +2,8 @@
 #### 20170105
 [A direct localization of a fast radio burst and its host](http://www.nature.com/nature/journal/v541/n7635/full/nature20797.html)
 
+[Shutting down or powering up a (U)LIRG? Merger components in distinctly different evolutionary states in IRAS 19115-2124 (The Bird)](https://arxiv.org/abs/1701.00890v1)
+
 ***
 #### 20170104
 [A New Compton-thick AGN in our Cosmic Backyard: Unveiling the Buried Nucleus in NGC 1448 with NuSTAR](https://arxiv.org/abs/1701.00497)
