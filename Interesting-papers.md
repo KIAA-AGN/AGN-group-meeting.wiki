@@ -8,6 +8,8 @@
 
 [ALMA reveals Strong [CII] emission in a galaxy embedded in a giant Lyman-alpha blob at z=3.1](https://arxiv.org/abs/1701.00043v1)
 
+[Interpreting the Local Stellar Surface Density - Gas Surface Density - Gas Phase Metallicity Relation with A Local Leaky-box Model](https://arxiv.org/abs/1701.00003v1)
+
 ***
 #### 20170103
 [A Method to Measure the Unbiased Decorrelation Timescale of the AGN Variable Signal from Structure Functions](https://arxiv.org/abs/1701.00005v1)
