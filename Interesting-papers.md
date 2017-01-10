@@ -1,4 +1,10 @@
 ***
+#### 20170109
+[Thermal Pressure in the Cold Neutral Medium of Nearby Galaxies](https://arxiv.org/abs/1701.01438v1)
+
+
+
+***
 #### 20170105
 [A direct localization of a fast radio burst and its host](http://www.nature.com/nature/journal/v541/n7635/full/nature20797.html)
 
