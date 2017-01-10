@@ -1,4 +1,9 @@
 ***
+#20170106
+* Rui: [Chandra Survey of Nearby Galaxies: The Catalog](https://arxiv.org/abs/1612.08507v1)
+* Jin: [On the Accretion Rates and Radiative Efficiencies of the Highest Redshift Quasars](https://arxiv.org/abs/1611.00772)
+
+***
 #20161230
 * Shangguan: [Dust-Deficient Palomar-Green Quasars and the Diversity of AGN Intrinsic IR Emission](https://arxiv.org/abs/1612.06857v1)
 * Yanxia: Work progress in measuring PAH emissions. 
