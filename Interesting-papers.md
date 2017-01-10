@@ -6,6 +6,8 @@
 
 [Extremely Red Submillimeter Galaxies: New z>~4-6 Candidates Discovered using ALMA and Jansky VLA](https://arxiv.org/abs/1701.01448v1)
 
+[The Role of Host Galaxy for the Environmental Dependence of Active Nuclei in Local Galaxies](https://arxiv.org/abs/1610.09890v2)
+
 ***
 #### 20170106
 [Gas inflows towards the nucleus of the Seyfert 2 galaxy NGC1667](https://arxiv.org/abs/1701.00865v1)
