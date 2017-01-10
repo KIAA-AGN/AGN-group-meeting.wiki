@@ -6,6 +6,8 @@
 #### 20170106
 [Gas inflows towards the nucleus of the Seyfert 2 galaxy NGC1667](https://arxiv.org/abs/1701.00865v1)
 
+[The link between galaxy and black hole growth in the EAGLE simulation](https://arxiv.org/abs/1701.01122v1)
+
 ***
 #### 20170105
 [A direct localization of a fast radio burst and its host](http://www.nature.com/nature/journal/v541/n7635/full/nature20797.html)
