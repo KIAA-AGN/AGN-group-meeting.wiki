@@ -3,9 +3,9 @@
 **Venue**: 1st seminar room, KIAA
 
 ***
-### Schedule (Jan. 6, 2017)
-* Rui: [Chandra Survey of Nearby Galaxies: The Catalog](https://arxiv.org/abs/1612.08507v1)
-* Jin: [On the Accretion Rates and Radiative Efficiencies of the Highest Redshift Quasars](https://arxiv.org/abs/1611.00772)
+### Schedule (Jan. 13, 2017)
+* 
+* 
 * 
 
 
