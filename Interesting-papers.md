@@ -2,7 +2,9 @@
 #### 20170109
 [Thermal Pressure in the Cold Neutral Medium of Nearby Galaxies](https://arxiv.org/abs/1701.01438v1)
 
-
+***
+#### 20170106
+[Gas inflows towards the nucleus of the Seyfert 2 galaxy NGC1667](https://arxiv.org/abs/1701.00865v1)
 
 ***
 #### 20170105
