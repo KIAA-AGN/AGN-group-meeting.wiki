@@ -4,7 +4,7 @@
 
 ***
 ### Schedule (Jan. 13, 2017)
-* 
+* Xiaotong: [Bright [CII] and dust emission in three z>6.6 quasar host galaxies observed by ALMA](https://arxiv.org/abs/1511.07432)
 * 
 * 
 
