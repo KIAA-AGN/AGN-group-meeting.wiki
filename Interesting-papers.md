@@ -8,6 +8,8 @@
 
 [The HIX galaxy survey I: Study of the most gas rich galaxies from HIPASS](https://arxiv.org/abs/1701.02447v1)
 
+[Forming disc galaxies in major mergers II. The central mass concentration problem and a comparison of GADGET3 with GIZMO](https://arxiv.org/abs/1701.02685v1)
+
 ***
 #### 20170111
 [On the dust and gas components of the z=2.8 gravitationally lensed quasar host RX J0911.4+0551](https://arxiv.org/abs/1609.03271v2)
