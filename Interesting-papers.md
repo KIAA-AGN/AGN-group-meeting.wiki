@@ -6,6 +6,8 @@
 
 [The stellar mass assembly of galaxies in the Illustris simulation: growth by mergers and the spatial distribution of accreted stars](https://arxiv.org/abs/1511.08804v2)
 
+[The HIX galaxy survey I: Study of the most gas rich galaxies from HIPASS](https://arxiv.org/abs/1701.02447v1)
+
 ***
 #### 20170111
 [On the dust and gas components of the z=2.8 gravitationally lensed quasar host RX J0911.4+0551](https://arxiv.org/abs/1609.03271v2)
