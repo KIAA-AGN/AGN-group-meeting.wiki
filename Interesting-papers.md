@@ -1,4 +1,10 @@
 ***
+#### 20170112
+[The Auriga Project: the properties and formation mechanisms of disc galaxies across cosmic time](https://arxiv.org/abs/1610.01159v2)
+
+[BAT AGN Spectroscopic Survey - IV: Near-Infrared Coronal Lines, Hidden Broad Lines, and Correlation with Hard X-ray Emission](https://arxiv.org/abs/1701.02755v1)
+
+***
 #### 20170109
 [Thermal Pressure in the Cold Neutral Medium of Nearby Galaxies](https://arxiv.org/abs/1701.01438v1)
 
