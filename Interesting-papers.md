@@ -4,6 +4,14 @@
 
 [BAT AGN Spectroscopic Survey - IV: Near-Infrared Coronal Lines, Hidden Broad Lines, and Correlation with Hard X-ray Emission](https://arxiv.org/abs/1701.02755v1)
 
+[The stellar mass assembly of galaxies in the Illustris simulation: growth by mergers and the spatial distribution of accreted stars](https://arxiv.org/abs/1511.08804v2)
+
+***
+#### 20170111
+[On the dust and gas components of the z=2.8 gravitationally lensed quasar host RX J0911.4+0551](https://arxiv.org/abs/1609.03271v2)
+
+[Log-normal star formation histories in simulated and observed galaxies](https://arxiv.org/abs/1701.02308v1)
+
 ***
 #### 20170109
 [Thermal Pressure in the Cold Neutral Medium of Nearby Galaxies](https://arxiv.org/abs/1701.01438v1)
