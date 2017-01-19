@@ -1,5 +1,7 @@
 ***
 #### 20170119
+[A Model for the Origin of Bursty Star Formation in Galaxies](https://arxiv.org/abs/1701.04824v1)
+
 [Growing supermassive black holes in the late stages of galaxy mergers are heavily obscured](https://arxiv.org/abs/1701.04825v1)
 
 ***
