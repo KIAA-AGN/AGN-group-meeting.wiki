@@ -14,6 +14,8 @@
 
 [Eight new luminous z > 6 quasars selected via SED model fitting of VISTA, WISE and Dark Energy Survey Year 1 Observations](https://arxiv.org/abs/1701.04852v1)
 
+[Star formation in AGNs at the hundred parsec scale using MIR high resolution images](https://arxiv.org/abs/1701.05048v1)
+
 ***
 #### 20170112
 [The Auriga Project: the properties and formation mechanisms of disc galaxies across cosmic time](https://arxiv.org/abs/1610.01159v2)
