@@ -1,4 +1,8 @@
 ***
+#### 201701222
+[The case for cases B and C: intrinsic hydrogen line ratios of the broad-line region of active galactic nuclei, reddenings, and accretion disc sizes](https://arxiv.org/abs/1512.09291v3)
+
+***
 #### 20170120
 [The far infra-red SEDs of main sequence and starburst galaxies](https://arxiv.org/abs/1607.05717v2)
 
