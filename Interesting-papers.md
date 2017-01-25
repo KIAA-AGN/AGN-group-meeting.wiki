@@ -1,4 +1,8 @@
 ***
+#### 20170125
+[Resolving the age bimodality of galaxy stellar populations on kpc scales](https://arxiv.org/abs/1701.06570v1)
+
+***
 #### 201701222
 [The case for cases B and C: intrinsic hydrogen line ratios of the broad-line region of active galactic nuclei, reddenings, and accretion disc sizes](https://arxiv.org/abs/1512.09291v3)
 
