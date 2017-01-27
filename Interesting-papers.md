@@ -1,4 +1,8 @@
 ***
+#### 20170127
+[Angular momentum evolution of galaxies over the past 10-Gyr: A MUSE and KMOS dynamical survey of 400 star-forming galaxies from z=0.3-1.7](https://arxiv.org/abs/1701.07448v1)
+
+***
 #### 20170125
 [Resolving the age bimodality of galaxy stellar populations on kpc scales](https://arxiv.org/abs/1701.06570v1)
 
