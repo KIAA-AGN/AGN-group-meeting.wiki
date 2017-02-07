@@ -33,6 +33,10 @@
 [Star formation in AGNs at the hundred parsec scale using MIR high resolution images](https://arxiv.org/abs/1701.05048v1)
 
 ***
+#### 20170118
+[The challenging task of determining star formation rates: the case of a massive stellar burst in the brightest cluster galaxy of Phoenix galaxy cluster](https://arxiv.org/abs/1611.02562v2)
+
+***
 #### 20170116
 [X-ray spectral properties of seven heavily obscured Seyfert 2 galaxies](https://arxiv.org/abs/1701.03938v1)
 
