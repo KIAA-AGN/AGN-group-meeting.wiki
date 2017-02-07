@@ -36,6 +36,8 @@
 #### 20170116
 [X-ray spectral properties of seven heavily obscured Seyfert 2 galaxies](https://arxiv.org/abs/1701.03938v1)
 
+[Studying distant galaxies: A Handbook of Methods and Analyses](https://arxiv.org/abs/1701.03794v1)
+
 ***
 #### 20170112
 [The Auriga Project: the properties and formation mechanisms of disc galaxies across cosmic time](https://arxiv.org/abs/1610.01159v2)
