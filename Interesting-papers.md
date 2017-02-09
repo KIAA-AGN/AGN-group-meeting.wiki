@@ -2,6 +2,8 @@
 #### 20170208
 [The JCMT Nearby Galaxies Legacy Survey -- XI. -- Environmental Variations in the Atomic and Molecular Gas Radial Profiles of Nearby Spiral Galaxies](https://arxiv.org/abs/1702.02118v1)
 
+[Investigating early-type galaxy evolution with a multiwavelength approach. II. The UV structure of 11 galaxies with Swift-UVOT](https://arxiv.org/abs/1702.02013v1)
+
 ***
 #### 20170207
 [Lighthouse in the Dust: Infrared Echoes of Periodic Emission from Massive Black Hole Binaries](https://arxiv.org/abs/1702.01219v1)
