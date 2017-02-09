@@ -1,5 +1,9 @@
 ***
 #### 20170208
+[Too small to succeed: the difficulty of sustaining star formation in low-mass haloes](https://arxiv.org/abs/1702.01760v1)
+
+[Selection bias in dynamically-measured supermassive black hole samples: Scaling relations and correlations between residuals in semi-analytic galaxy formation models](https://arxiv.org/abs/1702.01762v1)
+
 [The JCMT Nearby Galaxies Legacy Survey -- XI. -- Environmental Variations in the Atomic and Molecular Gas Radial Profiles of Nearby Spiral Galaxies](https://arxiv.org/abs/1702.02118v1)
 
 [Investigating early-type galaxy evolution with a multiwavelength approach. II. The UV structure of 11 galaxies with Swift-UVOT](https://arxiv.org/abs/1702.02013v1)
