@@ -1,5 +1,9 @@
 ***
 #### 20170210
+[A tidal disruption event in the nearby ultra-luminous infrared galaxy F01004-2237](https://arxiv.org/abs/1702.02573v1)
+
+***
+#### 20170209
 [Modelling the UV to radio SEDs of nearby star-forming galaxies: new Parsec SSP for Grasil](https://arxiv.org/abs/1702.02230v1)
 
 [An intermediate-mass black hole in the centre of the globular cluster 47 Tucanae](https://arxiv.org/abs/1702.02149v1)
