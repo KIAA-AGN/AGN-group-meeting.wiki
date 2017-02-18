@@ -5,6 +5,10 @@
 [Kennicutt-Schmidt relation variety and star-forming cloud fraction](https://arxiv.org/abs/1702.04820v1)
 
 ***
+#### 20170215
+[The compact, ~1 kpc host galaxy of a quasar at z=7.1](https://arxiv.org/abs/1702.03852v1)
+
+***
 #### 20170210
 [A tidal disruption event in the nearby ultra-luminous infrared galaxy F01004-2237](https://arxiv.org/abs/1702.02573v1)
 
