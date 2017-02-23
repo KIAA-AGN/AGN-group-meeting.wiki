@@ -3,8 +3,10 @@
 **Venue**: 1st seminar room, KIAA
 
 ***
-# The group meeting is over for this semester
-
+# The AGN group meeting 2016~2017 2nd semester
+* 
+* 
+* 
 
 
 The recent schedule of the group meeting is [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Schedule)
