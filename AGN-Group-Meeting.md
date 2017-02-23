@@ -4,7 +4,7 @@
 
 ***
 ### AGN group meeting in 2016-2017 2nd semester
-* 
+* Shu: [Angular momentum evolution of galaxies over the past 10-Gyr: A MUSE and KMOS dynamical survey of 400 star-forming galaxies from z=0.3-1.7](https://arxiv.org/abs/1701.07448v1)
 * 
 * 
 
