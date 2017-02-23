@@ -3,7 +3,7 @@
 **Venue**: 1st seminar room, KIAA
 
 ***
-# The AGN group meeting 2016~2017 2nd semester
+# 2016~2017 2nd semester
 * 
 * 
 * 
