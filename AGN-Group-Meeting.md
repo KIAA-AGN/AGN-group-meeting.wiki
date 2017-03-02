@@ -1,6 +1,8 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
+### 20170303
+* Yanxia:[VALES: III. The calibration between the dust continuum and interstellar gas content of star-forming galaxies](https://arxiv.org/abs/1702.07350)
 
 ***
 ### 20170224
