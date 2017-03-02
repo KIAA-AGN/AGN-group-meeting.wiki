@@ -3,6 +3,7 @@
 **Venue**: 1st seminar room, KIAA
 ### 20170303
 * Yanxia:[VALES: III. The calibration between the dust continuum and interstellar gas content of star-forming galaxies](https://arxiv.org/abs/1702.07350)
+* Qiong:[The compact, ~1 kpc host galaxy of a quasar at z=7.1](https://arxiv.org/abs/1702.03852)
 
 ***
 ### 20170224
