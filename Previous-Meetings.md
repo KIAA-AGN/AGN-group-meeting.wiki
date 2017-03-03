@@ -1,4 +1,15 @@
 ***
+#20170303
+* Yanxia:[VALES: III. The calibration between the dust continuum and interstellar gas content of star-forming galaxies](https://arxiv.org/abs/1702.07350)
+* Qiong:[The compact, ~1 kpc host galaxy of a quasar at z=7.1](https://arxiv.org/abs/1702.03852)
+
+***
+#20170224
+* Shu: [Angular momentum evolution of galaxies over the past 10-Gyr: A MUSE and KMOS dynamical survey of 400 star-forming galaxies from z=0.3-1.7](https://arxiv.org/abs/1701.07448v1)
+* Shangguan: [The selective effect of environment on the atomic and molecular gas-to-dust ratio of nearby galaxies in the Herschel Reference Survey](http://adsabs.harvard.edu/abs/2016MNRAS.459.3574C)
+* Discussion on the format of the group meeting.
+
+***
 #20170113
 * Xiaotong: [Bright [CII] and dust emission in three z>6.6 quasar host galaxies observed by ALMA](https://arxiv.org/abs/1511.07432)
 * Zefeng: [A Method to Measure the Unbiased Decorrelation Timescale of the AGN Variable Signal from Structure Functions](https://arxiv.org/abs/1701.00005v1)
