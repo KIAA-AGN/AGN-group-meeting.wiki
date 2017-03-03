@@ -11,7 +11,7 @@
 
 ***
 ## The end of 2016-2017 autumn semester
-***
+
 #20170113
 * Xiaotong: [Bright [CII] and dust emission in three z>6.6 quasar host galaxies observed by ALMA](https://arxiv.org/abs/1511.07432)
 * Zefeng: [A Method to Measure the Unbiased Decorrelation Timescale of the AGN Variable Signal from Structure Functions](https://arxiv.org/abs/1701.00005v1)
