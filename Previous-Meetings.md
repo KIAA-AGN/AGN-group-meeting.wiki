@@ -10,7 +10,7 @@
 * Discussion on the format of the group meeting.
 
 ***
-
+## The end of 2016-2017 autumn semester
 ***
 #20170113
 * Xiaotong: [Bright [CII] and dust emission in three z>6.6 quasar host galaxies observed by ALMA](https://arxiv.org/abs/1511.07432)
