@@ -2,7 +2,7 @@
 
 **Venue**: 1st seminar room, KIAA
 ### 20170310
-* 
+* Jin:[A New Constraint on Reionization by a Census of z=7.0 Lyα Emitters with a Deep and Large Sample to 0.3 L∗: Evolution of Lyα Luminosity Function and Equivalent Width at z∼6−7](https://arxiv.org/abs/1703.02501), m2fs final results of SXDS3b
 * 
 * 
 
