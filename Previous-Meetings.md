@@ -1,4 +1,9 @@
 ***
+#20170317(Chair: Mingyang)
+* 
+* Niankun: [THE EVOLUTION OF THE TULLY-FISHER RELATION BETWEEN Z ∼ 2.3 AND Z ∼ 0.9 WITH KMOS3D](https://arxiv.org/pdf/1703.04321.pdf)
+
+***
 #20170303 (Chair: Jin Wu)
 * Yanxia:[VALES: III. The calibration between the dust continuum and interstellar gas content of star-forming galaxies](https://arxiv.org/abs/1702.07350)
 * Qiong:[The compact, ~1 kpc host galaxy of a quasar at z=7.1](https://arxiv.org/abs/1702.03852)
