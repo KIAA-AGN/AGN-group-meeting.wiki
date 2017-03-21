@@ -1,14 +1,19 @@
 ***
-#20170310 (Chair: Qiong Li)
+# 20170317 (Chair: Mingyang)
+* Shu:[Updating quasar bolometric luminosity corrections. III. [O iii] bolometric corrections](https://arxiv.org/abs/1703.03431v1)
+* Niankun: [THE EVOLUTION OF THE TULLY-FISHER RELATION BETWEEN Z ∼ 2.3 AND Z ∼ 0.9 WITH KMOS3D](https://arxiv.org/pdf/1703.04321.pdf)
+
+***
+# 20170310 (Chair: Qiong Li)
 * Jin:[A New Constraint on Reionization by a Census of z=7.0 Lyα Emitters with a Deep and Large Sample to 0.3 L∗: Evolution of Lyα Luminosity Function and Equivalent Width at z∼6−7](https://arxiv.org/abs/1703.02501), m2fs final results of SXDS3b
 * Mingyang: [Neon and [CII] 158 micron Emission Line Profiles in Dusty Starbursts and Active Galactic Nuclei](https://arxiv.org/abs/1608.02277v1)
 ***
-#20170303 (Chair: Jin Wu)
+# 20170303 (Chair: Jin Wu)
 * Yanxia:[VALES: III. The calibration between the dust continuum and interstellar gas content of star-forming galaxies](https://arxiv.org/abs/1702.07350)
 * Qiong:[The compact, ~1 kpc host galaxy of a quasar at z=7.1](https://arxiv.org/abs/1702.03852)
 
 ***
-#20170224 (Chair: Shangguan)
+# 20170224 (Chair: Shangguan)
 * Shu: [Angular momentum evolution of galaxies over the past 10-Gyr: A MUSE and KMOS dynamical survey of 400 star-forming galaxies from z=0.3-1.7](https://arxiv.org/abs/1701.07448v1)
 * Shangguan: [The selective effect of environment on the atomic and molecular gas-to-dust ratio of nearby galaxies in the Herschel Reference Survey](http://adsabs.harvard.edu/abs/2016MNRAS.459.3574C)
 * Discussion on the format of the group meeting.
@@ -16,59 +21,59 @@
 ***
 ## The end of 2016-2017 autumn semester
 
-#20170113
+# 20170113
 * Xiaotong: [Bright [CII] and dust emission in three z>6.6 quasar host galaxies observed by ALMA](https://arxiv.org/abs/1511.07432)
 * Zefeng: [A Method to Measure the Unbiased Decorrelation Timescale of the AGN Variable Signal from Structure Functions](https://arxiv.org/abs/1701.00005v1)
 * Guo Yucheng: [Toward an Understanding of Changing-look Quasars: An Archival Spectroscopic Search in SDSS] (http://ads.bao.ac.cn/abs/2016ApJ...826..188R)
 
 ***
-#20170106
+# 20170106
 * Rui: [Chandra Survey of Nearby Galaxies: The Catalog](https://arxiv.org/abs/1612.08507v1)
 * Jin: [On the Accretion Rates and Radiative Efficiencies of the Highest Redshift Quasars](https://arxiv.org/abs/1611.00772)
 
 ***
-#20161230
+# 20161230
 * Shangguan: [Dust-Deficient Palomar-Green Quasars and the Diversity of AGN Intrinsic IR Emission](https://arxiv.org/abs/1612.06857v1)
 * Yanxia: Work progress in measuring PAH emissions. 
 
 ***
-#20161223
+# 20161223
 * Shu: [iPTF Discovery of the Rapid "Turn On" of a Luminous Quasar](https://arxiv.org/abs/1612.04830v1)
 * Feige: Pan-STARRS survey
 * Jianan: [ALMA observations of atomic carbon in z~4 dusty star-forming galaxies](https://arxiv.org/abs/1612.04380)
 
 ***
-#20161216
+# 20161216
 * Yuanhang: [The assembly of ‘normal’ galaxies at z ∼ 7 probed by ALMA](http://mnras.oxfordjournals.org/content/452/1/54.full#xref-ref-38-1)
 * Shangguan: [Herschel far-infrared photometry of the Swift Burst Alert Telescope active galactic nuclei sample of the local universe - III. Global star-forming properties and the lack of a connection to nuclear activity](https://arxiv.org/abs/1612.03941v1) and [AGNfitter: A Bayesian MCMC Approach to Fitting Spectral Energy Distributions of AGNs](http://iopscience.iop.org/0004-637X/833/1/98)
 * Jinyi Yang: [Mg II Absorption at 2<z<7 with Magellan/FIRE, III. Full Statistics of Absorption Towards 100 High-Redshift QSOs](https://arxiv.org/abs/1612.02829)
 
 ***
-#20161209
+# 20161209
 * Yuming: [Hiding in Plain Sight - Recovering Clusters of Galaxies with the Strongest AGN in Their Cores](https://arxiv.org/pdf/1611.07996v1.pdf)
 * Yanxia: [SDSS-IV MaNGA: The Impact of Diffuse Ionized Gas on Emission-line Ratios, Interpretation of Diagnostic Diagrams, and Gas Metallicity Measurements] (https://arxiv.org/pdf/1612.02000v1.pdf)
 * Jin: M2FS pipeline result of sxds3 field
 
-#20161202
+# 20161202
 * Niankun: [Mass-Metallicity Relation for Local Analogs of High-Redshift galaxies: Implications for the Evolution of the Mass-Metallicity Relations](https://arxiv.org/abs/1611.08595)
 * Qian Yang: [Spectral Evolution in High Redshift Quasars from the Final BOSS Sample](https://arxiv.org/pdf/1611.08884v1.pdf)
 * Jianan Li:[The spatially resolved star formation relation in two HI-rich galaxies with central post-starburst signature](https://arxiv.org/abs/1611.07672)
 
 
 ***
-#20161125
+# 20161125
 * Yulin: [Host galaxies of luminous z∼0.6 quasars: Major mergers are not prevalent at the highest AGN luminosities](https://arxiv.org/abs/1611.06236)
 * Shangguan: [The Spatially Resolved [CII] Cooling Line Deficit in Galaxies](https://arxiv.org/abs/1611.01521)
 * Yucheng: [Statistical properties of diffuse Lyα haloes around star-forming galaxies at z ˜ 2](http://ads.bao.ac.cn/abs/2016MNRAS.457.2318M)
 * Qiong Li: [AGN-enhanced outflows in star-forming galaxies at 1.7<z<4.6: the low-ionization gas perspective](https://arxiv.org/abs/1611.05884)
 
 ***
-#20161118
+# 20161118
 * Feige: [No overdensity of Lyman Alpha Emitting Galaxies around a quasar at z~5.7](https://arxiv.org/abs/1611.02870)
 * Shangguan: PG quasars with HST images and [Herschel-ATLAS: Revealing dust build-up and decline across gas, dust and stellar mass selected samples: I. Scaling relations](https://arxiv.org/abs/1610.01038)
 
 ***
-#20161028
+# 20161028
 * Shangguan: recent progress on the study of PG quasars
 * Qiong Li: A Sightseeing Tour of mm Interferometry
 * Shu Wang: [Lyα and UV Sizes of Green Pea Galaxies](https://arxiv.org/abs/1610.05767v1)
