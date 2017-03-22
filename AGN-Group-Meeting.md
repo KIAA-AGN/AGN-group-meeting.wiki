@@ -3,7 +3,7 @@
 **Venue**: 1st seminar room, KIAA
 
 ### 20170324 (Chair: Yuming)
-* [Parallaxes and Proper Motions of QSOs: A Test of Astrometric Precision and Accuracy](http://adsabs.harvard.edu/abs/2016AJ....152..118H)
+* Yuming: [Parallaxes and Proper Motions of QSOs: A Test of Astrometric Precision and Accuracy](http://adsabs.harvard.edu/abs/2016AJ....152..118H)
 * 
 * 
 
