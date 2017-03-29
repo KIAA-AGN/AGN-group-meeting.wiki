@@ -3,7 +3,7 @@
 **Venue**: 1st seminar room, KIAA
 ### 20170331 (Chair: Niankun)
 *Welcome to update your report
-*
+* Niankun: [The SAMI Galaxy Survey: a new method to estimate molecular gas surface densities from star formation rates](https://arxiv.org/pdf/1703.09224.pdf)
 *
 ### 20170324 (Chair: Yuming)
 * Yuming: [Parallaxes and Proper Motions of QSOs: A Test of Astrometric Precision and Accuracy](http://adsabs.harvard.edu/abs/2016AJ....152..118H)
