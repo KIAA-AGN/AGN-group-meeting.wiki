@@ -1,7 +1,10 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
-
+### 20170331 (Chair: Niankun)
+*Welcome to update your report
+*
+*
 ### 20170324 (Chair: Yuming)
 * Yuming: [Parallaxes and Proper Motions of QSOs: A Test of Astrometric Precision and Accuracy](http://adsabs.harvard.edu/abs/2016AJ....152..118H)
 * Yulin: [The importance of galaxy interactions in triggering type II quasar activity](http://adsabs.harvard.edu/abs/2012MNRAS.426..276B)
