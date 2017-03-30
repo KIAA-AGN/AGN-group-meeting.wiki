@@ -2,7 +2,6 @@
 
 **Venue**: 1st seminar room, KIAA
 ### 20170331 (Chair: Niankun)
-*Welcome to update your report
 
 *Yuanhang: [Optical line emission from z∼6.8 sources with deep constraints on Lyα visibility](https://arxiv.org/abs/1703.08986)
 
