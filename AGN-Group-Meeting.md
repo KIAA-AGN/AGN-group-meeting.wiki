@@ -5,7 +5,6 @@
 *Welcome to update your report
 
 *Yuanhang: [Optical line emission from z∼6.8 sources with deep constraints on Lyα visibility](https://arxiv.org/abs/1703.08986)
-*
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
