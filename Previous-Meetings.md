@@ -1,4 +1,10 @@
 ***
+# 20170331 (Chair: Niankun)
+* Yuanhang: [Optical line emission from z∼6.8 sources with deep constraints on Lyα visibility](https://arxiv.org/abs/1703.08986)
+* Shangguan: [The VLA-COSMOS 3~GHz Large Project: AGN and host-galaxy properties out to z≲6](https://arxiv.org/abs/1703.09720v1)
+
+
+***
 # 20170324 (Chair: Yuming)
 * Yuming: [Parallaxes and Proper Motions of QSOs: A Test of Astrometric Precision and Accuracy](http://adsabs.harvard.edu/abs/2016AJ....152..118H)
 * Yulin: [The importance of galaxy interactions in triggering type II quasar activity](http://adsabs.harvard.edu/abs/2012MNRAS.426..276B)
