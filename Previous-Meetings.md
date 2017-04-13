@@ -1,4 +1,9 @@
 ***
+#20170407 (Chair: Shu)
+* Yuanhang : [No evidence for Population III stars or a Direct Collapse Black Hole in the z = 6.6 Lyman-α emitter ‘CR7’](https://arxiv.org/abs/1609.00727)
+* Yanxia: [Star formation in a galactic outflow](https://arxiv.org/abs/1703.08587)
+
+***
 # 20170331 (Chair: Niankun)
 * Yuanhang: [Optical line emission from z∼6.8 sources with deep constraints on Lyα visibility](https://arxiv.org/abs/1703.08986)
 * Shangguan: [The VLA-COSMOS 3~GHz Large Project: AGN and host-galaxy properties out to z≲6](https://arxiv.org/abs/1703.09720v1)
