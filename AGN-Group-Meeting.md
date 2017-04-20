@@ -1,11 +1,11 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
-### 20170414 (Chair: Paula)
+### 20170421 (Chair: Shangguan)
 
-* Paula: The QUEST-La Silla AGN variability survey
-* Jin: recent progress about gemini near-IR spectrum reduction
-*
+* 
+* 
+* 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
