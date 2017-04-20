@@ -1,4 +1,9 @@
 ***
+# 20170420 (Chair: Paula)
+* Paula: The QUEST-La Silla AGN variability survey
+* Jin: recent progress about gemini near-IR spectrum reduction
+
+***
 # 20170407 (Chair: Shu)
 * Yuanhang : [No evidence for Population III stars or a Direct Collapse Black Hole in the z = 6.6 Lyman-α emitter ‘CR7’](https://arxiv.org/abs/1609.00727)
 * Yanxia: [Star formation in a galactic outflow](https://arxiv.org/abs/1703.08587)
