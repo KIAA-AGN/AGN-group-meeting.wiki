@@ -1,4 +1,9 @@
 ***
+# 20170421 (Chair: Shangguan)
+* Shangguan: [On the Optical-to-Silicate Extinction Ratio as a Probe of the Dust Size in Active Galactic Nuclei](https://arxiv.org/abs/1704.01103) and the related paper: [Dust in Active Galactic Nuclei: Anomalous Silicate to Optical Extinction Ratios?](https://ui.adsabs.harvard.edu/?bbbRedirect=1#abs/2014ApJ...792L...9L/abstract)
+* Shu:[Hidden Broad-line Regions in Seyfert 2 Galaxies: from the spectropolarimetric perspective](https://arxiv.org/abs/1704.04345v1)
+
+***
 # 20170420 (Chair: Paula)
 * Paula: The QUEST-La Silla AGN variability survey
 * Jin: recent progress about gemini near-IR spectrum reduction
