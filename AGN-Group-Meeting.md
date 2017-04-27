@@ -4,7 +4,7 @@
 ### 20170428 (Chair: Yulin)
 
 * Mingyang: [HINTS ON THE GRADUAL RE-SIZING OF THE TORUS IN AGN BY DECOMPOSING IRS/SPITZER SPECTRA](https://arxiv.org/pdf/1704.06739.pdf) 
-* 
+* Yulin: [The relation between galaxy morphology and colour in the EAGLE simulation](https://arxiv.org/pdf/1704.06283.pdf)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
