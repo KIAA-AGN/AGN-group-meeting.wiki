@@ -1,6 +1,11 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
+### 20170505 (chair: Jingyi)
+
+* Niankun: [OBSERVATIONAL EVIDENCE OF GALAXY ASSEMBLY BIAS](https://arxiv.org/pdf/1705.00013.pdf)
+
+
 ### 20170428 (Chair: Yulin)
 
 * Mingyang: [HINTS ON THE GRADUAL RE-SIZING OF THE TORUS IN AGN BY DECOMPOSING IRS/SPITZER SPECTRA](https://arxiv.org/pdf/1704.06739.pdf) 
