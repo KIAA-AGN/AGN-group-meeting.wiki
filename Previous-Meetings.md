@@ -1,4 +1,11 @@
 ***
+# 20170428 (Chair: Yulin)
+
+* Mingyang: [HINTS ON THE GRADUAL RE-SIZING OF THE TORUS IN AGN BY DECOMPOSING IRS/SPITZER SPECTRA](https://arxiv.org/pdf/1704.06739.pdf) 
+* Yulin: [The relation between galaxy morphology and colour in the EAGLE simulation](https://arxiv.org/pdf/1704.06283.pdf)
+* Jianan: [CONSTRAINING THE ISM PROPERTIES OF THE CLOVERLEAF QUASAR HOST GALAXY WITH HERSCHEL SPECTROSCOPY](https://arxiv.org/pdf/1610.00347.pdf)
+
+***
 # 20170421 (Chair: Shangguan)
 * Shangguan: [On the Optical-to-Silicate Extinction Ratio as a Probe of the Dust Size in Active Galactic Nuclei](https://arxiv.org/abs/1704.01103) and the related paper: [Dust in Active Galactic Nuclei: Anomalous Silicate to Optical Extinction Ratios?](https://ui.adsabs.harvard.edu/?bbbRedirect=1#abs/2014ApJ...792L...9L/abstract)
 * Shu:[Hidden Broad-line Regions in Seyfert 2 Galaxies: from the spectropolarimetric perspective](https://arxiv.org/abs/1704.04345v1)
