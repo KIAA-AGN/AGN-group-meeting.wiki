@@ -1,4 +1,11 @@
 ***
+# 20170505 (chair: Jinyi)
+
+* Niankun: [OBSERVATIONAL EVIDENCE OF GALAXY ASSEMBLY BIAS](https://arxiv.org/pdf/1705.00013.pdf)
+* Jinyi: [[C II] 158μm Emission from the Host Galaxies of Damped Lyman Alpha Systems](https://arxiv.org/pdf/1703.07797.pdf)
+* Yucheng: [Similarities and uniqueness of Ly α emitters among star-forming galaxies at z = 2.5](http://ads.bao.ac.cn/abs/2017MNRAS.468.1123S)
+
+***
 # 20170428 (Chair: Yulin)
 
 * Mingyang: [HINTS ON THE GRADUAL RE-SIZING OF THE TORUS IN AGN BY DECOMPOSING IRS/SPITZER SPECTRA](https://arxiv.org/pdf/1704.06739.pdf) 
