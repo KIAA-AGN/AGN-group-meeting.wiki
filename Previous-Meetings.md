@@ -1,5 +1,5 @@
 ***
-# 20170505 (chair: Jinyi)
+# 20170505 (Chair: Jinyi)
 
 * Niankun: [OBSERVATIONAL EVIDENCE OF GALAXY ASSEMBLY BIAS](https://arxiv.org/pdf/1705.00013.pdf)
 * Jinyi: [[C II] 158μm Emission from the Host Galaxies of Damped Lyman Alpha Systems](https://arxiv.org/pdf/1703.07797.pdf)
