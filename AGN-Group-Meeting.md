@@ -4,7 +4,7 @@
 ### 20170512 (Chair: Minyang)
 
 * Shangguan: [Integral field spectroscopy of nearby QSOs II. The molecular gas content and condition for star formation](https://arxiv.org/abs/1705.03076v1)
-* 
+* Jin: Recent progress
 * 
 
 
