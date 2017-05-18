@@ -1,4 +1,10 @@
 ***
+# 20170512 (Chair: Minyang)
+
+* Shangguan: [Integral field spectroscopy of nearby QSOs II. The molecular gas content and condition for star formation](https://arxiv.org/abs/1705.03076v1)
+* Jin: Recent progress
+
+***
 # 20170505 (Chair: Jinyi)
 
 * Niankun: [OBSERVATIONAL EVIDENCE OF GALAXY ASSEMBLY BIAS](https://arxiv.org/pdf/1705.00013.pdf)
