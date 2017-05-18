@@ -1,10 +1,10 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
-### 20170512 (Chair: Minyang)
+### 20170519 (Chair: Yuming)
 
-* Shangguan: [Integral field spectroscopy of nearby QSOs II. The molecular gas content and condition for star formation](https://arxiv.org/abs/1705.03076v1)
-* Jin: Recent progress
+* 
+* 
 * 
 
 
