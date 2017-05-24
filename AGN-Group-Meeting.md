@@ -4,8 +4,6 @@
 ### 20170526 (Chair: Jianan)
 
 * 
-* 
-* 
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
