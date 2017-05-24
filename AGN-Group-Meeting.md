@@ -1,10 +1,10 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
-### 20170519 (Chair: Yuming)
+### 20170526 (Chair: Jianan)
 
-* Qiong:[Active Galactic Nucleus Environments and Feedback to Neighboring Galaxies at Z ∼ 5 Probed by Lyman-ALPHA Emitters](https://arxiv.org/pdf/1705.04753.pdf)
-* Niankun: [A HERSCHEL/PACS FAR INFRARED LINE EMISSION SURVEY OF LOCAL LUMINOUS INFRARED GALAXIES](https://arxiv.org/pdf/1705.04326.pdf)
+* 
+* 
 * 
 
 
