@@ -1,7 +1,7 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
-### 20170526 (Chair: Jianan)
+### 20170602 (Chair: Jianan)
 
 * 
 
