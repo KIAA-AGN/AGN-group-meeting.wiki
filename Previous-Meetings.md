@@ -2,7 +2,10 @@
 # 20170609 （Chair: Niankun）
 
 
+### 20170602 (Chair: Jianan)
 
+* Shangguan: [A controlled study of cold dust content in galaxies from z=0−2](https://arxiv.org/abs/1705.10846v1)
+* Qiong: [Rapidly star-forming galaxies adjacent to quasars at redshifts exceeding 6](https://arxiv.org/abs/1705.08662)
 # 20170512 (Chair: Minyang)
 
 * Shangguan: [Integral field spectroscopy of nearby QSOs II. The molecular gas content and condition for star formation](https://arxiv.org/abs/1705.03076v1)
