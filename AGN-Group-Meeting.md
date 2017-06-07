@@ -1,6 +1,9 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
+### 20170609 （Chair： Niankun）
+
+
 ### 20170602 (Chair: Jianan)
 
 * Shangguan: [A controlled study of cold dust content in galaxies from z=0−2](https://arxiv.org/abs/1705.10846v1)
