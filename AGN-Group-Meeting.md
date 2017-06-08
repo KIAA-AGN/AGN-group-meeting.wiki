@@ -3,7 +3,6 @@
 **Venue**: 1st seminar room, KIAA
 ### 20170609 （Chair： Niankun）
 *Yulin： [ The Relation between Black Hole Mass, Bulge Mass, and Near-Infrared Luminosity](http://adsabs.harvard.edu/abs/2003ApJ...589L..21M)
-
 [On the black hole-bulge mass relation in active and inactive galaxies](http://adsabs.harvard.edu/abs/2002MNRAS.331..795M)
 
 *
