@@ -1,6 +1,8 @@
 ***
 # 20170609 （Chair: Niankun）
 
+* Shangguan: recent progress
+* Shu: Supermassive black holes in disk-dominated galaxies outgrow their bulges and co-evolve with their host galaxies
 
 # 20170602 (Chair: Jianan)
 
