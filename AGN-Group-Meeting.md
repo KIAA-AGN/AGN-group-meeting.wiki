@@ -2,6 +2,8 @@
 ### 20170622 （Chair： Yulin Zhao）
 * Yulin: Paper review on Mbh-Mbulge relation (II)
 
+* Niankun：[Measurement of rotation in two galaxies in the Epoch of Reionization from ALMA-detected [CII] emission](https://arxiv.org/pdf/1706.04614.pdf)
+
 **Venue**: 1st seminar room, KIAA
 
 
