@@ -1,7 +1,7 @@
 **Time**: Friday 13:30~15:30
 ### 20170630 （Chair: Shu Wang）
 * Yulin: Paper review on Mbh-Mbulge relation (III)
-* Jianan: https://arxiv.org/abs/1706.04871
+* Jianan: [ALMA observations of N83C in the early stage of star formation in the Small Magellanic Cloud](https://arxiv.org/abs/1706.04871)
 **Venue**: 1st seminar room, KIAA
 
 
