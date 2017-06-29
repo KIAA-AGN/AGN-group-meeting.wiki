@@ -1,6 +1,6 @@
 **Time**: Friday 13:30~15:30
-### 20170623 （Chair: Shu Wang）
-* 
+### 20170630 （Chair: Shu Wang）
+* Yulin: Paper review on Mbh-Mbulge relation (III)
 
 **Venue**: 1st seminar room, KIAA
 
