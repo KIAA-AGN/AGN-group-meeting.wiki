@@ -1,4 +1,9 @@
 
+# 20170623 （Chair: Jin Wu）
+* Yulin: Paper review on Mbh-Mbulge relation (II)
+* Niankun：[Measurement of rotation in two galaxies in the Epoch of Reionization from ALMA-detected [CII] emission](https://arxiv.org/pdf/1706.04614.pdf)
+
+
 # 20170616 （Chair： Yulin Zhao）
 * Yanxia: [ISM conditions in z~0.2 Lyman-Break Analogs](https://arxiv.org/abs/1706.04107)
 * Yulin: Paper review on Mbh-Mbulge relation (I)
