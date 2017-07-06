@@ -1,6 +1,7 @@
 **Time**: Friday 13:30~15:30
 ### 20170707 （Chair: ）
 * Yulin: [The redshift evolution of major merger triggering of luminous AGNs: a slight enhancement at z ˜ 2](http://adsabs.harvard.edu/abs/2017MNRAS.470..755H)
+* Jin:[No Lyα emitters detected around a QSO at z=6.4: Suppressed by the QSO?](https://arxiv.org/abs/1706.04620)
 
 **Venue**: 1st seminar room, KIAA
 
