@@ -1,3 +1,8 @@
+#20170630 （Chair: Shu Wang）
+
+*Yulin: Paper review on Mbh-Mbulge relation (III)
+*Jianan: ALMA observations of N83C in the early stage of star formation in the Small Magellanic Cloud
+*Yucheng: Extreme variability quasars from the Sloan Digital Sky Survey and the Dark Energy Survey
 
 # 20170623 （Chair: Jin Wu）
 * Yulin: Paper review on Mbh-Mbulge relation (II)
