@@ -1,8 +1,6 @@
 **Time**: Friday 13:30~15:30
-### 20170630 （Chair: Shu Wang）
-* Yulin: Paper review on Mbh-Mbulge relation (III)
-* Jianan: [ALMA observations of N83C in the early stage of star formation in the Small Magellanic Cloud](https://arxiv.org/abs/1706.04871)
-* Yucheng: [Extreme variability quasars from the Sloan Digital Sky Survey and the Dark Energy Survey](https://arxiv.org/abs/1706.07875)
+### 20170707 （Chair: ）
+* Yulin: [The redshift evolution of major merger triggering of luminous AGNs: a slight enhancement at z ˜ 2](http://adsabs.harvard.edu/abs/2017MNRAS.470..755H)
 
 **Venue**: 1st seminar room, KIAA
 
