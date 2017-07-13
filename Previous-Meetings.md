@@ -1,5 +1,9 @@
-# 20170630 （Chair: Shu Wang）
+# 20170707 （Chair: Yucheng）
+* Yulin: [The redshift evolution of major merger triggering of luminous AGNs: a slight enhancement at z ˜ 2](http://adsabs.harvard.edu/abs/2017MNRAS.470..755H)
+* Jin:[No Lyα emitters detected around a QSO at z=6.4: Suppressed by the QSO?](https://arxiv.org/abs/1706.04620)
+* Qiong:[Galaxy Formation Through Filamentary Accretion at z=6.1](https://arxiv.org/pdf/1706.09968.pdf)
 
+# 20170630 （Chair: Shu Wang）
 * Yulin: Paper review on Mbh-Mbulge relation (III)
 * Jianan: ALMA observations of N83C in the early stage of star formation in the Small Magellanic Cloud
 * Yucheng: Extreme variability quasars from the Sloan Digital Sky Survey and the Dark Energy Survey
