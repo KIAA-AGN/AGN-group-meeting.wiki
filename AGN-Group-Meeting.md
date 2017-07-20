@@ -1,6 +1,6 @@
 **Time**: Friday 13:30~15:30
 ### 20170721 （Chair: Qiong Li）
-* 
+* Shangguan: [An Infrared Comparison of Type-1 and Type-2 Quasars](http://adsabs.harvard.edu/abs/2009ApJ...706..508H)
 * 
 
 **Venue**: 1st seminar room, KIAA
