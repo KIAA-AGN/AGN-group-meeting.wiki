@@ -1,3 +1,7 @@
+# 20170721 （Chair: Qiong Li）
+* Shangguan: [An Infrared Comparison of Type-1 and Type-2 Quasars](http://adsabs.harvard.edu/abs/2009ApJ...706..508H)
+* Shu: [The Origins of [CII] Emission in Local Star-forming Galaxies](https://arxiv.org/abs/1707.04435)
+
 # 20170714 （Chair: Shangguan）
 * Yuanhang: [Discovery of a very Lyman-α-luminous quasar at z=6.62](https://arxiv.org/abs/1706.05785)
 * Shangguan: [Dissecting Galaxies: Separating Star Formation, Shock Excitation and AGN Activity in the Central Region of NGC 613](https://arxiv.org/abs/1707.03404v1)
