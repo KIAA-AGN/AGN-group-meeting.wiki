@@ -1,7 +1,7 @@
 **Time**: Friday 13:30~15:30
 ### 20170728
 * Yanxia: [ALMA Observations of Circumnuclear Disks in Early Type Galaxies: 12CO(2-1) and Continuum Properties](https://arxiv.org/abs/1707.08229v1)
-* 
+* Jin: [ELDAR, a new method to identify AGN in multi-filter surveys: the ALHAMBRA test-case](https://arxiv.org/abs/1707.07690v1)
 
 ## Interesting papers:
 * [BAT AGN Spectroscopic Survey I: Spectral Measurements, Derived Quantities, and AGN Demographics](https://arxiv.org/abs/1707.08123v1)
