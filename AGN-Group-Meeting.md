@@ -1,6 +1,6 @@
 **Time**: Friday 13:30~15:30
 ### 20170728
-* Yanxia [ALMA Observations of Circumnuclear Disks in Early Type Galaxies: 12CO(2-1) and Continuum Properties](https://arxiv.org/abs/1707.08229v1)
+* Yanxia: [ALMA Observations of Circumnuclear Disks in Early Type Galaxies: 12CO(2-1) and Continuum Properties](https://arxiv.org/abs/1707.08229v1)
 * 
 
 ## Interesting papers:
