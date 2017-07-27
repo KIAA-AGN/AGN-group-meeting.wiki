@@ -3,6 +3,11 @@
 * 
 * 
 
+##Interesting papers:
+* [BAT AGN Spectroscopic Survey I: Spectral Measurements, Derived Quantities, and AGN Demographics](https://arxiv.org/abs/1707.08123v1)
+* 
+
+
 **Venue**: 1st seminar room, KIAA
 
 
