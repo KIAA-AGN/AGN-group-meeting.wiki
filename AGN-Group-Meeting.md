@@ -10,6 +10,7 @@
 * [The optical vs. mid-infrared spectral properties of 82 Type 1 AGNs: coevolution of AGN and starburst](https://arxiv.org/abs/1707.08395v1)
 * [Gas Content and Kinematics in Clumpy, Turbulent Star-forming Disks](https://arxiv.org/abs/1707.07005v1)
 * [ELDAR, a new method to identify AGN in multi-filter surveys: the ALHAMBRA test-case](https://arxiv.org/abs/1707.07690v1)
+* [On the disappearance of a cold molecular torus around the low-luminosity active galactic nucleus of NGC 1097](https://arxiv.org/abs/1707.05806v1)
 * 
 
 
