@@ -8,6 +8,8 @@
 * [ALMA Observations of Circumnuclear Disks in Early Type Galaxies: 12CO(2-1) and Continuum Properties](https://arxiv.org/abs/1707.08229v1)
 * [Black Hole Mass Estimation in Type 1 AGN: Hβ vs. Mg II lines and the role of Balmer continuum](https://arxiv.org/abs/1707.08251v1)
 * [The optical vs. mid-infrared spectral properties of 82 Type 1 AGNs: coevolution of AGN and starburst](https://arxiv.org/abs/1707.08395v1)
+* [Gas Content and Kinematics in Clumpy, Turbulent Star-forming Disks](https://arxiv.org/abs/1707.07005v1)
+* [ELDAR, a new method to identify AGN in multi-filter surveys: the ALHAMBRA test-case](https://arxiv.org/abs/1707.07690v1)
 * 
 
 
