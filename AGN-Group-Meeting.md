@@ -6,6 +6,7 @@
 
 ## Interesting papers:
 * [The UKIRT Hemisphere Survey: Definition and Full J-band Data Release](https://arxiv.org/abs/1707.09975v1)
+* [An Optically Faint Quasar Survey at z~5 in the CFHTLS Wide Field: Estimates of the Black Hole Masses and Eddington Ratios](https://arxiv.org/abs/1708.00314v1)
 * 
 
 
