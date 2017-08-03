@@ -3,7 +3,7 @@
 * Rehearsal of the talks for the CAS meeting:
   * Hua
   * Shangguan
-* 
+* Yucheng:  [An extinction free AGN selection by 18-band SED fitting in mid-infrared in the AKARI NEP deep field](https://arxiv.org/abs/1708.00201v1)
 
 ## Interesting papers:
 * [The UKIRT Hemisphere Survey: Definition and Full J-band Data Release](https://arxiv.org/abs/1707.09975v1)
