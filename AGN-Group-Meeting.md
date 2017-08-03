@@ -1,7 +1,8 @@
 **Time**: Friday 13:30~15:30
 ### 20170804
-* 
-* 
+* Rehearsal of the talks for the CAS meeting:
+  * Hua
+  * Shangguan
 * 
 
 ## Interesting papers:
