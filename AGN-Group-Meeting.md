@@ -1,6 +1,6 @@
 **Time**: Friday 13:30~15:30
 ### 20170811
-* Name:  [Paper](link)
+* Shu:  [Spatially Resolved Patchy Lyman-α Emission Within the Central Kiloparsec of a Strongly Lensed Quasar Host Galaxy at z = 2.8](https://arxiv.org/abs/1708.00453v1)
 
 
 
