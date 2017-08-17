@@ -1,3 +1,11 @@
+# 20170811
+* Shu:  [Spatially Resolved Patchy Lyman-α Emission Within the Central Kiloparsec of a Strongly Lensed Quasar Host Galaxy at z = 2.8](https://arxiv.org/abs/1708.00453v1)
+* Qiang: recent progress
+
+# 20170804
+* Yucheng: [An extinction free AGN selection by 18-band SED fitting in mid-infrared in the AKARI NEP deep field](https://arxiv.org/abs/1708.00201v1)
+* CAS meeting rehearsal: Hua and Shangguan
+
 # 20170728
 * Yanxia: [ALMA Observations of Circumnuclear Disks in Early Type Galaxies: 12CO(2-1) and Continuum Properties](https://arxiv.org/abs/1707.08229v1)
 * Jin: [ELDAR, a new method to identify AGN in multi-filter surveys: the ALHAMBRA test-case](https://arxiv.org/abs/1707.07690v1)
