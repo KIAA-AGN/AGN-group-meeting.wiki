@@ -1,7 +1,7 @@
 **Time**: Friday 13:30~15:30
 ### 20170818
 * Mingyang: [An infrared study of local galaxy mergers](https://arxiv.org/abs/1503.07877v1)
-* Shangguan: recent progress - type-2 quasar Herschel results
+* Shangguan: recent progress - type-2 quasar Herschel measurements
 * 
 
 ### Interesting papers
