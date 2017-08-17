@@ -8,6 +8,8 @@
 * [Evolution of the accretion disk around the supermassive black hole of NGC 7213](https://arxiv.org/abs/1708.03727)
 * [Quasar 2175 Å dust absorbers I: metallicity, depletion pattern, and kinematics](https://arxiv.org/abs/1708.04200)
 * [Evidence of a Bottom-heavy Initial Mass Function in Massive Early-type Galaxies from Near-infrared Metal Lines](https://arxiv.org/abs/1708.04621v1)
+* [Biases in metallicity measurements from global galaxy spectra: the effects of flux-weighting and diffuse ionized gas contamination](https://arxiv.org/abs/1708.04625v1)
+* [Galaxy Zoo and SpArcFiRe: Constraints on spiral arm formation mechanisms from spiral arm number and pitch angles](https://arxiv.org/abs/1708.04628v1)
 
 
 **Venue**: 1st seminar room, KIAA
