@@ -11,6 +11,7 @@
 * [Biases in metallicity measurements from global galaxy spectra: the effects of flux-weighting and diffuse ionized gas contamination](https://arxiv.org/abs/1708.04625v1)
 * [Galaxy Zoo and SpArcFiRe: Constraints on spiral arm formation mechanisms from spiral arm number and pitch angles](https://arxiv.org/abs/1708.04628v1)
 * [The Nature of Deeply Buried Ultraluminous Infrared Galaxies: A Unified Model for Highly Obscured Dusty Galaxy Emission](https://arxiv.org/abs/1708.04709v1)
+* [SIGAME simulations of the [CII], [OI] and [OIII] line emission from star forming galaxies at z ~ 6](https://arxiv.org/abs/1708.04936v1)
 
 
 **Venue**: 1st seminar room, KIAA
