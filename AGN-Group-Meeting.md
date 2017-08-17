@@ -1,7 +1,11 @@
 **Time**: Friday 13:30~15:30
-### 20170811
-* Shu:  [Spatially Resolved Patchy Lyman-α Emission Within the Central Kiloparsec of a Strongly Lensed Quasar Host Galaxy at z = 2.8](https://arxiv.org/abs/1708.00453v1)
+### 20170818
+* 
+* 
+* 
 
+### Interesting papers
+* [Evolution of the accretion disk around the supermassive black hole of NGC 7213](https://arxiv.org/abs/1708.03727)
 
 
 **Venue**: 1st seminar room, KIAA
