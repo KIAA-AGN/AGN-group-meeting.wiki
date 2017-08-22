@@ -1,6 +1,6 @@
 # 20170811
 * Shu:  [Spatially Resolved Patchy Lyman-α Emission Within the Central Kiloparsec of a Strongly Lensed Quasar Host Galaxy at z = 2.8](https://arxiv.org/abs/1708.00453v1)
-* Qiang: recent progress
+* Qian: recent progress
 
 # 20170804
 * Yucheng: [An extinction free AGN selection by 18-band SED fitting in mid-infrared in the AKARI NEP deep field](https://arxiv.org/abs/1708.00201v1)
