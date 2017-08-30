@@ -1,10 +1,12 @@
 **Time**: Friday 13:30~15:30
-### 20170818
-* Mingyang: [An infrared study of local galaxy mergers](https://arxiv.org/abs/1503.07877v1)
-* Shangguan: recent progress -- type-2 quasar Herschel measurements
+### 20170901
+* 
+* 
 * 
 
 ### Interesting papers
+* [Emission Line Properties of Seyfert Galaxies in the 12 Micron Sample](https://arxiv.org/abs/1708.08563v1)
+
 * [Evolution of the accretion disk around the supermassive black hole of NGC 7213](https://arxiv.org/abs/1708.03727)
 * [Quasar 2175 Å dust absorbers I: metallicity, depletion pattern, and kinematics](https://arxiv.org/abs/1708.04200)
 * [Evidence of a Bottom-heavy Initial Mass Function in Massive Early-type Galaxies from Near-infrared Metal Lines](https://arxiv.org/abs/1708.04621v1)
