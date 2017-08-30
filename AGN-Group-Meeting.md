@@ -5,6 +5,7 @@
 * 
 
 ### Interesting papers
+* [Peering through the dust II: XMM−Newton observations of two additional FIRST-2MASS red quasars](https://arxiv.org/abs/1708.08914v1)
 * [Emission Line Properties of Seyfert Galaxies in the 12 Micron Sample](https://arxiv.org/abs/1708.08563v1)
 * [Are high redshift Galaxies hot? - Temperature of z > 5 Galaxies and Implications on their Dust Properties](https://arxiv.org/abs/1708.07842v1) (Looks so complicated...)
 
