@@ -6,6 +6,7 @@
 
 ### Interesting papers
 * [Emission Line Properties of Seyfert Galaxies in the 12 Micron Sample](https://arxiv.org/abs/1708.08563v1)
+
 --
 * [Evolution of the accretion disk around the supermassive black hole of NGC 7213](https://arxiv.org/abs/1708.03727)
 * [Quasar 2175 Å dust absorbers I: metallicity, depletion pattern, and kinematics](https://arxiv.org/abs/1708.04200)
