@@ -1,3 +1,7 @@
+# 20170818
+* Mingyang: [An infrared study of local galaxy mergers](https://arxiv.org/abs/1503.07877v1)
+* Shangguan: recent progress -- type-2 quasar Herschel measurements
+
 # 20170811
 * Shu:  [Spatially Resolved Patchy Lyman-α Emission Within the Central Kiloparsec of a Strongly Lensed Quasar Host Galaxy at z = 2.8](https://arxiv.org/abs/1708.00453v1)
 * Qian: recent progress
