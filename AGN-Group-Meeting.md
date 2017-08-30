@@ -6,6 +6,7 @@
 
 ### Interesting papers
 * [Emission Line Properties of Seyfert Galaxies in the 12 Micron Sample](https://arxiv.org/abs/1708.08563v1)
+* [Are high redshift Galaxies hot? - Temperature of z > 5 Galaxies and Implications on their Dust Properties](https://arxiv.org/abs/1708.07842v1) (Looks so complicated...)
 
 --
 * [Evolution of the accretion disk around the supermassive black hole of NGC 7213](https://arxiv.org/abs/1708.03727)
