@@ -5,6 +5,9 @@
 * 
 
 ### Interesting papers
+* [Ram pressure feeding super-massive black holes](https://arxiv.org/abs/1708.09036v1)
+* [On the Structure of the AGN Torus through the Fraction of Optically-Selected Type 1 AGNs](https://arxiv.org/abs/1708.09110v1)
+* [A spatially resolved study of cold dust, molecular gas, HII regions, and stars in the z=2.12 submillimeter galaxy ALESS67.1](https://arxiv.org/abs/1708.08937v1)
 * [Buoyant AGN bubbles in the quasi-isothermal potential of NGC 1399](https://arxiv.org/abs/1708.08553v1)
 * [Stellar Dynamics and Star-Formation Histories of z ∼ 1 Radio-loud Galaxies](https://arxiv.org/abs/1708.08461v1)
 * [Peering through the dust II: XMM−Newton observations of two additional FIRST-2MASS red quasars](https://arxiv.org/abs/1708.08914v1)
