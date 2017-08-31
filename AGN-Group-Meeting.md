@@ -1,7 +1,9 @@
 **Time**: Friday 13:30~15:30
 ### 20170901
 * Jin: [Are high redshift Galaxies hot? - Temperature of z > 5 Galaxies and Implications on their Dust Properties](https://arxiv.org/abs/1708.07842)
-* 
+
+* Niankun: A brief Review of Tully-Fisher Relation
+
 * 
 
 ### Interesting papers
