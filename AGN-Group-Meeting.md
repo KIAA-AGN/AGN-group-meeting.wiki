@@ -4,7 +4,7 @@
 
 * Niankun: A brief Review of Tully-Fisher Relation
 
-* 
+* Mingyang: [SPITZER QUASAR AND ULIRG EVOLUTION STUDY (QUEST). IV. COMPARISON OF 1 Jy ULTRALUMINOUS INFRARED GALAXIES WITH PALOMAR-GREEN QUASARS](http://iopscience.iop.org/article/10.1088/0067-0049/182/2/628/meta;jsessionid=2778B287833DC92A732C94B7E73BEA11.c1.iopscience.cld.iop.org)
 
 ### Interesting papers
 * [Ram pressure feeding super-massive black holes](https://arxiv.org/abs/1708.09036v1)
