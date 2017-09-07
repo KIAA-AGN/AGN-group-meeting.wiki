@@ -13,6 +13,10 @@
 * [The spatially resolved star formation history of CALIFA galaxies: Cosmic time scales](https://arxiv.org/abs/1709.00413v1)
 * [Inside-out growth or inside-out quenching? clues from colour gradients of local galaxies](https://arxiv.org/abs/1709.00419v1)
 * [Chasing passive galaxies in the early Universe: a critical analysis in CANDELS GOODS-South](https://arxiv.org/abs/1709.00429v1)
+* [The evolution of the metallicity gradient and the star formation efficiency in disc galaxies](https://arxiv.org/abs/1709.00457v1)
+* [The reports of thick discs' death are greatly exaggerated: Thick discs are NOT artefacts caused by diffuse scattered light](https://arxiv.org/abs/1709.00457v1)
+* [An Optimal Strategy for Accurate Bulge-to-disk Decomposition of Disk Galaxies](https://arxiv.org/abs/1709.00746v1)
+* [Local Swift-BAT active galactic nuclei prefer circumnuclear star formation](https://arxiv.org/abs/1709.00857v1)
 
 --
 * [Ram pressure feeding super-massive black holes](https://arxiv.org/abs/1708.09036v1)
