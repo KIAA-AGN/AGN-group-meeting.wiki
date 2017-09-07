@@ -5,6 +5,12 @@
 * 
 
 ### Interesting papers
+* [Dynamics of merging: Post-merger mixing and relaxation of an Illustris galaxy](https://arxiv.org/abs/1709.00014v1)
+* [Nuclear obscuration in active galactic nuclei](https://arxiv.org/abs/1709.00019v1)
+* [CARMA Survey toward Infrared-bright Nearby Galaxies (STING). IV. Spatially Resolved 13CO in Spiral Galaxies](https://arxiv.org/abs/1709.00066v1)
+* [Calibration of ultraviolet, mid-infrared and radio star formation rate indicators](https://arxiv.org/abs/1709.00183v1)
+* [Virgo Redux: The Masses and Stellar Content of Nuclei in Early-Type Galaxies from Multi-Band Photometry and Spectroscopy](https://arxiv.org/abs/1709.00406v1)
+* [The spatially resolved star formation history of CALIFA galaxies: Cosmic time scales](https://arxiv.org/abs/1709.00413v1)
 
 --
 * [Ram pressure feeding super-massive black holes](https://arxiv.org/abs/1708.09036v1)
