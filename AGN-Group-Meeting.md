@@ -1,12 +1,12 @@
 **Time**: Friday 13:30~15:30
-### 20170901
-* Jin: [Are high redshift Galaxies hot? - Temperature of z > 5 Galaxies and Implications on their Dust Properties](https://arxiv.org/abs/1708.07842)
-
-* Niankun: A brief Review of Tully-Fisher Relation
-
-* Mingyang: [SPITZER QUASAR AND ULIRG EVOLUTION STUDY (QUEST). IV. COMPARISON OF 1 Jy ULTRALUMINOUS INFRARED GALAXIES WITH PALOMAR-GREEN QUASARS](http://iopscience.iop.org/article/10.1088/0067-0049/182/2/628/meta;jsessionid=2778B287833DC92A732C94B7E73BEA11.c1.iopscience.cld.iop.org)
+### 20170908
+* 
+* 
+* 
 
 ### Interesting papers
+
+--
 * [Ram pressure feeding super-massive black holes](https://arxiv.org/abs/1708.09036v1)
 * [On the Structure of the AGN Torus through the Fraction of Optically-Selected Type 1 AGNs](https://arxiv.org/abs/1708.09110v1)
 * [A spatially resolved study of cold dust, molecular gas, HII regions, and stars in the z=2.12 submillimeter galaxy ALESS67.1](https://arxiv.org/abs/1708.08937v1)
