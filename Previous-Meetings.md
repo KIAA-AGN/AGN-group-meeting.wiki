@@ -1,3 +1,8 @@
+# 20170901
+* Jin: [Are high redshift Galaxies hot? - Temperature of z > 5 Galaxies and Implications on their Dust Properties](https://arxiv.org/abs/1708.07842)
+* Niankun: A brief Review of Tully-Fisher Relation
+* Mingyang: [SPITZER QUASAR AND ULIRG EVOLUTION STUDY (QUEST). IV. COMPARISON OF 1 Jy ULTRALUMINOUS INFRARED GALAXIES WITH PALOMAR-GREEN QUASARS](http://iopscience.iop.org/article/10.1088/0067-0049/182/2/628/meta;jsessionid=2778B287833DC92A732C94B7E73BEA11.c1.iopscience.cld.iop.org)
+
 # 20170818
 * Mingyang: [An infrared study of local galaxy mergers](https://arxiv.org/abs/1503.07877v1)
 * Shangguan: recent progress -- type-2 quasar Herschel measurements
