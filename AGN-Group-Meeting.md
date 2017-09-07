@@ -12,6 +12,7 @@
 * [Virgo Redux: The Masses and Stellar Content of Nuclei in Early-Type Galaxies from Multi-Band Photometry and Spectroscopy](https://arxiv.org/abs/1709.00406v1)
 * [The spatially resolved star formation history of CALIFA galaxies: Cosmic time scales](https://arxiv.org/abs/1709.00413v1)
 * [Inside-out growth or inside-out quenching? clues from colour gradients of local galaxies](https://arxiv.org/abs/1709.00419v1)
+* [Chasing passive galaxies in the early Universe: a critical analysis in CANDELS GOODS-South](https://arxiv.org/abs/1709.00429v1)
 
 --
 * [Ram pressure feeding super-massive black holes](https://arxiv.org/abs/1708.09036v1)
