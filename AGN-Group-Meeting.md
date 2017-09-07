@@ -17,6 +17,8 @@
 * [The reports of thick discs' death are greatly exaggerated: Thick discs are NOT artefacts caused by diffuse scattered light](https://arxiv.org/abs/1709.00457v1)
 * [An Optimal Strategy for Accurate Bulge-to-disk Decomposition of Disk Galaxies](https://arxiv.org/abs/1709.00746v1)
 * [Local Swift-BAT active galactic nuclei prefer circumnuclear star formation](https://arxiv.org/abs/1709.00857v1)
+* [Star formation in the local Universe from the CALIFA sample. II. Activation and quenching mechanisms in bulges, bars, and disks](https://arxiv.org/abs/1709.01035v1)
+* [The limited role of galaxy mergers in driving stellar mass growth over cosmic time](https://arxiv.org/abs/1708.09396v1)
 
 --
 * [Ram pressure feeding super-massive black holes](https://arxiv.org/abs/1708.09036v1)
