@@ -1,3 +1,6 @@
+### 20170908
+* Yulin: [THE ORIGIN OF THE INTRINSIC SCATTER IN THE RELATION BETWEEN BLACK HOLE MASS AND BULGE LUMINOSITY FOR NEARBY ACTIVE GALAXIES](http://adsabs.harvard.edu/abs/2008ApJ...687..767K)
+
 # 20170901
 * Jin: [Are high redshift Galaxies hot? - Temperature of z > 5 Galaxies and Implications on their Dust Properties](https://arxiv.org/abs/1708.07842)
 * Niankun: A brief Review of Tully-Fisher Relation
