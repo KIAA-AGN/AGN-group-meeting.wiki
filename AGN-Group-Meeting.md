@@ -1,6 +1,9 @@
 **Time**: Friday 13:30~15:30
 ### 20170922
 * Xiaotong: [QSFit: Automatic analysis of optical AGN spectra](https://arxiv.org/abs/1612.01580)
+* Yulin: [Bennert+2011: A LOCAL BASELINE OF THE BLACK HOLE MASS SCALING RELATIONS FOR ACTIVE GALAXIES. I. METHODOLOGY AND RESULTS OF PILOT STUDY](http://adsabs.harvard.edu/abs/2011ApJ...726...59B)
+
+
 
 ### Interesting papers
 * [Dynamics of merging: Post-merger mixing and relaxation of an Illustris galaxy](https://arxiv.org/abs/1709.00014v1)
