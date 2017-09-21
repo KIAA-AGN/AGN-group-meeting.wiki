@@ -2,7 +2,7 @@
 ### 20170922
 * Xiaotong: [QSFit: Automatic analysis of optical AGN spectra](https://arxiv.org/abs/1612.01580)
 * Yulin: [Bennert+2011: A LOCAL BASELINE OF THE BLACK HOLE MASS SCALING RELATIONS FOR ACTIVE GALAXIES. I. METHODOLOGY AND RESULTS OF PILOT STUDY](http://adsabs.harvard.edu/abs/2011ApJ...726...59B)
-
+* SHU: [A candidate sub-parsec binary black hole in the Seyfert galaxy NGC 7674](https://arxiv.org/abs/1709.06258v1)
 
 
 ### Interesting papers
