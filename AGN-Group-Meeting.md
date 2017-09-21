@@ -1,6 +1,6 @@
 **Time**: Friday 13:30~15:30
-### 20170915
-* 
+### 20170922
+* Xiaotong: [QSFit: Automatic analysis of optical AGN spectra](https://arxiv.org/abs/1612.01580)
 
 ### Interesting papers
 * [Dynamics of merging: Post-merger mixing and relaxation of an Illustris galaxy](https://arxiv.org/abs/1709.00014v1)
