@@ -1,8 +1,7 @@
 **Time**: Friday 13:30~15:30
 ### 20170929
-* Li Shao: self introduction
-+ [The nature of obscuration in AGN - I. Insights from host galaxies](http://adsabs.harvard.edu/abs/2013MNRAS.436.3451S)
-+ [The nature of obscuration in AGNs - II. Insights from clustering properties](http://adsabs.harvard.edu/abs/2015MNRAS.448L..72S)
+* Li Shao: Self introduction -- The nature of obscuration in AGN -- paper [I](http://adsabs.harvard.edu/abs/2013MNRAS.436.3451S) &
+ [II](http://adsabs.harvard.edu/abs/2015MNRAS.448L..72S)
 
 ### 20170922
 * Xiaotong: [QSFit: Automatic analysis of optical AGN spectra](https://arxiv.org/abs/1612.01580)
