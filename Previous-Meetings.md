@@ -1,3 +1,7 @@
+# 20170922
+* Xiaotong: [QSFit: Automatic analysis of optical AGN spectra](https://arxiv.org/abs/1612.01580)
+* SHU: [A candidate sub-parsec binary black hole in the Seyfert galaxy NGC 7674](https://arxiv.org/abs/1709.06258v1)
+
 # 20170908
 * Yulin: [THE ORIGIN OF THE INTRINSIC SCATTER IN THE RELATION BETWEEN BLACK HOLE MASS AND BULGE LUMINOSITY FOR NEARBY ACTIVE GALAXIES](http://adsabs.harvard.edu/abs/2008ApJ...687..767K)
 
