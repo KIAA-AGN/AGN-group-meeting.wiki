@@ -3,6 +3,7 @@
 * Li Shao: Self introduction -- The nature of obscuration in AGN -- paper [I](http://adsabs.harvard.edu/abs/2013MNRAS.436.3451S) &
  [II](http://adsabs.harvard.edu/abs/2015MNRAS.448L..72S)
 * Yuanhang: [The MUSE-Wide survey: Detection of a clustering signal from Lyman-α-emitters at 3<z<6](https://academic.oup.com/mnras/article/471/3/3186/3926040/The-MUSEWide-survey-detection-of-a-clustering)
+* Yulin Zhao: [Baldassare et al.2017:HUBBLE SPACE TELESCOPE IMAGING OF THE ACTIVE DWARF GALAXY RGG 118](https://arxiv.org/abs/1709.07884)
 
 ### 20170922
 * Xiaotong: [QSFit: Automatic analysis of optical AGN spectra](https://arxiv.org/abs/1612.01580)
