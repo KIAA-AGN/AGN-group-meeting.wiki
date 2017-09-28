@@ -5,10 +5,6 @@
 * Yuanhang: [The MUSE-Wide survey: Detection of a clustering signal from Lyman-α-emitters at 3<z<6](https://academic.oup.com/mnras/article/471/3/3186/3926040/The-MUSEWide-survey-detection-of-a-clustering)
 * Yulin Zhao: [Baldassare et al.2017:HUBBLE SPACE TELESCOPE IMAGING OF THE ACTIVE DWARF GALAXY RGG 118](https://arxiv.org/abs/1709.07884)
 
-### 20170922
-* Xiaotong: [QSFit: Automatic analysis of optical AGN spectra](https://arxiv.org/abs/1612.01580)
-* SHU: [A candidate sub-parsec binary black hole in the Seyfert galaxy NGC 7674](https://arxiv.org/abs/1709.06258v1)
-
 
 ### Interesting papers
 * [Dynamics of merging: Post-merger mixing and relaxation of an Illustris galaxy](https://arxiv.org/abs/1709.00014v1)
