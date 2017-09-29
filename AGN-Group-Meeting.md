@@ -1,3 +1,5 @@
+[**Doodle page**](https://beta.doodle.com/poll/n4c44vscdmr2bndp)
+
 **Time**: Friday 13:30~15:30
 ### 20170929
 * Li Shao: Self introduction -- The nature of obscuration in AGN -- paper [I](http://adsabs.harvard.edu/abs/2013MNRAS.436.3451S) &
