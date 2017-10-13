@@ -3,6 +3,7 @@
 **Time**: Friday 13:30~15:30
 ### 20171012
 * Yucheng: [A VLT/FORS2 view at z∼6: Lyman-α emitter fraction and galaxy physical properties at the edge of the epoch of cosmic reionization](https://arxiv.org/abs/1710.01784)
+* Shangguan: I will try to briefly talk about some recent papers and discuss with your some suggestions about the format of the group meeting I recently got.
 
 ### Interesting papers
 * [Dynamics of merging: Post-merger mixing and relaxation of an Illustris galaxy](https://arxiv.org/abs/1709.00014v1)
