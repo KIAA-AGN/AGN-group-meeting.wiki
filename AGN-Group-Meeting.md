@@ -18,7 +18,7 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 ***
 ### Format: 
 * _**SESSION 1**_: Discuss the recent works of students in one of the research group. Each person 5-10 minutes.
-  * _Group 1_: Dongyao Zhao, Yulin Zhao, Yanxia Xie, Mingyang Zhuang, Jinyi Shangguan 
+  * _Group 1_: Mingyang Zhuang, Yulin Zhao, Jinyi Shangguan, Dongyao Zhao, Yanxia Xie
   * _Group 2_: Jianan Li, Yali Shao, Xiaolong Yang, Niankun Yu, Li Shao
   * _Group 3_: Jin Wu, Yucheng Guo, Yuanhang Ning, Yuanqi Liu, Ravi Joshi
   * _Group 4_: Qian Yang, Yuming Fu, Qinchun Ma, Xiaotong Feng, Su Yao
