@@ -8,8 +8,8 @@ Friday 13:30~15:30
 * _SESSION 1_: Discuss the recent works of students in one of the research group.
   * _Group 1_: Dongyao Zhao, Yulin Zhao, Yanxia Xie, Mingyang Zhuang, Li Shao
   * _Group 2_: Jianan Li, Yali Shao, Xiaolong Yang, Niankun Yu, Jinyi Shangguan 
-  * _Group 3_: Jin Wu, Yucheng Guo, Yuanhang Ning, Ravi Joshi
-  * _Group 4_: Qian Yang, Yuming Fu, Qinchun Ma, Xiaotong Feng,  Yuanqi Liu, Su Yao
+  * _Group 3_: Jin Wu, Yucheng Guo, Yuanhang Ning, Yuanqi Liu, Ravi Joshi
+  * _Group 4_: Qian Yang, Yuming Fu, Qinchun Ma, Xiaotong Feng, Su Yao
 
 > Any topic relating to the recent work of the student would be worth reporting. The students of each group are free to lead the discussion in any format. Students from the galaxy groups are also welcome to join the discussion.
 
