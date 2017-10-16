@@ -26,7 +26,7 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 > Any topic relating to the recent work of the student would be worth reporting. The students of each group are free to lead the discussion in any format. Students from the galaxy groups are also welcome to join the discussion.
 
 * _**SESSION 2**_: Discuss the recent papers on the [arXiv](https://arxiv.org/). 
-  * Each paper are limited **no more than 2** slides to present.
+  * Each paper is limited **no more than 2** slides.  Just present the key results.
   * List the paper link above.
   * All the papers relating to the AGN in the passing week would be listed below. Everyone please help to update the list.
 
