@@ -12,10 +12,10 @@ The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AG
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
 
 ***
-### Time: 
+**Time**: 
 Friday 13:30~15:30
 
-### Venue: 
+**Venue**: 
 1st seminar room, KIAA
 
 ### Format: 
