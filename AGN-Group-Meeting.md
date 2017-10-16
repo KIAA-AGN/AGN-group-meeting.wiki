@@ -11,7 +11,7 @@ Friday 13:30~15:30
   * _Group 3_: Jin Wu, Yucheng Guo, Yuanhang Ning, Yuanqi Liu
   * _Group 4_: Qian Yang, Yuming Fu, Qinchun Ma, Xiaotong Feng
 
-> Any topic relating to the recent work of the student would be worth reporting. The students of each group are free to lead the discussion in any format. Any students from the galaxy groups are also welcome to join the discussion.
+> Any topic relating to the recent work of the student would be worth reporting. The students of each group are free to lead the discussion in any format. Students from the galaxy groups are also welcome to join the discussion.
 
 * The _second session_ is to discuss the recent papers on the [arXiv](https://arxiv.org/). 
   * Each paper are limited **no more than 2** slides to present.
