@@ -9,7 +9,7 @@
   * _Group 3_: Jin Wu, Yucheng Guo, Yuanhang Ning
   * _Group 4_: Qian Yang, Yuming Fu, Qinchun Ma
 
-_Any topics relating to the recent work of the student would be worthing reporting. The students of each group are free to lead the discussion in any format. Any students from the galaxy groups are also welcome to join the discussion._
+`Any topics relating to the recent work of the student would be worthing reporting. The students of each group are free to lead the discussion in any format. Any students from the galaxy groups are also welcome to join the discussion.`
 
 * The _second session_ is to discuss the recent papers on the [arXiv](https://arxiv.org/). 
   * Each paper are limited **no more than 2** slides to present.
