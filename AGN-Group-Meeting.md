@@ -1,6 +1,7 @@
 [**Doodle page**](https://beta.doodle.com/poll/n4c44vscdmr2bndp)
 
 **Time**: Friday 13:30~15:30
+
 **Venue**: 1st seminar room, KIAA
 
 ### 20171020
