@@ -2,6 +2,10 @@
 
 **Time**: Friday 13:30~15:30
 ### 20171020
+**Work Discuss**: Group-1
+**ArXiv Papers**:
+* 
+* 
 * 
 
 
