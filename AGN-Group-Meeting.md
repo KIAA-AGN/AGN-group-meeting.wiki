@@ -4,6 +4,10 @@
 
 **Venue**: 1st seminar room, KIAA
 
+**Format**: 
+The first session of the group meeting is to discuss the recent works of students in one of the research group.
+The second session is to discuss the recent papers on the [arXiv](https://arxiv.org/). Each paper are limited $\leq2$ slides to present.
+
 ### 20171020
 
 **Work Discuss**: Group-1
