@@ -7,7 +7,7 @@
 **Work Discuss**: _Group 1_
 
 **ArXiv Papers**:
-* (Example) Name: [paper title](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
+* (Example) Name: [Paper Title](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 * 
 * 
 
