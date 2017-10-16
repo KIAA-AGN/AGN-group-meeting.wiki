@@ -1,6 +1,8 @@
-### Time: Friday 13:30~15:30
+### Time: 
+Friday 13:30~15:30
 
-### Venue: 1st seminar room, KIAA
+### Venue: 
+1st seminar room, KIAA
 
 ### Format: 
 * The _first session_ of the group meeting is to discuss the recent works of students in one of the research group.
