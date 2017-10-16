@@ -33,5 +33,15 @@ The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AG
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
 
 ### AGN papers this week:
+* [The influence of Massive Black Hole Binaries on the Morphology of Merger Remnants](https://arxiv.org/abs/1710.04658v1)
+* [Supermassive black holes and their feedback effects in the IllustrisTNG simulation](https://arxiv.org/abs/1710.04659v1)
+* [Chandra imaging of the ∼kpc extended outflow in 1H 0419-577](https://arxiv.org/abs/1710.04714v1)
+* [Testing warm Comptonization models for the origin of the soft X-ray excess in AGN](https://arxiv.org/abs/1710.04940v1)
+* [ULX spectra revisited: Are accreting, highly magnetized neutron stars the engines of ultraluminous X-ray sources?](https://arxiv.org/abs/1710.04953v1)
+* [Mid-infrared flare of TDE candidate PS16dtm: dust echo and implications for the spectral evolution](https://arxiv.org/abs/1707.09087v2)
+* [The effect of nuclear gas distribution on the mass determination of supermassive black holes](https://arxiv.org/abs/1709.05345v2)
+* [X-rays across the galaxy population - II. The distribution of AGN accretion rates as a function of stellar mass and redshift](https://arxiv.org/abs/1705.01132v2)
+* [Demonstrating A New Census of INfrared Galaxies with ALMA (DANCING-ALMA). I. FIR Size and Luminosity Relation at z = 0-6 Revealed with 1034 ALMA Sources](https://arxiv.org/abs/1703.02138v4)
+
 
 
