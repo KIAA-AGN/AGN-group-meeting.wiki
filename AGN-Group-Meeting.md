@@ -1,3 +1,17 @@
+### 20171020
+
+**Work Discuss**: _Group 1_
+
+**ArXiv Papers**:
+* (Example) Name: [paper title](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
+* 
+* 
+
+The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
+
+A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
+
+***
 ### Time: 
 Friday 13:30~15:30
 
@@ -19,20 +33,7 @@ Friday 13:30~15:30
   * All the papers relating to the AGN in the passing week would be listed below. Everyone please help to update the list.
 
 ***
-### 20171020
 
-**Work Discuss**: _Group 1_
-
-**ArXiv Papers**:
-* (Example) Name: [paper title](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
-* 
-* 
-
-The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
-
-A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
-
-***
 ### AGN papers this week:
 * [The influence of Massive Black Hole Binaries on the Morphology of Merger Remnants](https://arxiv.org/abs/1710.04658v1)
 * [Supermassive black holes and their feedback effects in the IllustrisTNG simulation](https://arxiv.org/abs/1710.04659v1)
