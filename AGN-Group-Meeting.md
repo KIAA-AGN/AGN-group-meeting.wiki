@@ -8,7 +8,7 @@
 * The _first session_ of the group meeting is to discuss the recent works of students in one of the research group.
 * The _second session_ is to discuss the recent papers on the [arXiv](https://arxiv.org/). Each paper are limited **no more than 2** slides to present.
 
---
+***
 ### 20171020
 
 **Work Discuss**: Group-1
