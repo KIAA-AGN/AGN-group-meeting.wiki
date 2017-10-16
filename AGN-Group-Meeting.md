@@ -6,8 +6,8 @@ Friday 13:30~15:30
 
 ### Format: 
 * _SESSION 1_: Discuss the recent works of students in one of the research group.
-  * _Group 1_: Dongyao Zhao, Yulin Zhao, Yanxia Xie, Mingyang Zhuang, Li Shao
-  * _Group 2_: Jianan Li, Yali Shao, Xiaolong Yang, Niankun Yu, Jinyi Shangguan 
+  * _Group 1_: Dongyao Zhao, Yulin Zhao, Yanxia Xie, Mingyang Zhuang, Jinyi Shangguan 
+  * _Group 2_: Jianan Li, Yali Shao, Xiaolong Yang, Niankun Yu, Li Shao
   * _Group 3_: Jin Wu, Yucheng Guo, Yuanhang Ning, Yuanqi Liu, Ravi Joshi
   * _Group 4_: Qian Yang, Yuming Fu, Qinchun Ma, Xiaotong Feng, Su Yao
 
