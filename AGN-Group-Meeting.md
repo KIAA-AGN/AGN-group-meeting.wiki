@@ -24,9 +24,7 @@ Friday 13:30~15:30
 **Work Discuss**: _Group 1_
 
 **ArXiv Papers**:
-
-[Example]
-* Student 1: [paper title](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
+* Student 1 (Example): [paper title](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 * 
 * 
 
