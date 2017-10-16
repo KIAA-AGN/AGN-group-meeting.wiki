@@ -1,4 +1,8 @@
-### 20171020
+# 20171020
+
+**Time**: Friday 13:30~15:30
+
+**Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 1_
 
@@ -12,12 +16,6 @@ The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AG
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
 
 ***
-**Time**: 
-Friday 13:30~15:30
-
-**Venue**: 
-1st seminar room, KIAA
-
 ### Format: 
 * _**SESSION 1**_: Discuss the recent works of students in one of the research group. Each person 5-10 minutes.
   * _Group 1_: Dongyao Zhao, Yulin Zhao, Yanxia Xie, Mingyang Zhuang, Jinyi Shangguan 
