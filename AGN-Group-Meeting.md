@@ -32,6 +32,7 @@ The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AG
 
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
 
+***
 ### AGN papers this week:
 * [The influence of Massive Black Hole Binaries on the Morphology of Merger Remnants](https://arxiv.org/abs/1710.04658v1)
 * [Supermassive black holes and their feedback effects in the IllustrisTNG simulation](https://arxiv.org/abs/1710.04659v1)
