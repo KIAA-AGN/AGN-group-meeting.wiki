@@ -1,4 +1,8 @@
-### 20170929
+# 20171012
+* Yucheng: [A VLT/FORS2 view at z∼6: Lyman-α emitter fraction and galaxy physical properties at the edge of the epoch of cosmic reionization](https://arxiv.org/abs/1710.01784)
+* Shangguan: I will try to briefly talk about some recent papers and discuss with your some suggestions about the format of the group meeting I recently got.
+
+# 20170929
 * Li Shao: Self introduction -- The nature of obscuration in AGN -- paper [I](http://adsabs.harvard.edu/abs/2013MNRAS.436.3451S) &
  [II](http://adsabs.harvard.edu/abs/2015MNRAS.448L..72S)
 * Yuanhang: [The MUSE-Wide survey: Detection of a clustering signal from Lyman-α-emitters at 3<z<6](https://academic.oup.com/mnras/article/471/3/3186/3926040/The-MUSEWide-survey-detection-of-a-clustering)
