@@ -45,6 +45,8 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [Demonstrating A New Census of INfrared Galaxies with ALMA (DANCING-ALMA). I. FIR Size and Luminosity Relation at z = 0-6 Revealed with 1034 ALMA Sources](https://arxiv.org/abs/1703.02138v4)
 * [AGN feedback in dwarf galaxies?](https://arxiv.org/abs/1710.05900v1)
 * [Spatial clustering and halo occupation distribution modeling of local AGN via cross-correlation measurements with 2MASS galaxies](https://arxiv.org/abs/1710.05638v1)
+* [Hard X-ray Emission from the M87 AGN Detected with NuSTAR](https://arxiv.org/abs/1710.05031v1)
+* [SDSS-IV MaNGA: The Spatial Distribution of Star Formation and its Dependence on Mass, Structure and Environment](https://arxiv.org/abs/1710.05049v1)
 * []()
 
 
