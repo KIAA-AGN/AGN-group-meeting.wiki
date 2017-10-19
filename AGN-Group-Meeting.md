@@ -10,7 +10,7 @@
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 * Mingyang : [DUSTY WINDS IN ACTIVE GALACTIC NUCLEI: RECONCILING OBSERVATIONS WITH MODELS](http://arxiv.org/abs/1703.07781v1) & [A mid-infrared statistical investigation of clumpy torus model predictions](https://arxiv.org/abs/1706.07425v2) & recent work
-* 
+* Yuming: [An Active Galactic Nucleus Caught in the Act of Turning Off and On](https://arxiv.org/abs/1710.00825v1) & [The supermassive black hole coincident with the luminous transient ASASSN-15lh](https://arxiv.org/abs/1710.01045v1)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
