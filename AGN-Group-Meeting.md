@@ -47,7 +47,7 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [Spatial clustering and halo occupation distribution modeling of local AGN via cross-correlation measurements with 2MASS galaxies](https://arxiv.org/abs/1710.05638v1)
 * [Hard X-ray Emission from the M87 AGN Detected with NuSTAR](https://arxiv.org/abs/1710.05031v1)
 * [SDSS-IV MaNGA: The Spatial Distribution of Star Formation and its Dependence on Mass, Structure and Environment](https://arxiv.org/abs/1710.05049v1)
-* []()
+* [CANDELS: Elevated Black Hole Growth in the Progenitors of Compact Quiescent Galaxies at z~2](https://arxiv.org/abs/1710.05921v1)
 
 
 
