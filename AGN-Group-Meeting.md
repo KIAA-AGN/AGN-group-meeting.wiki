@@ -36,20 +36,9 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 ***
 
 ### AGN papers this week:
-* [The influence of Massive Black Hole Binaries on the Morphology of Merger Remnants](https://arxiv.org/abs/1710.04658v1)
-* [Supermassive black holes and their feedback effects in the IllustrisTNG simulation](https://arxiv.org/abs/1710.04659v1)
-* [Chandra imaging of the ∼kpc extended outflow in 1H 0419-577](https://arxiv.org/abs/1710.04714v1)
-* [Testing warm Comptonization models for the origin of the soft X-ray excess in AGN](https://arxiv.org/abs/1710.04940v1)
-* [ULX spectra revisited: Are accreting, highly magnetized neutron stars the engines of ultraluminous X-ray sources?](https://arxiv.org/abs/1710.04953v1)
-* [Mid-infrared flare of TDE candidate PS16dtm: dust echo and implications for the spectral evolution](https://arxiv.org/abs/1707.09087v2)
-* [The effect of nuclear gas distribution on the mass determination of supermassive black holes](https://arxiv.org/abs/1709.05345v2)
-* [X-rays across the galaxy population - II. The distribution of AGN accretion rates as a function of stellar mass and redshift](https://arxiv.org/abs/1705.01132v2)
-* [Demonstrating A New Census of INfrared Galaxies with ALMA (DANCING-ALMA). I. FIR Size and Luminosity Relation at z = 0-6 Revealed with 1034 ALMA Sources](https://arxiv.org/abs/1703.02138v4)
-* [AGN feedback in dwarf galaxies?](https://arxiv.org/abs/1710.05900v1)
-* [Spatial clustering and halo occupation distribution modeling of local AGN via cross-correlation measurements with 2MASS galaxies](https://arxiv.org/abs/1710.05638v1)
-* [Hard X-ray Emission from the M87 AGN Detected with NuSTAR](https://arxiv.org/abs/1710.05031v1)
-* [SDSS-IV MaNGA: The Spatial Distribution of Star Formation and its Dependence on Mass, Structure and Environment](https://arxiv.org/abs/1710.05049v1)
-* [CANDELS: Elevated Black Hole Growth in the Progenitors of Compact Quiescent Galaxies at z~2](https://arxiv.org/abs/1710.05921v1)
+* [Imprints of the large-scale structure on AGN formation and evolution](https://arxiv.org/abs/1710.07641v1)
+* [NuSTAR view of the black hole wind in the galaxy merger IRAS F11119+3257](https://arxiv.org/abs/1710.07485v1)
+* []()
 
 
 
