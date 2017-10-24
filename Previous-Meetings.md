@@ -1,3 +1,13 @@
+# 20171019
+
+**Work Discuss**: _Group 1_
+  * Mingyang Zhuang, Yulin Zhao, Jinyi Shangguan
+
+**ArXiv Papers**:
+* (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
+* Mingyang : [DUSTY WINDS IN ACTIVE GALACTIC NUCLEI: RECONCILING OBSERVATIONS WITH MODELS](http://arxiv.org/abs/1703.07781v1) & [A mid-infrared statistical investigation of clumpy torus model predictions](https://arxiv.org/abs/1706.07425v2) & recent work
+* Yuming: [An Active Galactic Nucleus Caught in the Act of Turning Off and On](https://arxiv.org/abs/1710.00825v1) & [The supermassive black hole coincident with the luminous transient ASASSN-15lh](https://arxiv.org/abs/1710.01045v1)
+
 # 20171012
 * Yucheng: [A VLT/FORS2 view at z∼6: Lyman-α emitter fraction and galaxy physical properties at the edge of the epoch of cosmic reionization](https://arxiv.org/abs/1710.01784)
 * Shangguan: I will try to briefly talk about some recent papers and discuss with your some suggestions about the format of the group meeting I recently got.
