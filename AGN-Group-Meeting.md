@@ -38,7 +38,7 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 ### AGN papers this week:
 * [Imprints of the large-scale structure on AGN formation and evolution](https://arxiv.org/abs/1710.07641v1)
 * [NuSTAR view of the black hole wind in the galaxy merger IRAS F11119+3257](https://arxiv.org/abs/1710.07485v1)
-* []()
+* [SDSS-IV MaNGA: Evidence of the importance of AGN feedback in low-mass galaxies](https://arxiv.org/abs/1710.07568v1)
 
 
 
