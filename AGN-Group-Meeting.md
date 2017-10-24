@@ -4,15 +4,13 @@
 
 **Venue**: 1st seminar room, KIAA
 
-**Work Discuss**: _Group 1_
-  * Mingyang Zhuang, Yulin Zhao, Jinyi Shangguan, Dongyao Zhao, Yanxia Xie
+**Work Discuss**: _Group 2_
+  * 
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
-* Mingyang : [DUSTY WINDS IN ACTIVE GALACTIC NUCLEI: RECONCILING OBSERVATIONS WITH MODELS](http://arxiv.org/abs/1703.07781v1) & [A mid-infrared statistical investigation of clumpy torus model predictions](https://arxiv.org/abs/1706.07425v2) & recent work
-* Yuming: [An Active Galactic Nucleus Caught in the Act of Turning Off and On](https://arxiv.org/abs/1710.00825v1) & [The supermassive black hole coincident with the luminous transient ASASSN-15lh](https://arxiv.org/abs/1710.01045v1)
-* Shangguan: [Data analysis recipes: Using Markov Chain Monte Carlo](https://arxiv.org/abs/1710.06068v1) along with [Data analysis recipes: Fitting a model to data](https://arxiv.org/abs/1008.4686) and [Markov Chain Monte Carlo Methods for Bayesian Data Analysis in Astronomy](https://arxiv.org/abs/1706.01629)
-* Li: [Spatial clustering and halo occupation distribution modeling of local AGN via cross-correlation measurements with 2MASS galaxies](http://arxiv.org/abs/1710.05638) & [AGN feedback in dwarf galaxies?](http://arxiv.org/abs/1710.05900) & [Quantifying the AGN-driven outflows in ULIRGs (QUADROS) I: VLT/Xshooter observations of 9 nearby objects](http://arxiv.org/abs/1710.06600)
+* 
+* 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
