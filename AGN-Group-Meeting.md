@@ -5,7 +5,7 @@
 **Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 2_
-  * 
+  * _(Name of people to give talks)_
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
