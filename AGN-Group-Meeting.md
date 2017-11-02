@@ -1,4 +1,4 @@
-# 20171020
+# 20171103
 
 **Time**: Friday 13:30~15:30
 
@@ -6,7 +6,7 @@
 
 **Work Discuss**: _Group 2_
   * _(Names of people to give talks)_
-  * 
+  * Yali Shao: ULAS 1319+0950 HST WFC3/IR Observations
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
