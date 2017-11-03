@@ -48,5 +48,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [Observational Constraints on Correlated Star Formation and Active Galactic Nuclei in Late-Stage Galaxy Mergers](https://arxiv.org/abs/1711.00474v1)
 * [The [CII] 158 micron line emission in high-redshift galaxies](https://arxiv.org/abs/1711.00798v1)
 * [What FIREs Up Star Formation: the Emergence of the Kennicutt-Schmidt Law from Feedback](https://arxiv.org/abs/1701.01788v2)
+* [The Dearth of z~10 Galaxies in all HST Legacy Fields -- The Rapid Evolution of the Galaxy Population in the First 500 Myr](https://arxiv.org/abs/1710.11131v1)
 
 
