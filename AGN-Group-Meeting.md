@@ -12,7 +12,7 @@
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 * Shangguan: [Resolved star formation and molecular gas properties of green valley galaxies: a first look with ALMA and MaNGA](https://arxiv.org/abs/1710.08610v1)
-* Li: http://arxiv.org/abs/1710.09117  
+* Li: [BAT AGN Spectroscopic Survey--VIII. Type 1 AGN With Massive Absorbing Columns](http://arxiv.org/abs/1710.09117)  [The Close AGN Reference Survey (CARS): Mrk 1018 halts dimming and experiences strong short-term variability](http://arxiv.org/abs/1710.09382)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
