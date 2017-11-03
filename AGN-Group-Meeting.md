@@ -41,5 +41,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [The origin of fast molecular outflows in quasars: molecule formation in AGN-driven galactic winds](https://arxiv.org/abs/1706.03784v2)
 * [The MOSDEF Survey: Direct Observational Constraints on the Ionizing Photon Production Efficiency, ξion, at z~2](https://arxiv.org/abs/1711.00013v1)
 * [Dust inflated accretion disc as the origin of the Broad Line Region in Active Galactic Nuclei](https://arxiv.org/abs/1711.00025v1)
+* [Pair-matching of radio-loud and radio-quiet AGNs](https://arxiv.org/abs/1711.00085v1)
 
 
