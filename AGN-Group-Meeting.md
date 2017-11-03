@@ -43,5 +43,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [Dust inflated accretion disc as the origin of the Broad Line Region in Active Galactic Nuclei](https://arxiv.org/abs/1711.00025v1)
 * [Pair-matching of radio-loud and radio-quiet AGNs](https://arxiv.org/abs/1711.00085v1)
 * [The immediate environment of an astrophysical black hole](https://arxiv.org/abs/1711.00302v1)
+* [Infrared Selection of Obscured Active Galactic Nuclei in the COSMOS Field](https://arxiv.org/abs/1711.00471v1)
 
 
