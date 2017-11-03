@@ -53,6 +53,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [A search for giant radio galaxies in recent deep radio surveys](https://arxiv.org/abs/1710.11490v1)
 * [Hard X-ray Emission from the M87 AGN Detected with NuSTAR](https://arxiv.org/abs/1710.05031v2)
 * [The most massive black holes on the Fundamental Plane of Black Hole Accretion](https://arxiv.org/abs/1710.10268v1)
-* [The VIMOS Ultra-Deep Survey: evidence for AGN feedback in galaxies with CIII\]-1908\AA~emission 10.8 to 12.5 Gyr ago](https://arxiv.org/abs/1710.10715v1)
+* [The VIMOS Ultra-Deep Survey: evidence for AGN feedback in galaxies with CIII\]-1908$\AA$~emission 10.8 to 12.5 Gyr ago](https://arxiv.org/abs/1710.10715v1)
 
 
