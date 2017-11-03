@@ -50,5 +50,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [What FIREs Up Star Formation: the Emergence of the Kennicutt-Schmidt Law from Feedback](https://arxiv.org/abs/1701.01788v2)
 * [The Dearth of z~10 Galaxies in all HST Legacy Fields -- The Rapid Evolution of the Galaxy Population in the First 500 Myr](https://arxiv.org/abs/1710.11131v1)
 * [X-ray reflection from the inner disk of the AGN Ton S180](https://arxiv.org/abs/1710.11166v1)
+* [A search for giant radio galaxies in recent deep radio surveys](https://arxiv.org/abs/1710.11490v1)
 
 
