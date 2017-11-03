@@ -44,5 +44,7 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [Pair-matching of radio-loud and radio-quiet AGNs](https://arxiv.org/abs/1711.00085v1)
 * [The immediate environment of an astrophysical black hole](https://arxiv.org/abs/1711.00302v1)
 * [Infrared Selection of Obscured Active Galactic Nuclei in the COSMOS Field](https://arxiv.org/abs/1711.00471v1)
+* [The [CII] 158 micron line emission in high-redshift galaxies](https://arxiv.org/abs/1711.00798v1)
+* [What FIREs Up Star Formation: the Emergence of the Kennicutt-Schmidt Law from Feedback](https://arxiv.org/abs/1701.01788v2)
 
 
