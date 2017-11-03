@@ -39,7 +39,7 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [NuSTAR view of the black hole wind in the galaxy merger IRAS F11119+3257](https://arxiv.org/abs/1710.07485v1)
 * [SDSS-IV MaNGA: Evidence of the importance of AGN feedback in low-mass galaxies](https://arxiv.org/abs/1710.07568v1)
 * [The origin of fast molecular outflows in quasars: molecule formation in AGN-driven galactic winds](https://arxiv.org/abs/1706.03784v2)
-* 
-
+* [The MOSDEF Survey: Direct Observational Constraints on the Ionizing Photon Production Efficiency, ξion, at z~2](https://arxiv.org/abs/1711.00013v1)
+* [Dust inflated accretion disc as the origin of the Broad Line Region in Active Galactic Nuclei](https://arxiv.org/abs/1711.00025v1)
 
 
