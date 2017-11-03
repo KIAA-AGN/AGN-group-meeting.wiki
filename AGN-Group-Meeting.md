@@ -52,5 +52,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [X-ray reflection from the inner disk of the AGN Ton S180](https://arxiv.org/abs/1710.11166v1)
 * [A search for giant radio galaxies in recent deep radio surveys](https://arxiv.org/abs/1710.11490v1)
 * [Hard X-ray Emission from the M87 AGN Detected with NuSTAR](https://arxiv.org/abs/1710.05031v2)
+* [The most massive black holes on the Fundamental Plane of Black Hole Accretion](https://arxiv.org/abs/1710.10268v1)
 
 
