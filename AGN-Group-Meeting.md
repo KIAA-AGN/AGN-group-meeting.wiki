@@ -7,11 +7,12 @@
 **Work Discuss**: _Group 2_
   * _(Names of people to give talks)_
   * Yali Shao: ULAS 1319+0950 HST WFC3/IR Observations
+  * Li: brief introduction of work plan
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 * Shangguan: [Resolved star formation and molecular gas properties of green valley galaxies: a first look with ALMA and MaNGA](https://arxiv.org/abs/1710.08610v1)
-* 
+* Li: http://arxiv.org/abs/1710.09117  
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
