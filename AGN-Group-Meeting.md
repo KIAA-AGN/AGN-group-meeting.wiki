@@ -55,5 +55,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [The most massive black holes on the Fundamental Plane of Black Hole Accretion](https://arxiv.org/abs/1710.10268v1)
 * [The VIMOS Ultra-Deep Survey: evidence for AGN feedback in galaxies with CIII\]-1908\AA~emission 10.8 to 12.5 Gyr ago](https://arxiv.org/abs/1710.10715v1)
 * [New Giant Radio Galaxies in the SDSS-JVLA Stripe82 and LoTSS-PDR Survey](https://arxiv.org/abs/1710.10731v1)
+* [Overdensity of galaxies in the environment of quasar pairs](https://arxiv.org/abs/1710.10759v1)
 
 
