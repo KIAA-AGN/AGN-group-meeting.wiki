@@ -36,25 +36,4 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 ***
 
 ### AGN papers this week:
-* [Imprints of the large-scale structure on AGN formation and evolution](https://arxiv.org/abs/1710.07641v1)
-* [NuSTAR view of the black hole wind in the galaxy merger IRAS F11119+3257](https://arxiv.org/abs/1710.07485v1)
-* [SDSS-IV MaNGA: Evidence of the importance of AGN feedback in low-mass galaxies](https://arxiv.org/abs/1710.07568v1)
-* [The origin of fast molecular outflows in quasars: molecule formation in AGN-driven galactic winds](https://arxiv.org/abs/1706.03784v2)
-* [The MOSDEF Survey: Direct Observational Constraints on the Ionizing Photon Production Efficiency, ξion, at z~2](https://arxiv.org/abs/1711.00013v1)
-* [Dust inflated accretion disc as the origin of the Broad Line Region in Active Galactic Nuclei](https://arxiv.org/abs/1711.00025v1)
-* [Pair-matching of radio-loud and radio-quiet AGNs](https://arxiv.org/abs/1711.00085v1)
-* [The immediate environment of an astrophysical black hole](https://arxiv.org/abs/1711.00302v1)
-* [Infrared Selection of Obscured Active Galactic Nuclei in the COSMOS Field](https://arxiv.org/abs/1711.00471v1)
-* [Observational Constraints on Correlated Star Formation and Active Galactic Nuclei in Late-Stage Galaxy Mergers](https://arxiv.org/abs/1711.00474v1)
-* [The [CII] 158 micron line emission in high-redshift galaxies](https://arxiv.org/abs/1711.00798v1)
-* [What FIREs Up Star Formation: the Emergence of the Kennicutt-Schmidt Law from Feedback](https://arxiv.org/abs/1701.01788v2)
-* [The Dearth of z~10 Galaxies in all HST Legacy Fields -- The Rapid Evolution of the Galaxy Population in the First 500 Myr](https://arxiv.org/abs/1710.11131v1)
-* [X-ray reflection from the inner disk of the AGN Ton S180](https://arxiv.org/abs/1710.11166v1)
-* [A search for giant radio galaxies in recent deep radio surveys](https://arxiv.org/abs/1710.11490v1)
-* [Hard X-ray Emission from the M87 AGN Detected with NuSTAR](https://arxiv.org/abs/1710.05031v2)
-* [The most massive black holes on the Fundamental Plane of Black Hole Accretion](https://arxiv.org/abs/1710.10268v1)
-* [The VIMOS Ultra-Deep Survey: evidence for AGN feedback in galaxies with CIII\]-1908\AA~emission 10.8 to 12.5 Gyr ago](https://arxiv.org/abs/1710.10715v1)
-* [New Giant Radio Galaxies in the SDSS-JVLA Stripe82 and LoTSS-PDR Survey](https://arxiv.org/abs/1710.10731v1)
-* [Overdensity of galaxies in the environment of quasar pairs](https://arxiv.org/abs/1710.10759v1)
-
-
+* [On the UV/optical variation in NGC 5548: new evidence against the reprocessing diagram](https://arxiv.org/abs/1711.00870v1)
