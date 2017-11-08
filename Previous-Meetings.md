@@ -1,3 +1,13 @@
+# 20171103
+
+**Work Discuss**: _Group 2_
+  * Yali Shao: ULAS 1319+0950 HST WFC3/IR Observations
+  * Li: brief introduction of work plan
+
+**ArXiv Papers**:
+* Shangguan: [Resolved star formation and molecular gas properties of green valley galaxies: a first look with ALMA and MaNGA](https://arxiv.org/abs/1710.08610v1)
+* Li: [BAT AGN Spectroscopic Survey--VIII. Type 1 AGN With Massive Absorbing Columns](http://arxiv.org/abs/1710.09117) & [The Close AGN Reference Survey (CARS): Mrk 1018 halts dimming and experiences strong short-term variability](http://arxiv.org/abs/1710.09382)
+
 # 20171019
 
 **Work Discuss**: _Group 1_
