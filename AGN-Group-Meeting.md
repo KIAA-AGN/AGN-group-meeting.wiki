@@ -6,7 +6,7 @@
 
 **Work Discuss**: _Group 3_
   * _(Names of people to give talks)_
-  * 
+  * Fengwu Sun: multi-band study on HLS0257: an extremely lensed galaxy at z=4.7 (the work I did during my internship at UofArizona, plus recent progress on analyzing HST & Spitzer data)
   * 
 
 **ArXiv Papers**:
