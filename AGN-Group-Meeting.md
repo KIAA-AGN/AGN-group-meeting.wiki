@@ -37,3 +37,4 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 
 ### AGN papers this week:
 * [On the UV/optical variation in NGC 5548: new evidence against the reprocessing diagram](https://arxiv.org/abs/1711.00870v1)
+* [The power of infrared AGN selection in mergers: a theoretical study](https://arxiv.org/abs/1711.02094v1)
