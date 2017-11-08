@@ -38,3 +38,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 ### AGN papers this week:
 * [On the UV/optical variation in NGC 5548: new evidence against the reprocessing diagram](https://arxiv.org/abs/1711.00870v1)
 * [The power of infrared AGN selection in mergers: a theoretical study](https://arxiv.org/abs/1711.02094v1)
+* [Does the Compact Radio Jet in PG 1700+518 Drive a Molecular Outflow?](https://arxiv.org/abs/1710.09450v2)
+* [Embedded AGN and star formation in the central 80 pc of IC 3639](https://arxiv.org/abs/1711.01268v1)
+* []()
