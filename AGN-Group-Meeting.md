@@ -43,4 +43,4 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [Characterizing the WISE-selected Heavily Obscured Quasar Population with Optical Spectroscopy from the Southern African Large Telescope](https://arxiv.org/abs/1711.01269v1)
 * [Studying the late evolution of a radio-loud AGN in a galaxy group with LOFAR](https://arxiv.org/abs/1711.01273v1)
 * [Testing a double AGN hypothesis for Mrk 273](https://arxiv.org/abs/1711.01750v1)
-* []()
+* [The jet/wind outflow in Centaurus A: a local laboratory for AGN feedback](https://arxiv.org/abs/1711.01751v1)
