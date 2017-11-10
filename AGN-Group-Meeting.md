@@ -44,3 +44,8 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [Studying the late evolution of a radio-loud AGN in a galaxy group with LOFAR](https://arxiv.org/abs/1711.01273v1)
 * [Testing a double AGN hypothesis for Mrk 273](https://arxiv.org/abs/1711.01750v1)
 * [The jet/wind outflow in Centaurus A: a local laboratory for AGN feedback](https://arxiv.org/abs/1711.01751v1)
+* [The MUSE Hubble Ultra Deep Field Survey VI: The Faint-End of the Lya Luminosity Function at 2.91 < z < 6.64 and Implications for Reionisation](https://arxiv.org/abs/1711.03095v1)
+* [The Sloan Digital Sky Survey Reverberation Mapping Project: Hα and Hβ Reverberation Measurements From First-year Spectroscopy and Photometry](https://arxiv.org/abs/1711.03114v1)
+* [The Lyman Alpha Reference Sample. VIII. Characterizing Lyman-Alpha Scattering in Nearby Galaxies](https://arxiv.org/abs/1711.03123v1)
+* [Serendipitous discovery of quadruply-imaged quasars: two diamonds](https://arxiv.org/abs/1711.02674v1)
+* [Broadband Photometric Reverberation Mapping Analysis on SDSS-RM and Stripe 82 Quasars](https://arxiv.org/abs/1711.02167v2)
