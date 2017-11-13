@@ -37,3 +37,4 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 
 ### AGN papers this week:
 * [The Illustris Simulation: Supermassive Black Hole - Galaxy Connection Beyond the Bulge](https://arxiv.org/abs/1711.03958v1)
+* [SILVERRUSH. V. Census of Lya, [OIII]5007, Ha, and [CII]158um Line Emission with ~1000 LAEs at z=4.9-7.0 Revealed with Subaru/HSC](https://arxiv.org/abs/1711.03735v1)
