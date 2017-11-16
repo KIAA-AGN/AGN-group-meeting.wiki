@@ -6,7 +6,7 @@
 
 **Work Discuss**: _Group 4_
   * _(Names of people to give talks)_
-  * 
+  * Ziqi He: <a href="https://arxiv.org/abs/1711.03114">The Sloan Digital Sky Survey Reverberation Mapping Project: Hα and Hβ Reverberation Measurements From First-year Spectroscopy and Photometry</a>
   * 
 
 **ArXiv Papers**:
