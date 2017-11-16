@@ -1,4 +1,4 @@
-# 20171103
+# 20171116
 
 **Time**: Friday 13:30~15:30
 
@@ -6,7 +6,7 @@
 
 **Work Discuss**: _Group 4_
   * _(Names of people to give talks)_
-  * 
+  * Qinchun Ma: Photometric Reverberation Mapping of Active Galactic Nuclei
   * 
 
 **ArXiv Papers**:
