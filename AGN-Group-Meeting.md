@@ -6,12 +6,12 @@
 
 **Work Discuss**: _Group 4_
   * _(Names of people to give talks)_
-  * Ziqi He: <a href="https://arxiv.org/abs/1711.03114">The Sloan Digital Sky Survey Reverberation Mapping Project: Hα and Hβ Reverberation Measurements From First-year Spectroscopy and Photometry</a>
+  * 
   * 
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
-* 
+* Ziqi He: <a href="https://arxiv.org/abs/1711.03114">The Sloan Digital Sky Survey Reverberation Mapping Project: Hα and Hβ Reverberation Measurements From First-year Spectroscopy and Photometry</a>
 * 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
