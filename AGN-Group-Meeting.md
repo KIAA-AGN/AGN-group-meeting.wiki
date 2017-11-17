@@ -8,6 +8,7 @@
   * _(Names of people to give talks)_
   * Qinchun Ma: Photometric Reverberation Mapping of Active Galactic Nuclei
   * Qian Yang: M-sigma relation from changing-look AGNs
+  * Xiaotong: Feng: [O II]/[O III] ratio of AGN
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
