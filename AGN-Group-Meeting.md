@@ -3,17 +3,15 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
-  * Yanxia Xie: Work progress on nanometer-sized dust grains and PAH traced SFR 
+   
 
-**Work Discuss**: _Group 4_
-  * _(Names of people to give talks)_
-  * Qinchun Ma: Photometric Reverberation Mapping of Active Galactic Nuclei
-  * Qian Yang: M-sigma relation from changing-look AGNs
-  * Xiaotong: Feng: [O II]/[O III] ratio of AGN
+**Work Discuss**: _Group 1_
+  * Yanxia Xie: Work progress on nanometer-sized dust grains and PAH traced SFR
+  *
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
-* Ziqi He: <a href="https://arxiv.org/abs/1711.03114">The Sloan Digital Sky Survey Reverberation Mapping Project: Hα and Hβ Reverberation Measurements From First-year Spectroscopy and Photometry</a>
+
 * 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
