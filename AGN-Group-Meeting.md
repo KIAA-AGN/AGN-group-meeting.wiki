@@ -7,7 +7,8 @@
 
 **Work Discuss**: _Group 1_
   * Yanxia Xie: Work progress on nanometer-sized dust grains and PAH traced SFR
-  *
+  * Shangguan: Recent results on type 1 and 2 quasars
+  * 
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
