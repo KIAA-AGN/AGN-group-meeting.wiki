@@ -11,6 +11,7 @@
   * 
 
 **ArXiv Papers**:
+* Mingyang: [Exploring the connection between star formation and active galactic nucleus activity in the local universe](http://adsabs.harvard.edu/abs/2012ApJ...758....1L)
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
 * 
