@@ -1,3 +1,10 @@
+# 20171117
+**Work Discuss**: _Group 4_
+  * Qinchun Ma: Photometric Reverberation Mapping of Active Galactic Nuclei
+  * Qian Yang: M-sigma relation from changing-look AGNs
+  * Xiaotong: Feng: [O II]/[O III] ratio of AGN
+
+
 # 20171110
 
 **Work Discuss**: _Group 3_
@@ -5,11 +12,16 @@
   * Fengwu Sun: multi-band study on HLS0257: an extremely lensed galaxy at z=4.7 (the work I did during my internship at UofArizona, plus recent progress on analyzing HST & Spitzer data)
   * Jin: recent progress
 
+**ArXiv Papers**:
+* Ziqi He: <a href="https://arxiv.org/abs/1711.03114">The Sloan Digital Sky Survey Reverberation Mapping Project: Hα and Hβ Reverberation Measurements From First-year Spectroscopy and Photometry</a>
+
 # 20171103
 
 **Work Discuss**: _Group 2_
   * Yali Shao: ULAS 1319+0950 HST WFC3/IR Observations
   * Li: brief introduction of work plan
+
+
 
 **ArXiv Papers**:
 * Shangguan: [Resolved star formation and molecular gas properties of green valley galaxies: a first look with ALMA and MaNGA](https://arxiv.org/abs/1710.08610v1)
