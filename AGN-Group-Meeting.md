@@ -1,8 +1,9 @@
-# 20171117
+# 20171124
 
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
+  * Yanxia Xie: Work progress on nanometer-sized dust grains and PAH traced SFR 
 
 **Work Discuss**: _Group 4_
   * _(Names of people to give talks)_
