@@ -12,6 +12,9 @@
 
 **ArXiv Papers**:
 * Mingyang: [Exploring the connection between star formation and active galactic nucleus activity in the local universe](http://adsabs.harvard.edu/abs/2012ApJ...758....1L)
+
+* Niankun: [Declining rotation curves at $z=2$: A natural phenomenon in $\Lambda$CDM cosmology](https://arxiv.org/pdf/1711.07985v1.pdf)
+
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
 * 
