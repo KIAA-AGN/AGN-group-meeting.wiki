@@ -1,14 +1,14 @@
-# 20171124
+# 20171201
 
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
    
 
-**Work Discuss**: _Group 1_
-  * Yanxia Xie: Work progress on nanometer-sized dust grains and PAH traced SFR
-  * Shangguan: Recent results on type 1 and 2 quasars
+**Work Discuss**: _Group 2_
+  * Jianan Li: Physical conditions of ISM in the most distant quasar host galaxies
   * 
+ 
 
 **ArXiv Papers**:
 * Mingyang: [Exploring the connection between star formation and active galactic nucleus activity in the local universe](http://adsabs.harvard.edu/abs/2012ApJ...758....1L)
