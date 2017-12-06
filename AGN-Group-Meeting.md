@@ -9,6 +9,9 @@
   * Jianan Li: Physical conditions of ISM in the most distant quasar host galaxies
   * 
  
+**ArXiv Papers*8:
+  * Niankun: [SPATIALLY RESOLVED KINEMATICS IN THE CENTRAL 1 KPC OF A COMPACT STAR-FORMING GALAXY AT z ∼ 2.3 FROM ALMA CO OBSERVATIONS](https://arxiv.org/pdf/1712.01283.pdf)
+
 
 **ArXiv Papers**:
 * Mingyang: [Exploring the connection between star formation and active galactic nucleus activity in the local universe](http://adsabs.harvard.edu/abs/2012ApJ...758....1L)
