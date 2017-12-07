@@ -11,7 +11,7 @@
  
 **ArXiv Papers**: _Group 2_
   * Niankun: [SPATIALLY RESOLVED KINEMATICS IN THE CENTRAL 1 KPC OF A COMPACT STAR-FORMING GALAXY AT z ∼ 2.3 FROM ALMA CO OBSERVATIONS](https://arxiv.org/pdf/1712.01283.pdf)
-  * Yuanqi Liu: [The jet/wind outflow in Centaurus A: a local laboratory for AGN feedback ] (https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stx2890/4609363)
+  * Yuanqi Liu: [The jet/wind outflow in Centaurus A: a local laboratory for AGN feedback] (https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stx2890/4609363)
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
 * 
