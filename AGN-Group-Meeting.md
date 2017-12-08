@@ -7,6 +7,10 @@
 
 **Work Discuss**: _Group 2_
   * Jianan Li: Physical conditions of ISM in the most distant quasar host galaxies
+  * Shangguan: Approaching to the center of AGN -- a biased highlight of EAAGN 2017 meeting
+    * [Spatially Resolved HCN Absorption Features in the Circumnuclear Region of NGC 1052](http://adsabs.harvard.edu/abs/2016ApJ...830L...3S)
+    * [Submillimeter-HCN Diagram for Energy Diagnostics in the Centers of Galaxies](http://adsabs.harvard.edu/abs/2016ApJ...818...42I)
+    * [ALMA Resolves the Torus of NGC 1068: Continuum and Molecular Line Emission](http://adsabs.harvard.edu/abs/2016ApJ...823L..12G)
   * 
  
 **ArXiv Papers**: _Group 2_
