@@ -8,7 +8,7 @@
    
 **ArXiv Papers**: _Group 3_
 * Niankun: [The combined effect of AGN and supernovae feedback in launching massive molecular outflows in high-redshift galaxies](https://arxiv.org/pdf/1712.02794.pdf)
- * Yuanqi Liu: [The jet/wind outflow in Centaurus A: a local laboratory for AGN feedback] (https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stx2890/4609363)
+ * Yuanqi Liu: [The jet/wind outflow in Centaurus A: a local laboratory for AGN feedback](https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stx2890/4609363)
 
 **Work Discuss**: _Group 2_
   * Jianan Li: Physical conditions of ISM in the most distant quasar host galaxies
