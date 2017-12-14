@@ -11,18 +11,7 @@
  * Yuanqi Liu: [The jet/wind outflow in Centaurus A: a local laboratory for AGN feedback](https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stx2890/4609363)
 * Niankun: [The combined effect of AGN and supernovae feedback in launching massive molecular outflows in high-redshift galaxies](https://arxiv.org/pdf/1712.02794.pdf)
 
-**Work Discuss**: _Group 2_
-  * Jianan Li: Physical conditions of ISM in the most distant quasar host galaxies
-  * Shangguan: Approaching to the center of AGN -- a biased highlight of EAAGN 2017 meeting
-    * [Spatially Resolved HCN Absorption Features in the Circumnuclear Region of NGC 1052](http://adsabs.harvard.edu/abs/2016ApJ...830L...3S)
-    * [Submillimeter-HCN Diagram for Energy Diagnostics in the Centers of Galaxies](http://adsabs.harvard.edu/abs/2016ApJ...818...42I)
-    * [ALMA Resolves the Torus of NGC 1068: Continuum and Molecular Line Emission](http://adsabs.harvard.edu/abs/2016ApJ...823L..12G)
-  * 
- 
-**ArXiv Papers**: _Group 2_
-  * Niankun: [SPATIALLY RESOLVED KINEMATICS IN THE CENTRAL 1 KPC OF A COMPACT STAR-FORMING GALAXY AT z ∼ 2.3 FROM ALMA CO OBSERVATIONS](https://arxiv.org/pdf/1712.01283.pdf)；
-             [A hidden molecular outflow in the LIRG Zw 049.057](https://arxiv.org/pdf/1711.05321.pdf)
-  
+
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
 * 
