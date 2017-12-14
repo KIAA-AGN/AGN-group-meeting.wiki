@@ -6,7 +6,7 @@
 
 **Work Discuss**: _Group 3_
 * Yucheng Guo: Recent progress in Lyman alpha emitters at z=3.1
-* Fengwu Sun: Recent progress in Galfitting IRAC Channel 1 data (if we have time ...)
+* Fengwu Sun: Recent progress in Galfitting IRAC Channel 1 data (if we have time...)
    
 **ArXiv Papers**: _Group 3_
 * Fengwu Sun: Two papers submitted recently by Cambridge galaxy evolution group: (1) [ALMA detection of extended [CII] emission in Himiko at z=6.6](https://arxiv.org/abs/1712.01890) (2) [Kiloparsec-scale gaseous clumps and star formation at z=5−7](https://arxiv.org/abs/1712.03985)
