@@ -7,6 +7,7 @@
 **Work Discuss**: _Group 3_
    
 **ArXiv Papers**: _Group 3_
+* Yuanhang Ning: [J1154+2443: a low-redshift compact star-forming galaxy with a 46 per cent leakage of Lyman continuum photons](https://arxiv.org/abs/1711.11449)
  * Yuanqi Liu: [The jet/wind outflow in Centaurus A: a local laboratory for AGN feedback](https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stx2890/4609363)
 * Niankun: [The combined effect of AGN and supernovae feedback in launching massive molecular outflows in high-redshift galaxies](https://arxiv.org/pdf/1712.02794.pdf)
 
