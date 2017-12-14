@@ -5,7 +5,7 @@
 **Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 3_
-* Yucheng Guo: [Lyman alpha emitters at z=3.1]
+* Yucheng Guo: Lyman alpha emitters at z=3.1
    
 **ArXiv Papers**: _Group 3_
 * Yuanhang Ning: [J1154+2443: a low-redshift compact star-forming galaxy with a 46 per cent leakage of Lyman continuum photons](https://arxiv.org/abs/1711.11449)
