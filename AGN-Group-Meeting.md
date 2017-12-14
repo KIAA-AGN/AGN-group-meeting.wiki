@@ -1,4 +1,4 @@
-# 20171208
+# 20171215
 
 **Time**: Friday 13:30~15:30
 
@@ -6,8 +6,10 @@
 
 **Work Discuss**: _Group 3_
 * Yucheng Guo: Recent progress in Lyman alpha emitters at z=3.1
+* Fengwu Sun: Recent progress in Galfitting IRAC Channel 1 data (if we have time ...)
    
 **ArXiv Papers**: _Group 3_
+* Fengwu Sun: Two papers submitted recently by Cambridge galaxy evolution group: (1) [ALMA detection of extended [CII] emission in Himiko at z=6.6](https://arxiv.org/abs/1712.01890) (2) [Kiloparsec-scale gaseous clumps and star formation at z=5−7](https://arxiv.org/abs/1712.03985)
 * Yuanhang Ning: [J1154+2443: a low-redshift compact star-forming galaxy with a 46 per cent leakage of Lyman continuum photons](https://arxiv.org/abs/1711.11449)
  * Yuanqi Liu: [The jet/wind outflow in Centaurus A: a local laboratory for AGN feedback](https://academic.oup.com/mnras/advance-article/doi/10.1093/mnras/stx2890/4609363)
 * Niankun: [The combined effect of AGN and supernovae feedback in launching massive molecular outflows in high-redshift galaxies](https://arxiv.org/pdf/1712.02794.pdf)
