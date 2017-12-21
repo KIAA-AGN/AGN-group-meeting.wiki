@@ -5,7 +5,7 @@
 **Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 4_
-* 
+* Qinchun Ma: Recent progress
 
 **ArXiv Papers**: _Group 4_
 * 
