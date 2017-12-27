@@ -8,7 +8,7 @@
 * 
 * 
 
-**ArXiv Papers**: _Group 4_
+**ArXiv Papers**:
 * 
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
