@@ -6,6 +6,7 @@
 
 **Work Discuss**: _Group 1_
 * Mingyang: Thesis proposal presentation rehearsal
+* Shangguan: Recent results on starburst galaxies
 * 
 
 **ArXiv Papers**:
