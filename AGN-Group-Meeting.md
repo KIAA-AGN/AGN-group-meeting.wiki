@@ -1,11 +1,11 @@
-# 20171222
+# 20171229
 
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 1_
-* 
+* Mingyang: Thesis proposal presentation rehearsal
 * 
 
 **ArXiv Papers**:
