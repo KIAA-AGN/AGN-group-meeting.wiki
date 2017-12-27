@@ -1,8 +1,12 @@
+# 20171222
+
+**Work Discuss**: _Group 4_
+* Su Yao: radio/X-ray relation in nearby NLS1s
+
+**ArXiv Papers**: _Group 4_
+* Qinchun Ma: Accretion disk reverberation with Hubble Space Telescope observations of NGC 4593: evidence for diffuse continuum lags
+
 # 20171215
-
-**Time**: Friday 13:30~15:30
-
-**Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 3_
 * Yucheng Guo: Recent progress in Lyman alpha emitters at z=3.1
