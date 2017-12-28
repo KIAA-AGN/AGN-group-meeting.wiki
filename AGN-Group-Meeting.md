@@ -6,6 +6,7 @@
 
 **Work Discuss**: _Group 1_
 * Mingyang: Thesis proposal presentation rehearsal
+* Niankun: Thesis proposal presentation rehearsal (15 mins)
 * Shangguan: Recent results on starburst galaxies
 * Yulin: Work report
 
