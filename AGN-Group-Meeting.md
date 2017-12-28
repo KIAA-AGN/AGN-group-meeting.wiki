@@ -15,6 +15,8 @@
 
 * Yanxia [Discovery of an Ultraviolet Counterpart to an Ultra-Fast X-ray Outflow in the Quasar PG1211+143] (https://arxiv.org/pdf/1712.08850.pdf)
 * Yulin:[A Hubble Space Telescope Imaging Study of Four FeLoBAL Quasar Host Galaxies](https://arxiv.org/abs/1712.04403v1)
+* Kaixiang:[Quasar outflow energetics from broad absorption line variability]
+(https://arxiv.org/abs/1712.04715)
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
