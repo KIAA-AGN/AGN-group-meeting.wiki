@@ -11,7 +11,8 @@
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
-* 
+
+* Yanxia [Discovery of an Ultraviolet Counterpart to an Ultra-Fast X-ray Outflow in the Quasar PG1211+143] (https://arxiv.org/pdf/1712.08850.pdf)
 * 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
