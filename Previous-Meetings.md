@@ -1,3 +1,16 @@
+# 20171229
+**Work Discuss**: _Group 1_
+* Mingyang: Thesis proposal presentation rehearsal
+* Niankun: Thesis proposal presentation rehearsal (15 mins)
+* Shangguan: Recent results on starburst galaxies
+
+
+**ArXiv Papers**:
+* Yanxia [Discovery of an Ultraviolet Counterpart to an Ultra-Fast X-ray Outflow in the Quasar PG1211+143] (https://arxiv.org/pdf/1712.08850.pdf)
+* Yulin:[A Hubble Space Telescope Imaging Study of Four FeLoBAL Quasar Host Galaxies](https://arxiv.org/abs/1712.04403v1)
+* Kaixiang:[Quasar outflow energetics from broad absorption line variability]
+(https://arxiv.org/abs/1712.04715)
+
 # 20171222
 
 **Work Discuss**: _Group 4_
