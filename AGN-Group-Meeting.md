@@ -1,22 +1,19 @@
-# 20171229
+# 20180105
 
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Work Discuss**: _Group 1_
-* Mingyang: Thesis proposal presentation rehearsal
-* Niankun: Thesis proposal presentation rehearsal (15 mins)
-* Shangguan: Recent results on starburst galaxies
+**Work Discuss**: _Group 2_
+* 
+* 
+* 
 
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
-
-* Yanxia [Discovery of an Ultraviolet Counterpart to an Ultra-Fast X-ray Outflow in the Quasar PG1211+143] (https://arxiv.org/pdf/1712.08850.pdf)
-* Yulin:[A Hubble Space Telescope Imaging Study of Four FeLoBAL Quasar Host Galaxies](https://arxiv.org/abs/1712.04403v1)
-* Kaixiang:[Quasar outflow energetics from broad absorption line variability]
-(https://arxiv.org/abs/1712.04715)
+* 
+* 
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
