@@ -6,7 +6,7 @@
 
 **Work Discuss**: _Group 2_
 * Jianan Li: work progress
-* 
+* Niankun : progress
 * 
 
 
