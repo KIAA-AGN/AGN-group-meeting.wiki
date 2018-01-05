@@ -13,7 +13,7 @@
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 *  Yali Shao: [SPATIALLY RESOLVED KINEMATICS IN THE CENTRAL 1 KPC OF A COMPACT STAR-FORMING GALAXY AT z ∼ 2.3 FROM ALMA CO OBSERVATIONS](https://arxiv.org/pdf/1712.01283.pdf)
-* 
+*  Li Shao: [Black-hole-regulated star formation in massive galaxies](https://arxiv.org/abs/1801.00807)
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
