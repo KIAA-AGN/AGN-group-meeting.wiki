@@ -10,7 +10,7 @@
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
-* Jin: [SILVERRUSH. VII. Subaru/HSC Identifications of 42 Protocluster Candidates at z~6-7 with the Spectroscopic Redshifts up to z=6.574: Implications for Cosmic Reionization](https://arxiv.org/abs/1801.00531)
+* Jin: [The MUSE Hubble Ultra Deep Field Survey VIII : Extended Lyman-alpha haloes around high-redshift star-forming galaxies](https://arxiv.org/abs/1710.10271)
 * Jin: Warnings and Suggestions about the recent critical vulnerabilities in CPUs
 
 
