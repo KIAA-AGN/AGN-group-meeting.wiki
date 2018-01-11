@@ -5,7 +5,7 @@
 **Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 3_
-*
+* Yuanhang: recent work
 
 
 **ArXiv Papers**:
