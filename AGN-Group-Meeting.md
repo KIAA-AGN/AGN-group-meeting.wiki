@@ -9,6 +9,8 @@
 
 
 **ArXiv Papers**:
+Qinchun Ma:[THE SLOAN DIGITAL SKY SURVEY REVERBERATION MAPPING PROJECT: THE C IV BLUESHIFT, ITS
+VARIABILITY, AND ITS DEPENDENCE UPON QUASAR PROPERTIES](https://arxiv.org/abs/1801.05111)
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
