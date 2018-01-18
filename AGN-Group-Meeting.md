@@ -1,18 +1,15 @@
-# 20180112
+# 20180119
 
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Work Discuss**: _Group 3_
-* Yuanhang: recent work
+**Work Discuss**: _Group 4_
+* 
 
 
 **ArXiv Papers**:
 * (Example) Name: [Paper Title 1](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting) & [Paper Title 2](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
-* Jin: [The MUSE Hubble Ultra Deep Field Survey VIII : Extended Lyman-alpha haloes around high-redshift star-forming galaxies](https://arxiv.org/abs/1710.10271)
-* Jin: Warnings and Suggestions about the recent critical vulnerabilities in CPUs
-
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
