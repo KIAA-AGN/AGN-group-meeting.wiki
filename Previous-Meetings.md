@@ -1,3 +1,10 @@
+# 20180112
+**Work Discuss**: _Group 3_
+* Yuanhang: recent work
+**ArXiv Papers**:
+* Jin: [The MUSE Hubble Ultra Deep Field Survey VIII : Extended Lyman-alpha haloes around high-redshift star-forming galaxies](https://arxiv.org/abs/1710.10271)
+* Jin: Warnings and Suggestions about the recent critical vulnerabilities in CPUs
+
 # 20180105
 **Work Discuss**: _Group 2_
 * Jianan Li: work progress
