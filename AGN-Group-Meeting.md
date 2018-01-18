@@ -5,7 +5,7 @@
 **Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 4_
-* 
+* Qian Yang: work progress report
 
 
 **ArXiv Papers**:
