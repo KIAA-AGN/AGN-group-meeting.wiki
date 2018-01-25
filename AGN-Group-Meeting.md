@@ -4,14 +4,14 @@
 
 **Venue**: 1st seminar room, KIAA
 
-**Work Discuss**: _Group 4_
-* Qian Yang: work report
+**Work Discuss**: _Group 1_
+* 
+* 
 
 
 **ArXiv Papers**:
-* Qinchun Ma:[THE SLOAN DIGITAL SKY SURVEY REVERBERATION MAPPING PROJECT: THE C IV BLUESHIFT, ITS
-VARIABILITY, AND ITS DEPENDENCE UPON QUASAR PROPERTIES](https://arxiv.org/abs/1801.05111)
-* Xiaotong Feng: [Discovery of a dual AGN at z~3.3 with 20kpc separation](https://arxiv.org/abs/1801.05442)
+* Shangguan: [Spatially-unresolved SED fitting can underestimate galaxy masses: a solution to the missing mass problem](https://arxiv.org/abs/1801.07368v1) and [Spatially resolved star formation and dust attenuation in Mrk848: Comparison of the integral field spectra and the UV-to-IR SED](https://arxiv.org/abs/1801.04860)
+* 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
