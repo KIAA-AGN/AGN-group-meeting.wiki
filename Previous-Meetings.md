@@ -1,3 +1,11 @@
+# 20180119
+**Work Discuss**: _Group 4_
+* Qian Yang: work report
+**ArXiv Papers**:
+* Qinchun Ma:[THE SLOAN DIGITAL SKY SURVEY REVERBERATION MAPPING PROJECT: THE C IV BLUESHIFT, ITS
+VARIABILITY, AND ITS DEPENDENCE UPON QUASAR PROPERTIES](https://arxiv.org/abs/1801.05111)
+* Xiaotong Feng: [Discovery of a dual AGN at z~3.3 with 20kpc separation](https://arxiv.org/abs/1801.05442)
+
 # 20180112
 **Work Discuss**: _Group 3_
 * Yuanhang: recent work
