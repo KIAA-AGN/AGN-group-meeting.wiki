@@ -1,6 +1,7 @@
 # 20180119
 **Work Discuss**: _Group 4_
 * Qian Yang: work report
+
 **ArXiv Papers**:
 * Qinchun Ma:[THE SLOAN DIGITAL SKY SURVEY REVERBERATION MAPPING PROJECT: THE C IV BLUESHIFT, ITS
 VARIABILITY, AND ITS DEPENDENCE UPON QUASAR PROPERTIES](https://arxiv.org/abs/1801.05111)
@@ -9,6 +10,7 @@ VARIABILITY, AND ITS DEPENDENCE UPON QUASAR PROPERTIES](https://arxiv.org/abs/18
 # 20180112
 **Work Discuss**: _Group 3_
 * Yuanhang: recent work
+
 **ArXiv Papers**:
 * Jin: [The MUSE Hubble Ultra Deep Field Survey VIII : Extended Lyman-alpha haloes around high-redshift star-forming galaxies](https://arxiv.org/abs/1710.10271)
 * Jin: Warnings and Suggestions about the recent critical vulnerabilities in CPUs
