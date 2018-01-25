@@ -11,7 +11,8 @@
 
 **ArXiv Papers**:
 * Shangguan: [Spatially-unresolved SED fitting can underestimate galaxy masses: a solution to the missing mass problem](https://arxiv.org/abs/1801.07368v1) and [Spatially resolved star formation and dust attenuation in Mrk848: Comparison of the integral field spectra and the UV-to-IR SED](https://arxiv.org/abs/1801.04860)
-* 
+
+* Mingyang: [The AGN Luminosity Fraction in Merging Galaxies](https://arxiv.org/pdf/1801.04328.pdf) and [Cospatial Star Formation and Supermassive Black Hole Growth in z ~ 3 Galaxies: Evidence for in-situ Co-evolution](https://arxiv.org/pdf/1801.07072.pdf)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
