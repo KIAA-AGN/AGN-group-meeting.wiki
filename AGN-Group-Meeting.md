@@ -8,6 +8,9 @@
 * 
 * Yanxia: Work progress on nanodust
 
+* Ruancun: Work progress on photometry
+
+
 **ArXiv Papers**:
 
 * Shangguan: [Spatially-unresolved SED fitting can underestimate galaxy masses: a solution to the missing mass problem](https://arxiv.org/abs/1801.07368v1) and [Spatially resolved star formation and dust attenuation in Mrk848: Comparison of the integral field spectra and the UV-to-IR SED](https://arxiv.org/abs/1801.04860)
