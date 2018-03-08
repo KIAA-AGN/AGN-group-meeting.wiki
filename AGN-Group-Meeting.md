@@ -9,7 +9,7 @@
 * Niankun: Work progress on SDSS image process
 
 **ArXiv Papers**: _Group 2_
-
+* Yali: [WINDS AS THE ORIGIN OF RADIO EMISSION IN Z = 2.5 RADIO-QUIET EXTREMELY RED QUASARS](https://arxiv.org/abs/1803.02821)
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
