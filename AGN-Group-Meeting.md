@@ -1,4 +1,4 @@
-# 20180119
+# 20180309
 
 **Time**: Friday 13:30~15:30
 
@@ -8,20 +8,9 @@
 
 * Niankun: Work progress on SDSS image process
 
-*
-
-**Work Discuss**: _Group 1_
-* 
-* Yanxia: Work progress on nanodust
-
-* Ruancun: Work progress on photometry
+**ArXiv Papers**: _Group 2_
 
 
-**ArXiv Papers**:
-
-* Shangguan: [Spatially-unresolved SED fitting can underestimate galaxy masses: a solution to the missing mass problem](https://arxiv.org/abs/1801.07368v1)
-
-* Mingyang: [The AGN Luminosity Fraction in Merging Galaxies](https://arxiv.org/pdf/1801.04328.pdf) and [Cospatial Star Formation and Supermassive Black Hole Growth in z ~ 3 Galaxies: Evidence for in-situ Co-evolution](https://arxiv.org/pdf/1801.07072.pdf)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
