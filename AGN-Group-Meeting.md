@@ -1,9 +1,16 @@
-# 20180309
+# 20180316
 
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
+# [AGN Feedback & Outflow Seminar](https://www.nature.com/collections/dttrsdkjww)
+
+## Topics (Speaker)
+* [Multiphase nature of outflows](https://www.nature.com/articles/s41550-018-0406-3) (Niankun Yu)
+* 
+
+***
 **Work Discuss**: _Group 2_
 
 * Niankun: Work progress on SDSS image process
