@@ -8,9 +8,9 @@
 
 ### Topics (Speaker)
 * Brief introduction (Shangguan)
-* [Multiphase nature of outflows](https://www.nature.com/articles/s41550-018-0406-3) (Niankun Yu)
+*  [Feedback power source](https://www.nature.com/articles/s41550-018-0409-0) (Mingyang Zhuang)
 * [Observing positive and negative AGN feedback](https://www.nature.com/articles/s41550-018-0404-5) (Yang Li)
-* [Feedback power source](https://www.nature.com/articles/s41550-018-0409-0) (Mingyang Zhuang)
+* [Multiphase nature of outflows](https://www.nature.com/articles/s41550-018-0406-3) (Niankun Yu)
 
 ***
 **Work Discuss**: _Group 2_
