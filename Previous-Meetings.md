@@ -1,3 +1,13 @@
+# 20180316
+# [AGN Feedback & Outflow Seminar](https://www.nature.com/collections/dttrsdkjww)
+
+### Topics (Speaker)
+* Brief introduction (Shangguan)
+*  [Feedback power source](https://www.nature.com/articles/s41550-018-0409-0) (Mingyang Zhuang)
+* [Observing positive and negative AGN feedback](https://www.nature.com/articles/s41550-018-0404-5) (Yang Li)
+* [Multiphase nature of outflows](https://www.nature.com/articles/s41550-018-0406-3) (Niankun Yu)
+
+
 # 20180119
 **Work Discuss**: _Group 4_
 * Qian Yang: work report
