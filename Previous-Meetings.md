@@ -1,5 +1,5 @@
 # 20180316
-# [AGN Feedback & Outflow Seminar](https://www.nature.com/collections/dttrsdkjww)
+## [AGN Feedback & Outflow Seminar](https://www.nature.com/collections/dttrsdkjww)
 
 ### Topics (Speaker)
 * Brief introduction (Shangguan)
@@ -7,6 +7,12 @@
 * [Observing positive and negative AGN feedback](https://www.nature.com/articles/s41550-018-0404-5) (Yang Li)
 * [Multiphase nature of outflows](https://www.nature.com/articles/s41550-018-0406-3) (Niankun Yu)
 
+# 20180309
+**Work Discuss**: _Group 2_
+* Niankun: Work progress on SDSS image process
+
+**ArXiv Papers**: _Group 2_
+* Yali: [WINDS AS THE ORIGIN OF RADIO EMISSION IN Z = 2.5 RADIO-QUIET EXTREMELY RED QUASARS](https://arxiv.org/abs/1803.02821)
 
 # 20180119
 **Work Discuss**: _Group 4_
