@@ -12,7 +12,7 @@
 
 **ArXiv Papers**: _Group 3_
 
-* 
+* Fengwu: [Discovery of a Very Large (~20 kpc) Galaxy at z=3.72](https://arxiv.org/abs/1803.07145v1)
 * 
 
 
