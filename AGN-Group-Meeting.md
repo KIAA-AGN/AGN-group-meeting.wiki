@@ -7,7 +7,7 @@
 ***
 **Work Discuss**: _Group 3_
 
-* 
+* Jin: work progress: Detection of diffuse Lyα haloes at z=5.7 by stacking 270 spectroscopically confirmed Lyα emitters
 * 
 
 **ArXiv Papers**: _Group 3_
