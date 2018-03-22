@@ -1,24 +1,18 @@
-# 20180316
+# 20180323
 
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-# [AGN Feedback & Outflow Seminar](https://www.nature.com/collections/dttrsdkjww)
-
-### Topics (Speaker)
-* Brief introduction (Shangguan)
-*  [Feedback power source](https://www.nature.com/articles/s41550-018-0409-0) (Mingyang Zhuang)
-* [Observing positive and negative AGN feedback](https://www.nature.com/articles/s41550-018-0404-5) (Yang Li)
-* [Multiphase nature of outflows](https://www.nature.com/articles/s41550-018-0406-3) (Niankun Yu)
-
 ***
-**Work Discuss**: _Group 2_
+**Work Discuss**: _Group 3_
 
-* Niankun: Work progress on SDSS image process
+* 
+* 
 
-**ArXiv Papers**: _Group 2_
-* Yali: [WINDS AS THE ORIGIN OF RADIO EMISSION IN Z = 2.5 RADIO-QUIET EXTREMELY RED QUASARS](https://arxiv.org/abs/1803.02821)
+**ArXiv Papers**: _Group 3_
+* 
+* 
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
