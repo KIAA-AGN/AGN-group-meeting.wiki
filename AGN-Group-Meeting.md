@@ -13,7 +13,7 @@
 **ArXiv Papers**: _Group 3_
 
 * Fengwu: [Discovery of a Very Large (~20 kpc) Galaxy at z=3.72](https://arxiv.org/abs/1803.07145v1)
-* 
+* Lulu  : [The Spitzer-IRAC/MIPS Extragalactic Survey (SIMES): II enhanced nuclear accretion rate in galaxy groups at z∼0.2](https://arxiv.org/abs/1803.06356)
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
