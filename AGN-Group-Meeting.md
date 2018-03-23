@@ -14,6 +14,7 @@
 
 * Fengwu: [Discovery of a Very Large (~20 kpc) Galaxy at z=3.72](https://arxiv.org/abs/1803.07145v1)
 * Lulu  : [The Spitzer-IRAC/MIPS Extragalactic Survey (SIMES): II enhanced nuclear accretion rate in galaxy groups at z∼0.2](https://arxiv.org/abs/1803.06356)
+* Niankun: [The HI- and H2-to-stellar mass correlations of late- and early-type galaxies and their consistency with the observational mass functions](https://arxiv.org/abs/1803.07692)
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
