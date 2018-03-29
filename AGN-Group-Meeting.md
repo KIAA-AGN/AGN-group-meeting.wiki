@@ -13,7 +13,8 @@
 **ArXiv Papers**: _Group 4_
 
 * Qian Yang: [A Candidate Tidal Disruption Event in a Quasar at z=2.359 from Abundance Ratio Variability](https://arxiv.org/abs/1803.06362v1)
-* 
+* Li Yang: Cross-calibration of CO- vs dust-based gas masses and assessment of the dynamical mass budget in Herschel-SDSS Stripe82 galaxies
+(https://arxiv.org/pdf/1803.08926.pdf)
 * 
 
 
