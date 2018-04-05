@@ -1,21 +1,19 @@
-# 20180330
+# 20180406
 
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
 ***
-**Work Discuss**: _Group 4_
+**Work Discuss**: _Group 1_
+
+* Shangguan: Recent results on the ISM of starburst galaxies
+* 
+
+**ArXiv Papers**: _Group 1_
 
 * 
 * 
-
-**ArXiv Papers**: _Group 4_
-
-* Qian Yang: [A Candidate Tidal Disruption Event in a Quasar at z=2.359 from Abundance Ratio Variability](https://arxiv.org/abs/1803.06362v1)
-* Li Yang: Cross-calibration of CO- vs dust-based gas masses and assessment of the dynamical mass budget in Herschel-SDSS Stripe82 galaxies
-(https://arxiv.org/pdf/1803.08926.pdf)
-* Niankun: [Smooth HI Low Column Density Outskirts In Nearby Galaxies](https://arxiv.org/abs/1803.10291)
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
