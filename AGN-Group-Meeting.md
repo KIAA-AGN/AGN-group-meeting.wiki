@@ -11,6 +11,8 @@
 * 
 
 **ArXiv Papers**: _Group 2_
+
+* Niankun: [HI OBSERVATIONS OF MAJOR-MERGER PAIRS AT Z = 0: ATOMIC GAS AND STAR FORMATION](https://arxiv.org/pdf/1804.03500.pdf)
 # 20180406
 
 **Time**: Friday 13:30~15:30
