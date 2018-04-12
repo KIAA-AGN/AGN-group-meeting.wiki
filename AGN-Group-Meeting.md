@@ -1,3 +1,16 @@
+# 20180413
+
+**Time**: Friday 13:30~15:30
+
+**Venue**: 1st seminar room, KIAA
+
+***
+**Work Discuss**: _Group 2_
+
+* Jianan: Physical conditions of the cold ISM
+* 
+
+**ArXiv Papers**: _Group 2_
 # 20180406
 
 **Time**: Friday 13:30~15:30
