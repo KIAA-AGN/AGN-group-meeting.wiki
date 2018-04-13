@@ -15,6 +15,8 @@
 * Niankun: [HI OBSERVATIONS OF MAJOR-MERGER PAIRS AT Z = 0: ATOMIC GAS AND STAR FORMATION](https://arxiv.org/pdf/1804.03500.pdf)
 # 20180406
 
+* Ruancun: [NGC 4051: Black hole mass and photon index-mass accretion rate correlation]
+(https://arxiv.org/pdf/1802.07337v1.pdf)
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
