@@ -1,3 +1,19 @@
+# 20180420
+
+**Time**: Friday 13:30~15:30
+
+**Venue**: 1st seminar room, KIAA
+
+***
+**Work Discuss**: _Group 3_
+
+* Yucheng: recent progress
+* 
+
+**ArXiv Papers**: _Group 2_
+
+* Jin: [The dominant origin of diffuse Lyα halos around LAEs explored by SED fitting and clustering analysis](https://arxiv.org/abs/1803.10265)
+
 # 20180413
 
 **Time**: Friday 13:30~15:30
