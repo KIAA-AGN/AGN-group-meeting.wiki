@@ -10,7 +10,7 @@
 * Yucheng: recent progress
 * 
 
-**ArXiv Papers**: _Group 2_
+**ArXiv Papers**: _Group 3_
 
 * Jin: [The dominant origin of diffuse Lyα halos around LAEs explored by SED fitting and clustering analysis](https://arxiv.org/abs/1803.10265)
 
