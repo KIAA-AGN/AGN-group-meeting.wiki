@@ -1,3 +1,11 @@
+# 20180420
+**Work Discuss**: _Group 3_
+* Yucheng: recent progress
+
+**ArXiv Papers**: _Group 3_
+* Jin: [The dominant origin of diffuse Lyα halos around LAEs explored by SED fitting and clustering analysis](https://arxiv.org/abs/1803.10265)
+* Ruancun: [Intrinsic disc emission and the soft X-ray excess in active galactic nuclei](http://adsabs.harvard.edu/abs/2012MNRAS.420.1848D)
+
 # 20180413
 **Work Discuss**: _Group 2_
 * Jianan: Physical conditions of the cold ISM
