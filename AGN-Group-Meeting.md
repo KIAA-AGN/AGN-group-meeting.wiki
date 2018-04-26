@@ -1,54 +1,25 @@
-# 20180420
+# 20180427
 
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
 ***
-**Work Discuss**: _Group 3_
+**Work Discuss**: _Group 4_
 
-* Yucheng: recent progress
+* 
+
 * 
 
 **ArXiv Papers**: _Group 3_
 
-* Jin: [The dominant origin of diffuse Lyα halos around LAEs explored by SED fitting and clustering analysis](https://arxiv.org/abs/1803.10265)
-* Ruancun: [Intrinsic disc emission and the soft X-ray excess in active galactic nuclei](http://adsabs.harvard.edu/abs/2012MNRAS.420.1848D)
-
-# 20180413
-
-**Time**: Friday 13:30~15:30
-
-**Venue**: 1st seminar room, KIAA
-
-***
-**Work Discuss**: _Group 2_
-
-* Jianan: Physical conditions of the cold ISM
 * 
 
-**ArXiv Papers**: _Group 2_
-
-* Niankun: [HI OBSERVATIONS OF MAJOR-MERGER PAIRS AT Z = 0: ATOMIC GAS AND STAR FORMATION](https://arxiv.org/pdf/1804.03500.pdf)
-
-
-* Ruancun: [NGC 4051: Black hole mass and photon index-mass accretion rate correlation](https://arxiv.org/pdf/1802.07337v1.pdf)
-
-# 20180406
-**Time**: Friday 13:30~15:30
-
-**Venue**: 1st seminar room, KIAA
-
-***
-**Work Discuss**: _Group 1_
-
-* Shangguan: Recent results on the ISM of starburst galaxies
 * 
 
-**ArXiv Papers**: _Group 1_
+* 
 
-* 
-* 
+
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
