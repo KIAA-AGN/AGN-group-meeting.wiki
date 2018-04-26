@@ -7,7 +7,7 @@
 ***
 **Work Discuss**: _Group 4_
 
-* 
+* Xiaotong:  recent progress
 
 * 
 
