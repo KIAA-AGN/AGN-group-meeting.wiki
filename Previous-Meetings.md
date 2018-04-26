@@ -1,3 +1,15 @@
+# 20180413
+**Work Discuss**: _Group 2_
+* Jianan: Physical conditions of the cold ISM
+
+**ArXiv Papers**: _Group 2_
+* Niankun: [HI OBSERVATIONS OF MAJOR-MERGER PAIRS AT Z = 0: ATOMIC GAS AND STAR FORMATION](https://arxiv.org/pdf/1804.03500.pdf)
+* Ruancun: [NGC 4051: Black hole mass and photon index-mass accretion rate correlation](https://arxiv.org/pdf/1802.07337v1.pdf)
+
+# 20180406
+**Work Discuss**: _Group 1_
+* Shangguan: Recent results on the ISM of starburst galaxies
+
 # 20180330
 **ArXiv Papers**: _Group 4_
 * Qian Yang: [A Candidate Tidal Disruption Event in a Quasar at z=2.359 from Abundance Ratio Variability](https://arxiv.org/abs/1803.06362v1)
