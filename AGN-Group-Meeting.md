@@ -15,7 +15,7 @@
 
 * Qian Yang: [SDSS-IV MaNGA: Galaxy Pair Fraction and Correlated Active Galactic Nuclei](https://arxiv.org/abs/1801.00792)
 
-* 
+* Qinchun Ma: [Stability of the Broad Line Region Geometry and Dynamics in Arp 151 Over Seven Years](https://arxiv.org/abs/1803.02318)
 
 * 
 
