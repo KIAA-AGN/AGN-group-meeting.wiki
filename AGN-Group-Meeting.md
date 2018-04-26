@@ -13,7 +13,7 @@
 
 **ArXiv Papers**: _Group 4_
 
-* 
+* Qian Yang: [SDSS-IV MaNGA: Galaxy Pair Fraction and Correlated Active Galactic Nuclei](https://arxiv.org/abs/1801.00792)
 
 * 
 
