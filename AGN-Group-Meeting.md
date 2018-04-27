@@ -9,7 +9,7 @@
 
 * Xiaotong:  recent progress
 
-* 
+* Yuming: recent progress
 
 **ArXiv Papers**: _Group 4_
 
