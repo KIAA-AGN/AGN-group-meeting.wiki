@@ -12,7 +12,7 @@
 
 **ArXiv Papers**: _Group 1_
 
-* 
+* Shangguan: Quantifying the AGN-driven outflows in ULIRGs (QUADROS) [II](https://arxiv.org/abs/1805.00514) and [III](https://arxiv.org/abs/1805.02647)
 
 * 
 
