@@ -6,7 +6,7 @@
 ***
 **Work Discuss**: _Group 1_
 
-* 
+* Mingyang: Recent work
 
 * 
 
