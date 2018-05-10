@@ -16,7 +16,7 @@
 
 * Yanxia: Dust Attenuation, Star Formation, and Metallicity in z ~ 2-3 Galaxies from KBSS-MOSFIRE (https://arxiv.org/abs/1805.00016v1)
 
-* 
+* Yulin: [Error estimation in astronomy: A guide](http://adsabs.harvard.edu/abs/2010arXiv1009.2755A)
 
 
 
