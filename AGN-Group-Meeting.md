@@ -14,7 +14,7 @@
 
 * Shangguan: Quantifying the AGN-driven outflows in ULIRGs (QUADROS) [II](https://arxiv.org/abs/1805.00514) and [III](https://arxiv.org/abs/1805.02647)
 
-* 
+* Yanxia: Dust Attenuation, Star Formation, and Metallicity in z ~ 2-3 Galaxies from KBSS-MOSFIRE (https://arxiv.org/abs/1805.00016v1)
 
 * 
 
