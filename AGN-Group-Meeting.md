@@ -2,6 +2,12 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
+**Work Discuss**: _Group 2_
+* 
+
+**ArXiv Papers**: _Group 2_
+
+Niankun: A brief introduction for H I spectra measurements
 
 ***
 **Work Discuss**: _Group 1_
