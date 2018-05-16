@@ -1,3 +1,12 @@
+# 20180511
+**Work Discuss**: _Group 1_
+* Mingyang: Recent work
+
+**ArXiv Papers**: _Group 1_
+* Shangguan: Quantifying the AGN-driven outflows in ULIRGs (QUADROS) [II](https://arxiv.org/abs/1805.00514) and [III](https://arxiv.org/abs/1805.02647)
+* Yanxia: Dust Attenuation, Star Formation, and Metallicity in z ~ 2-3 Galaxies from KBSS-MOSFIRE (https://arxiv.org/abs/1805.00016v1)
+* Yulin: [Error estimation in astronomy: A guide](http://adsabs.harvard.edu/abs/2010arXiv1009.2755A)
+
 # 20180427
 **Work Discuss**: _Group 4_
 * Xiaotong:  recent progress
