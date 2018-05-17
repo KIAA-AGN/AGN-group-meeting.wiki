@@ -13,9 +13,9 @@
 * Yali: [The onset of star formation 250 million years after the Big Bang](https://arxiv.org/abs/1805.05966)
 
 * LiYang: Rough summary of dusty early type galaxies
-          [Herschel-ATLAS/GAMA: dusty early-type galaxies and passive spirals](http://adsabs.harvard.edu/abs/2012MNRAS.419.2545R)
-          [The dustier early-type galaxies deviate from late-type galaxies scaling relations](http://adsabs.harvard.edu/abs/2016MNRAS.461.2856L)
-          [Molecular gas and star formation in the SAURON early-type galaxies](http://adsabs.harvard.edu/abs/2007MNRAS.377.1795C)
+*          [Herschel-ATLAS/GAMA: dusty early-type galaxies and passive spirals](http://adsabs.harvard.edu/abs/2012MNRAS.419.2545R)
+*          [The dustier early-type galaxies deviate from late-type galaxies scaling relations](http://adsabs.harvard.edu/abs/2016MNRAS.461.2856L)
+*          [Molecular gas and star formation in the SAURON early-type galaxies](http://adsabs.harvard.edu/abs/2007MNRAS.377.1795C)
 
 
 
