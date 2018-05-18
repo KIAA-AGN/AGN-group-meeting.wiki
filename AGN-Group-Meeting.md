@@ -2,6 +2,7 @@
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
+
 **Work Discuss**: _Group 2_
 
 * 
