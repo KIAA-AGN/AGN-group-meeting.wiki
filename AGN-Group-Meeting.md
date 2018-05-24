@@ -7,6 +7,9 @@
 
 * Yuanhang: Recent work
 
+**ArXiv Papers**: _Group 3_
+
+* Yuanqi Liu: [Spatially resolved cold molecular outflows in ULIRGs](https://arxiv.org/abs/1805.03667)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
