@@ -1,32 +1,16 @@
-# 20180518
+# 20180525
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Work Discuss**: _Group 2_
+**Work Discuss**: _Group 3_
 
-* 
-
-**ArXiv Papers**: _Group 2_
-
-* Niankun: A brief introduction for H I spectra measurements
-
-* Yali: [The onset of star formation 250 million years after the Big Bang](https://arxiv.org/abs/1805.05966)
-
-* LiYang: Rough summary of dusty early type galaxies
-         
-[Herschel-ATLAS/GAMA: dusty early-type galaxies and passive spirals](http://adsabs.harvard.edu/abs/2012MNRAS.419.2545R)
-
-[The dustier early-type galaxies deviate from late-type galaxies scaling relations](http://adsabs.harvard.edu/abs/2016MNRAS.461.2856L)
-
-[Molecular gas and star formation in the SAURON early-type galaxies](http://adsabs.harvard.edu/abs/2007MNRAS.377.1795C)
-
+* Yuanhang: Recent work
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
-
 ***
 ### Format: 
 * _**SESSION 1**_: Discuss the recent works of students in one of the research group. Each person 5-10 minutes.
@@ -42,9 +26,7 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
   * List the paper link above.
   * All the papers relating to the AGN in the passing week would be listed below. Everyone please help to update the list.
 
-***
-
 ### AGN papers this week:
 * [The Illustris Simulation: Supermassive Black Hole - Galaxy Connection Beyond the Bulge](https://arxiv.org/abs/1711.03958v1)
 * [SILVERRUSH. V. Census of Lya, [OIII]5007, Ha, and [CII]158um Line Emission with ~1000 LAEs at z=4.9-7.0 Revealed with Subaru/HSC](https://arxiv.org/abs/1711.03735v1)
-* [EW[OIII] as an orientation indicator for quasars: implications for the torus](https://arxiv.org/abs/1711.03919v1)
+* [EW[OIII] as an orientation indicator for quasars: implications for the torus](https://arxiv.org/abs/1711.03919v1)# 20180511
