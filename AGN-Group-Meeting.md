@@ -11,6 +11,8 @@
 
 * Yuanqi Liu: [Spatially resolved cold molecular outflows in ULIRGs](https://arxiv.org/abs/1805.03667)
 
+* Yucheng: [Deep Submillimeter and Radio Observations in the SSA22 Field. I. Powering Sources and the Lyα Escape Fraction of Lyα Blobs](http://adsabs.harvard.edu/abs/2017ApJ...850..178A)
+
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
