@@ -5,7 +5,7 @@
 
 **Work Discuss**: _Group 4_
 
-* 
+* Yuming Fu: Some recent work
 
 **ArXiv Papers**: _Group 4_
 
