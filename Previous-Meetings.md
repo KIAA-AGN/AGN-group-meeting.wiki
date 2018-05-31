@@ -1,3 +1,12 @@
+# 20180525
+**Work Discuss**: _Group 3_
+* Yuanhang: Recent work
+
+**ArXiv Papers**: _Group 3_
+* Yuanqi Liu: [Spatially resolved cold molecular outflows in ULIRGs](https://arxiv.org/abs/1805.03667)
+* Yucheng: [Deep Submillimeter and Radio Observations in the SSA22 Field. I. Powering Sources and the Lyα Escape Fraction of Lyα Blobs](http://adsabs.harvard.edu/abs/2017ApJ...850..178A)
+* Lulu : [Spectroscopic decomposition of the galaxy and halo of the cD galaxy NGC 3311](https://arxiv.org/abs/1805.06913)
+
 # 20180518
 **Time**: Friday 13:30~15:30
 
