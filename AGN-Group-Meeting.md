@@ -1,4 +1,4 @@
-# 20180525
+# 20180601
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
@@ -9,7 +9,7 @@
 
 **ArXiv Papers**: _Group 4_
 
-* 
+* Qinchun Ma: [Continuum Reverberation Mapping of the Accretion Disks in Two Seyfert 1 Galaxies](https://arxiv.org/abs/1801.09692)
 
 * 
 
