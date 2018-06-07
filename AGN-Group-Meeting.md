@@ -1,11 +1,11 @@
-# 20180601
+# 20180608
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 1_
 
-* 
+* Lulu Zhang : Recent Work
 
 **ArXiv Papers**: _Group 1_
 
