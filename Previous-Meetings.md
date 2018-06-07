@@ -1,3 +1,11 @@
+# 20180601
+**Work Discuss**: _Group 4_
+* Yuming Fu: Some recent work
+
+**ArXiv Papers**: _Group 4_
+* Qinchun Ma: [Continuum Reverberation Mapping of the Accretion Disks in Two Seyfert 1 Galaxies](https://arxiv.org/abs/1801.09692)
+
+
 # 20180525
 **Work Discuss**: _Group 3_
 * Yuanhang: Recent work
