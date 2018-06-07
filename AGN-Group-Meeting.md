@@ -11,7 +11,7 @@
 
 * Shangguan: [Stellar populations dominated by massive stars in dusty starburst galaxies across cosmic time](https://www.nature.com/articles/s41586-018-0196-x?spMailingID=56765682&spUserID=MTExNzU2ODMwNTgyS0&spJobID=1421037519&spReportId=MTQyMTAzNzUxOQS2)
 
-* 
+* Ruancun:[Determining the torus covering factors for a sample of type 1 AGN in the local Universe](https://arxiv.org/pdf/1610.00429.pdf)
 
 * 
 
