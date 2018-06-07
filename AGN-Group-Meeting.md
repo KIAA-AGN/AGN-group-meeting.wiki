@@ -3,13 +3,13 @@
 
 **Venue**: 1st seminar room, KIAA
 
-**Work Discuss**: _Group 4_
+**Work Discuss**: _Group 1_
 
-* Yuming Fu: Some recent work
+* 
 
-**ArXiv Papers**: _Group 4_
+**ArXiv Papers**: _Group 1_
 
-* Qinchun Ma: [Continuum Reverberation Mapping of the Accretion Disks in Two Seyfert 1 Galaxies](https://arxiv.org/abs/1801.09692)
+* Shangguan: [Stellar populations dominated by massive stars in dusty starburst galaxies across cosmic time](https://www.nature.com/articles/s41586-018-0196-x?spMailingID=56765682&spUserID=MTExNzU2ODMwNTgyS0&spJobID=1421037519&spReportId=MTQyMTAzNzUxOQS2)
 
 * 
 
