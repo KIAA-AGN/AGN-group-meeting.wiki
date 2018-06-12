@@ -3,6 +3,14 @@
 
 **Venue**: 1st seminar room, KIAA
 
+**Work Discuss**: _Group 2_
+
+**ArXiv Papers**: _Group 2_
+
+Niankun: knowledge from PHISCC2018
+
+***
+
 **Work Discuss**: _Group 1_
 
 * Lulu Zhang : Recent Work
