@@ -1,9 +1,11 @@
-# 20180608
+# 20180615
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
 **Work Discuss**: _Group 2_
+
+*LiYang: recent work
 
 **ArXiv Papers**: _Group 2_
 
