@@ -5,7 +5,7 @@
 
 **Work Discuss**: _Group 2_
 
-*LiYang: recent work
+* LiYang: recent work
 
 **ArXiv Papers**: _Group 2_
 
