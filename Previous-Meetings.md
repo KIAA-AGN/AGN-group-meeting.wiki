@@ -1,3 +1,19 @@
+# 20180615
+**Work Discuss**: _Group 2_
+* LiYang: recent work
+
+**ArXiv Papers**: _Group 2_
+* Niankun: knowledge from PHISCC2018
+* Jianan: [MOLPOP-CEP: An Exact, Fast Code for Multi-Level Systems](https://arxiv.org/abs/1806.02611)
+
+# 20180608
+**Work Discuss**: _Group 1_
+* Lulu Zhang : Recent Work
+
+**ArXiv Papers**: _Group 1_
+* Shangguan: [Stellar populations dominated by massive stars in dusty starburst galaxies across cosmic time](https://www.nature.com/articles/s41586-018-0196-x?spMailingID=56765682&spUserID=MTExNzU2ODMwNTgyS0&spJobID=1421037519&spReportId=MTQyMTAzNzUxOQS2)
+* Ruancun:[Determining the torus covering factors for a sample of type 1 AGN in the local Universe](https://arxiv.org/pdf/1610.00429.pdf)
+
 # 20180601
 **Work Discuss**: _Group 4_
 * Yuming Fu: Some recent work
