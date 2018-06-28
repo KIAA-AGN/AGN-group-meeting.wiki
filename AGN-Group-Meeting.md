@@ -5,7 +5,7 @@
 
 **Work Discuss**: _Group 3_
 
-* 
+* Yuanhang: [Confirmation of double peaked Lyman-alpha emission at z=6.593: Witnessing a galaxy directly contributing to the reionisation of the Universe](https://arxiv.org/abs/1805.11621)
 
 **ArXiv Papers**: _Group 3_
 
