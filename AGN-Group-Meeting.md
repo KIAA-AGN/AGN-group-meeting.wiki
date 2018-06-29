@@ -5,16 +5,11 @@
 
 **Work Discuss**: _Group 3_
 
-* Yuanhang: [Confirmation of double peaked Lyman-alpha emission at z=6.593: Witnessing a galaxy directly contributing to the reionisation of the Universe](https://arxiv.org/abs/1805.11621)
-* Jin: [First Spectroscopic Study of a Young Quasar](https://arxiv.org/abs/1806.05691)
-* Yucheng: [The Lyman Continuum Escape Survey: Ionizing Radiation from [O III]-Strong Sources at a Redshift of 3.1](https://arxiv.org/abs/1806.01741)
-
 
 **ArXiv Papers**: _Group 3_
 
-* 
-
-* 
+* Jin: [First Spectroscopic Study of a Young Quasar](https://arxiv.org/abs/1806.05691)
+* Yucheng: [The Lyman Continuum Escape Survey: Ionizing Radiation from [O III]-Strong Sources at a Redshift of 3.1](https://arxiv.org/abs/1806.01741)
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
