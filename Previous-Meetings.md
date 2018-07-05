@@ -1,3 +1,9 @@
+# 20180629
+**Work Discuss**: _Group 3_
+**ArXiv Papers**: _Group 3_
+* Jin: [First Spectroscopic Study of a Young Quasar](https://arxiv.org/abs/1806.05691)
+* Yucheng: [The Lyman Continuum Escape Survey: Ionizing Radiation from [O III]-Strong Sources at a Redshift of 3.1](https://arxiv.org/abs/1806.01741)
+
 # 20180615
 **Work Discuss**: _Group 2_
 * LiYang: recent work
