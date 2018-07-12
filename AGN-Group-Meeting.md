@@ -4,7 +4,7 @@
 **Venue**: 1st seminar room, KIAA
 
 **TMT-MICHI workshop rehearsal**
-* Mingyang
+* Mingyang: THE INFRARED EMISSION AND OPENING ANGLE OF THE TORUS IN QUASARS
 
 **Recent Work**: _Group 4_
 
