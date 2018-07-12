@@ -6,6 +6,7 @@
 **TMT-MICHI workshop rehearsal**
 * Mingyang: THE INFRARED EMISSION AND OPENING ANGLE OF THE TORUS IN QUASARS
 * Shangguan: Interstellar Medium Properties of the AGN from SED Modeling
+* Yanxia: Star formation rate traced via polycyclic aromatic hydrocarbon emissions
 
 **Recent Work**: _Group 4_
 
