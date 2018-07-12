@@ -3,6 +3,9 @@
 
 **Venue**: 1st seminar room, KIAA
 
+**TMT workshop rehearsal
+* Mingyang
+
 **Work Discuss**: _Group 4_
 * A practice for the TMT-MICHI meeting:
   * Shangguan: 
