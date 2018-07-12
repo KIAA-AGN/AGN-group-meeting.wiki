@@ -6,6 +6,8 @@
 **TMT-MICHI workshop rehearsal**
 * Mingyang
 
+**Recent Work**: _Group 4_
+
 
 **ArXiv Papers**: _Group 4_
 
