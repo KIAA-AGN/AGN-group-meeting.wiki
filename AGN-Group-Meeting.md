@@ -5,6 +5,7 @@
 
 **TMT-MICHI workshop rehearsal**
 * Mingyang: THE INFRARED EMISSION AND OPENING ANGLE OF THE TORUS IN QUASARS
+* Shangguan: Interstellar Medium Properties of the AGN from SED Modeling
 
 **Recent Work**: _Group 4_
 
