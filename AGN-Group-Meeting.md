@@ -7,6 +7,7 @@
 * Mingyang: THE INFRARED EMISSION AND OPENING ANGLE OF THE TORUS IN QUASARS
 * Shangguan: Interstellar Medium Properties of the AGN from SED Modeling
 * Yanxia: Star formation rate traced via polycyclic aromatic hydrocarbon emissions
+* Lulu: Spatial Variation of Mid-infrared Spectrum from Nearby Galaxies to Distant Galaxies
 
 **Recent Work**: _Group 4_
 
