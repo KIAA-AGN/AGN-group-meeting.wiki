@@ -8,7 +8,7 @@
 
 **ArXiv Papers**: _Group 4_
 
-* 
+* Qinchun Ma:[Systematic Redshift of the Fe III UV Lines in Quasars. Measuring Supermassive Black Hole Masses under the Gravitational Redshift Hypothesis](https://arxiv.org/abs/1807.04048)
 * 
 
 
