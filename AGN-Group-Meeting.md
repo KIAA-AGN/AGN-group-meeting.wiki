@@ -1,15 +1,15 @@
-# 20180629
+# 20180713
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Work Discuss**: _Group 3_
+**Work Discuss**: _Group 4_
 
 
-**ArXiv Papers**: _Group 3_
+**ArXiv Papers**: _Group 4_
 
-* Jin: [First Spectroscopic Study of a Young Quasar](https://arxiv.org/abs/1806.05691)
-* Yucheng: [The Lyman Continuum Escape Survey: Ionizing Radiation from [O III]-Strong Sources at a Redshift of 3.1](https://arxiv.org/abs/1806.01741)
+* 
+* 
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
