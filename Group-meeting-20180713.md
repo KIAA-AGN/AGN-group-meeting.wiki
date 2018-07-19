@@ -32,7 +32,3 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
   * List the paper link above.
   * All the papers relating to the AGN in the passing week would be listed below. Everyone please help to update the list.
 
-### AGN papers this week:
-* [The Illustris Simulation: Supermassive Black Hole - Galaxy Connection Beyond the Bulge](https://arxiv.org/abs/1711.03958v1)
-* [SILVERRUSH. V. Census of Lya, [OIII]5007, Ha, and [CII]158um Line Emission with ~1000 LAEs at z=4.9-7.0 Revealed with Subaru/HSC](https://arxiv.org/abs/1711.03735v1)
-* [EW[OIII] as an orientation indicator for quasars: implications for the torus](https://arxiv.org/abs/1711.03919v1)
