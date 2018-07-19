@@ -9,8 +9,8 @@
 
 **ArXiv Papers**: _Group 1_
 
-* Li Yang:[GAMA/H-ATLAS: linking the properties of submm detected and
-undetected early-type galaxies – I. z ≤ 0.06 sample]
+* Li Yang:GAMA/H-ATLAS: linking the properties of submm detected and
+undetected early-type galaxies – I. z ≤ 0.06 sample [ArXiv ID: 1302.4276]
 * 
 
 
