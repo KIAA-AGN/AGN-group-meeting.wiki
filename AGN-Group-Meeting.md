@@ -1,3 +1,19 @@
+# 20180720
+**Time**: Friday 13:30~15:30
+
+**Venue**: 1st seminar room, KIAA
+
+
+**Recent Work**: _Group 1_
+
+
+**ArXiv Papers**: _Group 1_
+
+* Li Yang:[GAMA/H-ATLAS: linking the properties of submm detected and
+undetected early-type galaxies – I. z ≤ 0.06 sample](https://arxiv.org/abs/1302.4276)
+* 
+
+
 # 20180713
 **Time**: Friday 13:30~15:30
 
