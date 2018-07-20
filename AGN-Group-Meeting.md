@@ -5,7 +5,6 @@
 
 
 **Recent Work**: _Group 1_
-* Ruancun Li : Recent Work
 
 **ArXiv Papers**: _Group 1_
 
