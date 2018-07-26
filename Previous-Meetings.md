@@ -1,3 +1,13 @@
+# 20180713
+**TMT-MICHI workshop rehearsal**
+* Mingyang: THE INFRARED EMISSION AND OPENING ANGLE OF THE TORUS IN QUASARS
+* Shangguan: Interstellar Medium Properties of the AGN from SED Modeling
+* Yanxia: Star formation rate traced via polycyclic aromatic hydrocarbon emissions
+* Lulu: Spatial Variation of Mid-infrared Spectrum from Nearby Galaxies to Distant Galaxies
+
+**ArXiv Papers**: _Group 4_
+* Qinchun Ma:[Systematic Redshift of the Fe III UV Lines in Quasars. Measuring Supermassive Black Hole Masses under the Gravitational Redshift Hypothesis](https://arxiv.org/abs/1807.04048)
+
 # 20180629
 **Work Discuss**: _Group 3_
 **ArXiv Papers**: _Group 3_
