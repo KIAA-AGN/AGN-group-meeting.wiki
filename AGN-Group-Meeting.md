@@ -1,39 +1,17 @@
-# 20180720
+# 20180727
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
+
+**Recent Work**: _Group 2_
+* 
+* 
 
 **ArXiv Papers**: _Group 2_
 
 * Niankun: [The interstellar and circumnuclear medium of active nuclei traced by HI 21-cm absorption](https://arxiv.org/abs/1807.01475)
-
-**Recent Work**: _Group 1_
-
-**ArXiv Papers**: _Group 1_
-
-* Li Yang:[GAMA/H-ATLAS: linking the properties of submm detected and
-undetected early-type galaxies – I. z ≤ 0.06 sample](https://arxiv.org/abs/1302.4276)
-* Shangguan: [The molecular gas content in obscured AGN at z > 1](https://arxiv.org/abs/1807.03378)
-
-
-# 20180713
-**Time**: Friday 13:30~15:30
-
-**Venue**: 1st seminar room, KIAA
-
-**TMT-MICHI workshop rehearsal**
-* Mingyang: THE INFRARED EMISSION AND OPENING ANGLE OF THE TORUS IN QUASARS
-* Shangguan: Interstellar Medium Properties of the AGN from SED Modeling
-* Yanxia: Star formation rate traced via polycyclic aromatic hydrocarbon emissions
-* Lulu: Spatial Variation of Mid-infrared Spectrum from Nearby Galaxies to Distant Galaxies
-
-**Recent Work**: _Group 4_
-
-
-**ArXiv Papers**: _Group 4_
-
-* Qinchun Ma:[Systematic Redshift of the Fe III UV Lines in Quasars. Measuring Supermassive Black Hole Masses under the Gravitational Redshift Hypothesis](https://arxiv.org/abs/1807.04048)
 * 
+
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
