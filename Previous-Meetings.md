@@ -1,3 +1,9 @@
+# 20180720
+**ArXiv Papers**: _Group 1_
+* Li Yang:[GAMA/H-ATLAS: linking the properties of submm detected and
+undetected early-type galaxies – I. z ≤ 0.06 sample](https://arxiv.org/abs/1302.4276)
+* Shangguan: [The molecular gas content in obscured AGN at z > 1](https://arxiv.org/abs/1807.03378)
+
 # 20180713
 **TMT-MICHI workshop rehearsal**
 * Mingyang: THE INFRARED EMISSION AND OPENING ANGLE OF THE TORUS IN QUASARS
