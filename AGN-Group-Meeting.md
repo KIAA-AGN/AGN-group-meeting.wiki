@@ -3,6 +3,9 @@
 
 **Venue**: 1st seminar room, KIAA
 
+**ArXiv Papers**: _Group 2_
+
+* Niankun: [The interstellar and circumnuclear medium of active nuclei traced by HI 21-cm absorption](https://arxiv.org/abs/1807.01475)
 
 **Recent Work**: _Group 1_
 
