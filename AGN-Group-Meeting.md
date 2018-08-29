@@ -8,7 +8,7 @@
 * 
 * 
 
-**ArXiv Papers**: _Group 2_
+**ArXiv Papers**: _Group 3_
 
 * 
 * 
