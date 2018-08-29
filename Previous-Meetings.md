@@ -1,8 +1,8 @@
 # 20180727
-**Recent Work: _Group 2_
+**Recent Work**: _Group 2_
 *Ruancun : Recent Work
 
-**ArXiv Papers: _Group 2_
+**ArXiv Papers**: _Group 2_
 *Niankun: The interstellar and circumnuclear medium of active nuclei traced by HI 21-cm absorption
 
 # 20180720
