@@ -1,3 +1,15 @@
+20180727
+Time: Friday 13:30~15:30
+
+Venue: 1st seminar room, KIAA
+
+Recent Work: Group 2
+
+Ruancun : Recent Work
+ArXiv Papers: Group 2
+
+Niankun: The interstellar and circumnuclear medium of active nuclei traced by HI 21-cm absorption
+
 # 20180720
 **ArXiv Papers**: _Group 1_
 * Li Yang:[GAMA/H-ATLAS: linking the properties of submm detected and
