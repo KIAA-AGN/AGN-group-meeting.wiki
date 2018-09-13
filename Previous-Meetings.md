@@ -1,3 +1,7 @@
+# 20180907
+**ArXiv Papers**: _Group 3_
+* Liu Yuanqi：[The Far-Infrared Radio Correlation at low radio frequency with LOFAR/H-ATLAS](https://arxiv.org/abs/1808.10452)
+
 # 20180727
 **Recent Work**: _Group 2_
 * Ruancun : Recent Work
