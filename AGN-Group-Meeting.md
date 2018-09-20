@@ -1,16 +1,16 @@
-# 20180914
+# 20180921
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 4_
+**Recent Work**: _Group 1_
 
-* Shangguan: A brief introduction of lensed quasars
+* 
 * 
 
-**ArXiv Papers**: _Group 4_
+**ArXiv Papers**: _Group 1_
 
-* LiYang:  [The Causes of the Red Sequence, the Blue Cloud, the Green Valley and the Green Mountain](https://arxiv.org/abs/1809.01171v1)
+* 
 * 
 
 
