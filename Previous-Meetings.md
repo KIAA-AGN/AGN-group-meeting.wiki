@@ -1,6 +1,7 @@
 # 20180914
 **Recent Work**: _Group 4_
 * Shangguan: A brief introduction of lensed quasars
+
 **ArXiv Papers**: _Group 4_
 * LiYang:  [The Causes of the Red Sequence, the Blue Cloud, the Green Valley and the Green Mountain](https://arxiv.org/abs/1809.01171v1)
 
