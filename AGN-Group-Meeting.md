@@ -7,7 +7,7 @@
 
 * Shangguan: Molecular gas of quasars host galaxies
 
-* Yanxia: Star Formation rate traced via PAH emissions 
+* Yanxia: Star formation rate traced via PAH emissions 
 
 **ArXiv Papers**: _Group 1_
 
