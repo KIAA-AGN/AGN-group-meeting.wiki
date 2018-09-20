@@ -6,7 +6,8 @@
 **Recent Work**: _Group 1_
 
 * Shangguan: Molecular gas of quasars host galaxies
-* 
+
+* Yanxia: Star Formation rate traced via PAH emissions 
 
 **ArXiv Papers**: _Group 1_
 
