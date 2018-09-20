@@ -15,7 +15,7 @@
 **ArXiv Papers**: _Group 1_
 
 * Yulin: [Black Hole–Galaxy Scaling Relationships for Active Galactic Nuclei with Reverberation Masses](http://adsabs.harvard.edu/abs/2018ApJ...864..146B)
-* 
+* Mingyang: [Do the spectral energy distributions of type 1 active galactic nuclei show diversity?](http://adsabs.harvard.edu/abs/2014MNRAS.438.2253S) and recent study on quasar SED
 
 
 
