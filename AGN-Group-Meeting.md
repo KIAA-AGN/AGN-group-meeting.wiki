@@ -10,7 +10,7 @@
 
 **ArXiv Papers**: _Group 1_
 
-* 
+* [Black Hole–Galaxy Scaling Relationships for Active Galactic Nuclei with Reverberation Masses](http://adsabs.harvard.edu/abs/2018ApJ...864..146B)
 * 
 
 
