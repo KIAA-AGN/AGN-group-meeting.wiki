@@ -3,6 +3,8 @@
 
 **Venue**: 1st seminar room, KIAA
 
+**Introductions** from Kohei Inayoshi and Sonali Sachdeva
+
 **Recent Work**: _Group 1_
 
 * Shangguan: Molecular gas of quasars host galaxies
