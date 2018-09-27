@@ -3,9 +3,9 @@
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 1_
+**Recent Work**: _Group 2_
 
-**ArXiv Papers**: _Group 1_
+**ArXiv Papers**: _Group 2_
 
 * Ruancun: [A GLOBAL THREE-DIMENSIONAL RADIATION MAGNETO-HYDRODYNAMIC SIMULATION OF SUPER-EDDINGTON ACCRETION DISKS](http://iopscience.iop.org/article/10.1088/0004-637X/796/2/106/pdf)
 
