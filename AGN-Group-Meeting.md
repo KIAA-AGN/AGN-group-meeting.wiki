@@ -1,23 +1,14 @@
-# 20180921
+# 20180928
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Introductions** from Kohei Inayoshi and Sonali Sachdeva
-
 **Recent Work**: _Group 1_
-
-* Shangguan: Molecular gas of quasars host galaxies
-
-* Yanxia: Star formation rate traced via PAH emissions 
-
-* Ruancun: Intrinsic SED of Active Galactic Nuclei
-
 
 **ArXiv Papers**: _Group 1_
 
-* Yulin: [Black Hole–Galaxy Scaling Relationships for Active Galactic Nuclei with Reverberation Masses](http://adsabs.harvard.edu/abs/2018ApJ...864..146B)
-* Mingyang: [Do the spectral energy distributions of type 1 active galactic nuclei show diversity?](http://adsabs.harvard.edu/abs/2014MNRAS.438.2253S) and recent study on quasar SED
+* Ruancun: [A GLOBAL THREE-DIMENSIONAL RADIATION MAGNETO-HYDRODYNAMIC SIMULATION OF SUPER-EDDINGTON ACCRETION DISKS](http://iopscience.iop.org/article/10.1088/0004-637X/796/2/106/pdf)
+
 
 
 
