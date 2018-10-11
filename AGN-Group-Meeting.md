@@ -1,4 +1,4 @@
-# 20180928
+# 20181011
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
@@ -7,16 +7,7 @@
 
 **ArXiv Papers**: _Group 3_
 
-Niankun: [High-resolution Mass Models of Dwarf Galaxies from LITTLE THINGS](http://adsabs.harvard.edu/abs/2015AJ....149..180O)
-
-**Recent Work**: _Group 2_
-
-**ArXiv Papers**: _Group 2_
-
-* Ruancun: [A GLOBAL THREE-DIMENSIONAL RADIATION MAGNETO-HYDRODYNAMIC SIMULATION OF SUPER-EDDINGTON ACCRETION DISKS](http://iopscience.iop.org/article/10.1088/0004-637X/796/2/106/pdf)
-* Qiong Li: [NO EVIDENCE FOR MILLIMETER CONTINUUM SOURCE OVERDENSITIES IN THE ENVIRONMENTS OF Z > 6 QUASARS](https://arxiv.org/pdf/1809.10178.pdf)
-
-
+Jin: [Nearly all the sky is covered by Lyman-alpha emission around high redshift galaxies](https://arxiv.org/abs/1810.00843)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
