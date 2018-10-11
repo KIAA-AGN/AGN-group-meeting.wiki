@@ -6,6 +6,7 @@
 **Recent Work**: _Group 3_
 
 **ArXiv Papers**: _Group 3_
+
 Niankun: [High-resolution Mass Models of Dwarf Galaxies from LITTLE THINGS](http://adsabs.harvard.edu/abs/2015AJ....149..180O)
 
 **Recent Work**: _Group 2_
