@@ -1,3 +1,8 @@
+# 20180928
+Niankun: [High-resolution Mass Models of Dwarf Galaxies from LITTLE THINGS](http://adsabs.harvard.edu/abs/2015AJ....149..180O)
+* Ruancun: [A GLOBAL THREE-DIMENSIONAL RADIATION MAGNETO-HYDRODYNAMIC SIMULATION OF SUPER-EDDINGTON ACCRETION DISKS](http://iopscience.iop.org/article/10.1088/0004-637X/796/2/106/pdf)
+* Qiong Li: [NO EVIDENCE FOR MILLIMETER CONTINUUM SOURCE OVERDENSITIES IN THE ENVIRONMENTS OF Z > 6 QUASARS](https://arxiv.org/pdf/1809.10178.pdf)
+
 # 20180914
 **Recent Work**: _Group 4_
 * Shangguan: A brief introduction of lensed quasars
