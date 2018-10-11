@@ -9,6 +9,8 @@
 
 Jin: [Nearly all the sky is covered by Lyman-alpha emission around high redshift galaxies](https://arxiv.org/abs/1810.00843)
 
+Yang L. : JINGLE IV: Dust and HI scaling laws
+
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
