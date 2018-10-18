@@ -1,18 +1,15 @@
-# 20181012
+# 20181019
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 3_
+**Recent Work**: _Group 4_
 
-**ArXiv Papers**: _Group 3_
+**ArXiv Papers**: _Group 4_
 
-Niankun: [High-resolution Mass Models of Dwarf Galaxies from LITTLE THINGS](http://adsabs.harvard.edu/abs/2015AJ....149..180O) 
+* 
 
-Jin: [Nearly all the sky is covered by Lyman-alpha emission around high redshift galaxies](https://arxiv.org/abs/1810.00843)
-
-Yang L. : JINGLE IV: Dust and HI scaling laws
-
+* 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
