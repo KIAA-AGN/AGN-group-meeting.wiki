@@ -9,7 +9,7 @@ Ruancun : [Slim Accretion Disk](http://cdsads.u-strasbg.fr/cgi-bin/nph-iarticle_
 
 **ArXiv Papers**: _Group 4_
 
-* 
+* Yuanhang: [CANDELSz7: a large spectroscopic survey of CANDELS galaxies in the reionization epoch](https://arxiv.org/abs/1808.01847v1)
 
 * 
 
