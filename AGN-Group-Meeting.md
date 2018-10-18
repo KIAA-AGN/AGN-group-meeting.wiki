@@ -5,7 +5,7 @@
 
 **Recent Work**: _Group 4_
 
-*[Slim Accretion Disk](http://cdsads.u-strasbg.fr/cgi-bin/nph-iarticle_query1988ApJ...332..646A&amp;data_type=PDF_HIGH&amp;whole_paper=YES&amp;type=PRINTER&amp;filetype=.pdf)
+[Slim Accretion Disk](http://cdsads.u-strasbg.fr/cgi-bin/nph-iarticle_query1988ApJ...332..646A&amp;data_type=PDF_HIGH&amp;whole_paper=YES&amp;type=PRINTER&amp;filetype=.pdf)
 
 **ArXiv Papers**: _Group 4_
 
