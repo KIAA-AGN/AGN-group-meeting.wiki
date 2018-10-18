@@ -11,7 +11,7 @@
 
 * Yuanhang: [CANDELSz7: a large spectroscopic survey of CANDELS galaxies in the reionization epoch](https://arxiv.org/abs/1808.01847v1)
 
-* 
+* Yuming: [Gravitationally lensed quasars in _Gaia_: III. 22 new lensed quasars from _Gaia_ Data Release 2](https://arxiv.org/abs/1810.04480v1)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
