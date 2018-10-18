@@ -1,10 +1,10 @@
 # 20181012
 
-*Niankun: [High-resolution Mass Models of Dwarf Galaxies from LITTLE THINGS](http://adsabs.harvard.edu/abs/2015AJ....149..180O) 
+* Niankun: [High-resolution Mass Models of Dwarf Galaxies from LITTLE THINGS](http://adsabs.harvard.edu/abs/2015AJ....149..180O) 
 
-*Jin: [Nearly all the sky is covered by Lyman-alpha emission around high redshift galaxies](https://arxiv.org/abs/1810.00843)
+* Jin: [Nearly all the sky is covered by Lyman-alpha emission around high redshift galaxies](https://arxiv.org/abs/1810.00843)
 
-*Yang L. : JINGLE IV: Dust and HI scaling laws
+* Yang L. : JINGLE IV: Dust and HI scaling laws
 
 
 # 20180928
