@@ -1,3 +1,12 @@
+# 20181012
+
+*Niankun: [High-resolution Mass Models of Dwarf Galaxies from LITTLE THINGS](http://adsabs.harvard.edu/abs/2015AJ....149..180O) 
+
+*Jin: [Nearly all the sky is covered by Lyman-alpha emission around high redshift galaxies](https://arxiv.org/abs/1810.00843)
+
+*Yang L. : JINGLE IV: Dust and HI scaling laws
+
+
 # 20180928
 
 * Ruancun: [A GLOBAL THREE-DIMENSIONAL RADIATION MAGNETO-HYDRODYNAMIC SIMULATION OF SUPER-EDDINGTON ACCRETION DISKS](http://iopscience.iop.org/article/10.1088/0004-637X/796/2/106/pdf)
