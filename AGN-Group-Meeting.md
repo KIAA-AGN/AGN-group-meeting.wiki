@@ -1,17 +1,19 @@
-# 20181019
+# 20181026
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 4_
+**Recent Work**: _Group 1_
 
-* Ruancun : [Slim Accretion Disk](http://cdsads.u-strasbg.fr/cgi-bin/nph-iarticle_query1988ApJ...332..646A&amp;data_type=PDF_HIGH&amp;whole_paper=YES&amp;type=PRINTER&amp;filetype=.pdf)
+* 
 
-**ArXiv Papers**: _Group 4_
+* 
 
-* Yuanhang: [CANDELSz7: a large spectroscopic survey of CANDELS galaxies in the reionization epoch](https://arxiv.org/abs/1808.01847v1)
+**ArXiv Papers**: _Group 1_
 
-* Yuming: [Gravitationally lensed quasars in _Gaia_: III. 22 new lensed quasars from _Gaia_ Data Release 2](https://arxiv.org/abs/1810.04480v1)
+* 
+
+* 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
