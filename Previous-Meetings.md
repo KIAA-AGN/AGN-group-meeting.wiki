@@ -1,3 +1,16 @@
+# 20181019
+
+**Recent Work**: _Group 4_
+
+* Ruancun : [Slim Accretion Disk](http://cdsads.u-strasbg.fr/cgi-bin/nph-iarticle_query1988ApJ...332..646A&amp;data_type=PDF_HIGH&amp;whole_paper=YES&amp;type=PRINTER&amp;filetype=.pdf)
+
+**ArXiv Papers**: _Group 4_
+
+* Yuanhang: [CANDELSz7: a large spectroscopic survey of CANDELS galaxies in the reionization epoch](https://arxiv.org/abs/1808.01847v1)
+
+* Yuming: [Gravitationally lensed quasars in _Gaia_: III. 22 new lensed quasars from _Gaia_ Data Release 2](https://arxiv.org/abs/1810.04480v1)
+
+
 # 20181012
 
 * Niankun: [High-resolution Mass Models of Dwarf Galaxies from LITTLE THINGS](http://adsabs.harvard.edu/abs/2015AJ....149..180O) 
