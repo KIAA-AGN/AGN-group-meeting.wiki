@@ -1,3 +1,11 @@
+# 20181026
+
+**Recent Work**: _Group 1_
+
+* Mingyang: recent work
+
+* Niankun: recent progress
+
 # 20181019
 
 **Recent Work**: _Group 4_
