@@ -1,15 +1,15 @@
-# 20181026
+# 20181109
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 1_
+**Recent Work**: _Group 2_
 
-* Mingyang: recent work
+* 
 
-* Niankun: recent progress
+* 
 
-**ArXiv Papers**: _Group 1_
+**ArXiv Papers**: _Group 2_
 
 * 
 
