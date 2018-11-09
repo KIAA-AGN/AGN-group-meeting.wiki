@@ -5,7 +5,7 @@
 
 **Recent Work**: _Group 2_
 
-* 
+* Siwei: Brief introduction of previous work
 
 * 
 
