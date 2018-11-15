@@ -1,17 +1,17 @@
-# 20181109
+# 20181116
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 2_
-
-* Siwei: Brief introduction of previous work
+**Recent Work**: _Group 3_
 
 * 
 
-**ArXiv Papers**: _Group 2_
+* 
 
-* Minghao：* [The Illustris Simulation: Supermassive Black Hole - Galaxy Connection Beyond the Bulge](https://arxiv.org/abs/1711.03958v1)
+**ArXiv Papers**: _Group 3_
+
+* 
 
 * 
 
