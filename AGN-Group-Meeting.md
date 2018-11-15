@@ -11,7 +11,7 @@
 
 **ArXiv Papers**: _Group 3_
 
-* Yuanhang:[Detections of [OIII] 88 μm in Two Quasars in the Reionization Epoch](https://arxiv.org/abs/1811.00030v1)
+* Yuanhang: [Detections of [OIII] 88 μm in Two Quasars in the Reionization Epoch](https://arxiv.org/abs/1811.00030v1)
 
 * 
 
