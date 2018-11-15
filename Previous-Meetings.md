@@ -1,3 +1,13 @@
+# 20181109
+
+**Recent Work**: _Group 2_
+
+* Siwei: Brief introduction of previous work
+
+**ArXiv Papers**: _Group 2_
+
+* Minghao：* [The Illustris Simulation: Supermassive Black Hole - Galaxy Connection Beyond the Bulge](https://arxiv.org/abs/1711.03958v1)
+
 # 20181026
 
 **Recent Work**: _Group 1_
