@@ -11,7 +11,7 @@
 
 * Yang Li : [ALMA observations of massive molecular gas reservoirs in dusty early-type galaxies](https://arxiv.org/pdf/1811.02967.pdf)
 
-* 
+* Qinchun Ma : Application of Stochastic Modeling to Analysis of Photometric Reverberation Mapping Data
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
