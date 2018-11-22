@@ -13,6 +13,8 @@
 
 * Qinchun Ma : Application of Stochastic Modeling to Analysis of Photometric Reverberation Mapping Data
 
+* Niankun Yu:[Atomic gas fractions in active galactic nucleus host galaxies](https://arxiv.org/pdf/1811.08448.pdf)
+
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
