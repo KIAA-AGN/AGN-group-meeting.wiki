@@ -15,6 +15,8 @@
 
 * Niankun Yu:[Atomic gas fractions in active galactic nucleus host galaxies](https://arxiv.org/pdf/1811.08448.pdf)
 
+* Xiaotong Feng: [Dissecting the Main Sequence: AGN Activity and Bulge Growth in the Local Universe](https://arxiv.org/abs/1810.10021)
+
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
