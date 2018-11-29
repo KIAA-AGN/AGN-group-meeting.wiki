@@ -1,21 +1,17 @@
-# 20181123
+# 20181130
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 4_
+**Recent Work**: _Group 1_
 
 * 
 
-**ArXiv Papers**: _Group 4_
+**ArXiv Papers**: _Group 1_
 
-* Yang Li : [ALMA observations of massive molecular gas reservoirs in dusty early-type galaxies](https://arxiv.org/pdf/1811.02967.pdf)
+* Mingyang: [Simultaneous analysis of SDSS spectra and GALEX photometry with starlight: Method and early results](https://arxiv.org/abs/1811.11255)
 
-* Qinchun Ma : Application of Stochastic Modeling to Analysis of Photometric Reverberation Mapping Data
-
-* Niankun Yu:[Atomic gas fractions in active galactic nucleus host galaxies](https://arxiv.org/pdf/1811.08448.pdf)
-
-* Xiaotong Feng: [Dissecting the Main Sequence: AGN Activity and Bulge Growth in the Local Universe](https://arxiv.org/abs/1810.10021)
+* 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
