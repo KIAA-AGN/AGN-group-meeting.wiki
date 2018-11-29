@@ -1,3 +1,13 @@
+# 20181123
+
+* Yang Li : [ALMA observations of massive molecular gas reservoirs in dusty early-type galaxies](https://arxiv.org/pdf/1811.02967.pdf)
+
+* Qinchun Ma : Application of Stochastic Modeling to Analysis of Photometric Reverberation Mapping Data
+
+* Niankun Yu:[Atomic gas fractions in active galactic nucleus host galaxies](https://arxiv.org/pdf/1811.08448.pdf)
+
+* Xiaotong Feng: [Dissecting the Main Sequence: AGN Activity and Bulge Growth in the Local Universe](https://arxiv.org/abs/1810.10021)
+
 # 20181116
 
 **ArXiv Papers**: _Group 3_
