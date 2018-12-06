@@ -5,7 +5,7 @@
 
 **Recent Work**: _Group 2_
 
-* 
+* Yuanqi: Learning from Galfid Workschool
 
 * 
 
