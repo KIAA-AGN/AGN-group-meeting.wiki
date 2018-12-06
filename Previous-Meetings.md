@@ -1,3 +1,9 @@
+# 20181130
+
+**ArXiv Papers**: _Group 1_
+
+* Mingyang: [Simultaneous analysis of SDSS spectra and GALEX photometry with starlight: Method and early results](https://arxiv.org/abs/1811.11255)
+
 # 20181123
 
 * Yang Li : [ALMA observations of massive molecular gas reservoirs in dusty early-type galaxies](https://arxiv.org/pdf/1811.02967.pdf)
