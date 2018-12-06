@@ -11,9 +11,10 @@
 
 **ArXiv Papers**: _Group 2_
 
-* Jianan [On the far-infrared metallicity diagnostics: applications to high-redshift galaxies] (https://arxiv.org/abs/1709.07717) & [No evidence for enhanced [O III] 88μm emission in a z∼6 quasar compared to its companion starbursting galaxy] (https://arxiv.org/abs/1811.12836)
+* Jianan: [On the far-infrared metallicity diagnostics: applications to high-redshift galaxies] (https://arxiv.org/abs/1709.07717) & [No evidence for enhanced [O III] 88μm emission in a z∼6 quasar compared to its companion starbursting galaxy] (https://arxiv.org/abs/1811.12836)
 
 * 
+
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
