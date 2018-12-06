@@ -11,7 +11,7 @@
 
 **ArXiv Papers**: _Group 2_
 
-* Jianan: [On the far-infrared metallicity diagnostics: applications to high-redshift galaxies] (https://arxiv.org/abs/1709.07717) 
+* Jianan:[On the far-infrared metallicity diagnostics: applications to high-redshift galaxies] (https://arxiv.org/abs/1709.07717) 
 
 * 
 
