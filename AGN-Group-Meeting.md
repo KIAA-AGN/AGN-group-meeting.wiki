@@ -1,15 +1,17 @@
-# 20181130
+# 20181207
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 1_
+**Recent Work**: _Group 2_
 
 * 
 
-**ArXiv Papers**: _Group 1_
+* 
 
-* Mingyang: [Simultaneous analysis of SDSS spectra and GALEX photometry with starlight: Method and early results](https://arxiv.org/abs/1811.11255)
+**ArXiv Papers**: _Group 2_
+
+* 
 
 * 
 
