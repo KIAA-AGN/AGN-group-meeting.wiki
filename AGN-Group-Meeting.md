@@ -11,7 +11,7 @@
 
 **ArXiv Papers**: _Group 3_
 
-* [Discovery of Dying Active Galactic Nucleus in Arp 187: Experience of Drastic Luminosity Decline within 10^4 years](https://arxiv.org/abs/1811.07447)
+* Lulu [Discovery of Dying Active Galactic Nucleus in Arp 187: Experience of Drastic Luminosity Decline within 10^4 years](https://arxiv.org/abs/1811.07447)
 
 * 
 
