@@ -1,19 +1,19 @@
-# 20181207
+# 20181221
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 2_
-
-* Yuanqi: Learning from Galfid Workschool
+**Recent Work**: _Group 3_
 
 * 
 
-**ArXiv Papers**: _Group 2_
+* 
 
-* Jianan:[On the far-infrared metallicity diagnostics: applications to high-redshift galaxies](https://arxiv.org/abs/1709.07717) and [No evidence for enhanced [O III] 88μm emission in a z∼6 quasar compared to its companion starbursting galaxy](https://arxiv.org/abs/1811.12836)
+**ArXiv Papers**: _Group 3_
 
-* Niankun:[DISSECTING THE AGN DISK-JET SYSTEM WITH JOINT VLBI-GAIA ANALYSIS](https://arxiv.org/pdf/1808.05115.pdf) 
+* 
+
+* 
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
