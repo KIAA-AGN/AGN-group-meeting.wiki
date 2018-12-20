@@ -13,7 +13,7 @@
 
 * Lulu [Discovery of Dying Active Galactic Nucleus in Arp 187: Experience of Drastic Luminosity Decline within 10^4 years](https://arxiv.org/abs/1811.07447)
 
-* 
+* Ruancun [THE ACCRETION DISK LIMIT CYCLE MECHANISM IN THE BLACK HOLE X-RAY BINARIES: TOWARD AN UNDERSTANDING OF THE SYSTEMATIC EFFECTS](http://iopscience.iop.org/article/10.1086/305210/pdf)
 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
