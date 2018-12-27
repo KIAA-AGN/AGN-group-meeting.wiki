@@ -1,17 +1,17 @@
-# 20181221
+# 20181228
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 3_
+**Recent Work**: _Group 4_
 
 * 
 
 * 
 
-**ArXiv Papers**: _Group 3_
+**ArXiv Papers**: _Group 4_
 
-* Lulu [Discovery of Dying Active Galactic Nucleus in Arp 187: Experience of Drastic Luminosity Decline within 10^4 years](https://arxiv.org/abs/1811.07447)
+* 
 
 * 
 
