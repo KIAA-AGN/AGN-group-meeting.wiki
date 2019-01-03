@@ -11,7 +11,7 @@
 
 **ArXiv Papers**: _Group 1_
 
-* Yanxia (Does the mid-infrared-hard X-ray luminosity relation for active galactic nuclei depend on Eddington ratio? https://arxiv.org/abs/1812.09485)
+* Yanxia [Does the mid-infrared-hard X-ray luminosity relation for active galactic nuclei depend on Eddington ratio?](https://arxiv.org/abs/1812.09485)
 
 * 
 
