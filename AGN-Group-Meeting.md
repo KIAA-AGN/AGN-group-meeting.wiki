@@ -1,15 +1,15 @@
-# 20181228
+# 20190104
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 4_
-
-* Yuming
+**Recent Work**: _Group 1_
 
 * 
 
-**ArXiv Papers**: _Group 4_
+* 
+
+**ArXiv Papers**: _Group 1_
 
 * 
 
