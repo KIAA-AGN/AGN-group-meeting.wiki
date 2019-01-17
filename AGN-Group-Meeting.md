@@ -1,17 +1,17 @@
-# 20190104
+# 20190118
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 1_
+**Recent Work**: _Group 2_
 
 * 
 
 * 
 
-**ArXiv Papers**: _Group 1_
+**ArXiv Papers**: _Group 2_
 
-* Yanxia [Does the mid-infrared-hard X-ray luminosity relation for active galactic nuclei depend on Eddington ratio?](https://arxiv.org/abs/1812.09485)
+* 
 
 * 
 
