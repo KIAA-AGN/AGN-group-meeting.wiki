@@ -11,7 +11,7 @@
 
 **ArXiv Papers**: _Group 2_
 
-* 
+* Jianan [Discovery of CO absorption at z=0.05 in G0248+430](https://arxiv.org/abs/1901.04683)
 
 * 
 
