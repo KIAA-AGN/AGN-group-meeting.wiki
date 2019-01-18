@@ -13,8 +13,6 @@
 
 * Jianan [Discovery of CO absorption at z=0.05 in G0248+430](https://arxiv.org/abs/1901.04683)
 
-* Niankun [The Connection between Galaxies and their Dark Matter Halos](https://arxiv.org/abs/1804.03097)
-
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
