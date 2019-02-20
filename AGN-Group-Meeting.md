@@ -21,12 +21,11 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 ***
 ### Format: 
 * _**SESSION 1**_: Discuss the recent works of students in one of the research group. Each person 5-10 minutes.
-  * _Group 1_: Mingyang Zhuang, Yulin Zhao, Qiong Li, Lulu Zhang ()
-  * _Group 2_: Jianan Li, Yali Shao (Chair: Lulu Zhang)
-  * _Group 3_: Jin Wu, Yuanhang Ning, Yuanqi Liu, Shu Wang (Chair: Yang Li)
-  * _Group 4_: Yuming Fu, Qinchun Ma, Xiaotong Feng, Yang Li (Chair: Mingyang Zhuang)
+  * _Group 1_: Mingyang Zhuang, Yulin Zhao, Lulu Zhang 
+  * _Group 2_: Jianan Li, Yali Shao, Qiong Li
+  * _Group 3_: Jin Wu, Yuanhang Ning, Yuanqi Liu, Shu Wang 
+  * _Group 4_: Yuming Fu, Qinchun Ma, Xiaotong Feng, Yang Li 
 
-* People listed in bracket take charge of time controlling, and they could assign it to anyone else.
 
 > Any topic relating to the recent work of the student would be worth reporting. The students of each group are free to lead the discussion in any format. Any students not included in the groups are also welcome to join the discussion.
 
