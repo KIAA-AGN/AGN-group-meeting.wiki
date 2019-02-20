@@ -1,18 +1,19 @@
-# 20190118
+# 20190222
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 2_
+**Recent Work**: _Group 3_
 
 * 
 
 * 
 
-**ArXiv Papers**: _Group 2_
+**ArXiv Papers**: _Group 3_
 
-* Jianan [Discovery of CO absorption at z=0.05 in G0248+430](https://arxiv.org/abs/1901.04683)
+* 
 
+* 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
