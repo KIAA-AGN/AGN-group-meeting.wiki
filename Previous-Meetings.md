@@ -3,6 +3,7 @@
 **ArXiv Papers**: _Group 3_
 
 * Jin: [New Constraints on Quasar Evolution: Broad Line Velocity Shifts over  1.5≲z≲7.5](https://arxiv.org/abs/1902.04558)
+* Shu: [AGN All the Way Down? AGN-like Line Ratios are Common In the Lowest-Mass Isolated Quiescent Galaxies](https://arxiv.org/abs/1902.01401)
 
 # 20190118
 
