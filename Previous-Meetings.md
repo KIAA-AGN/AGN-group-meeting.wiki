@@ -1,3 +1,9 @@
+# 20190222
+
+**ArXiv Papers**: _Group 3_
+
+* Jin: [New Constraints on Quasar Evolution: Broad Line Velocity Shifts over  1.5≲z≲7.5](https://arxiv.org/abs/1902.04558)
+
 # 20190118
 
 **ArXiv Papers**: _Group 2_
