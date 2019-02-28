@@ -1,17 +1,17 @@
-# 20190222
+# 20190301
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 3_
+**Recent Work**: _Group 4_
 
 * 
 
 * 
 
-**ArXiv Papers**: _Group 3_
+**ArXiv Papers**: _Group 4_
 
-* Jin: [New Constraints on Quasar Evolution: Broad Line Velocity Shifts over  1.5≲z≲7.5](https://arxiv.org/abs/1902.04558)
+* 
 
 * 
 
