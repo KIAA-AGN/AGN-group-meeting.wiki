@@ -1,3 +1,13 @@
+# 20190301
+
+**Recent Work**: _Group 4_
+
+* Mingyang: Recent work on [O II] SFR
+
+**ArXiv Papers**: _Group 4_
+
+* Qinchun Ma:[CIV Black Hole Mass Measurements with the Australian Dark Energy Survey (OzDES)](https://arxiv.org/abs/1902.04206)
+
 # 20190222
 
 **ArXiv Papers**: _Group 3_
