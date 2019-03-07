@@ -1,17 +1,17 @@
-# 20190301
+# 20190308
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 4_
+**Recent Work**: _Group 1_
 
 * 
 
-* Mingyang: Recent work on [O II] SFR
+* 
 
-**ArXiv Papers**: _Group 4_
+**ArXiv Papers**: _Group 1_
 
-* Qinchun Ma:[CIV Black Hole Mass Measurements with the Australian Dark Energy Survey (OzDES)](https://arxiv.org/abs/1902.04206)
+* 
 
 * 
 
