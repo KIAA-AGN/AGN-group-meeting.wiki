@@ -11,7 +11,7 @@
 
 **ArXiv Papers**: _Group 1_
 
-* [Evident black hole-bulge coevolution in the distant universe](https://arxiv.org/abs/1903.00003)
+* Lulu: [Evident black hole-bulge coevolution in the distant universe](https://arxiv.org/abs/1903.00003)
 
 * 
 
