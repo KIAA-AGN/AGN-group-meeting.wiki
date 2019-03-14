@@ -15,6 +15,8 @@
 
 * 
 
+Edit the agenda [Here](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
+
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
