@@ -3,17 +3,17 @@
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 1_
+**Recent Work**: _Group 2_
 
 * 
 
 * 
 
-**ArXiv Papers**: _Group 1_
+**ArXiv Papers**: _Group 2_
 
-* Lulu: [Evident black hole-bulge coevolution in the distant universe](https://arxiv.org/abs/1903.00003)
+* 
 
-* Mingyang: [[O II] as a proxy for star formation in AGN host galaxies: beware of extended emission line regions](https://ui.adsabs.harvard.edu/#abs/arXiv:1808.05421)
+* 
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
