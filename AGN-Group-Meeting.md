@@ -1,4 +1,4 @@
-# 20190308
+# 20190315
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
@@ -15,7 +15,7 @@
 
 * 
 
-Edit the agenda [Here](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
+Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
 The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/Previous-Meetings)
 
