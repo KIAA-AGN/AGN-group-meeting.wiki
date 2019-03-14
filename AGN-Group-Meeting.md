@@ -5,7 +5,7 @@
 
 **Recent Work**: _Group 2_
 
-* 
+* Yuanqi Liu: recent work on radio activity of z~6 quasars
 
 * 
 
