@@ -1,3 +1,11 @@
+# 20190315
+
+**Recent Work**: _Group 2_
+
+* Yuanqi Liu: recent work on radio activity of z~6 quasars
+
+* Ruancun Li: recent work on 1ES1927+654
+
 # 20190308
 
 **ArXiv Papers**: _Group 1_
