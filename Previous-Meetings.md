@@ -20,6 +20,8 @@
 
 * Mingyang: Recent work on [O II] SFR
 
+* Yuming: Recent work on GPQ selection
+
 **ArXiv Papers**: _Group 4_
 
 * Qinchun Ma:[CIV Black Hole Mass Measurements with the Australian Dark Energy Survey (OzDES)](https://arxiv.org/abs/1902.04206)
