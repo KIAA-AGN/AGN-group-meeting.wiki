@@ -5,9 +5,9 @@
 
 **Recent Work**: _Group 3_
 
-* 
+* David
 
-* 
+* Yang: current work with images fitting
 
 **ArXiv Papers**: _Group 3_
 
