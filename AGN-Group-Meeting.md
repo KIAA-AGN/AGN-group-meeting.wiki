@@ -1,15 +1,15 @@
-# 20190315
+# 20190322
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 2_
+**Recent Work**: _Group 3_
 
-* Yuanqi Liu: recent work on radio activity of z~6 quasars
+* 
 
-* Ruancun Li: recent work on 1ES1927+654
+* 
 
-**ArXiv Papers**: _Group 2_
+**ArXiv Papers**: _Group 3_
 
 * 
 
