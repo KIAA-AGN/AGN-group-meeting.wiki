@@ -7,7 +7,7 @@
 
 * David
 
-* Yang: current work with images fitting
+* Yang: current work about image fitting
 
 **ArXiv Papers**: _Group 3_
 
