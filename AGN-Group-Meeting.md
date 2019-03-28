@@ -5,7 +5,7 @@
 
 **Recent Work**: _Group 4_
 
-* 
+* Yuming: Recent work on quasar classification modeling
 
 * 
 
