@@ -1,3 +1,15 @@
+# 20190322
+
+**Recent Work**: _Group 3_
+
+* Yang: current work about image fitting
+
+**ArXiv Papers**: _Group 3_
+
+* Yuanhang: [SILVERRUSH. VIII. Spectroscopic Identifications of Early Large Scale Structures with Protoclusters Over 200 Mpc at z~6-7: Strong Associations of Dusty Star-Forming Galaxies](https://arxiv.org/abs/1902.09555v1)
+
+* Ruancun: [The contribution of bulk Comptonization to the soft X-ray excess in AGN](https://arxiv.org/abs/1701.06704)
+
 # 20190315
 
 **Recent Work**: _Group 2_
