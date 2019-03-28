@@ -1,19 +1,19 @@
-# 20190322
+# 20190329
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 3_
+**Recent Work**: _Group 4_
 
-* David
+* 
 
-* Yang: current work about image fitting
+* 
 
-**ArXiv Papers**: _Group 3_
+**ArXiv Papers**: _Group 4_
 
-* Yuanhang: [SILVERRUSH. VIII. Spectroscopic Identifications of Early Large Scale Structures with Protoclusters Over 200 Mpc at z~6-7: Strong Associations of Dusty Star-Forming Galaxies](https://arxiv.org/abs/1902.09555v1)
+* 
 
-* Ruancun: [The contribution of bulk Comptonization to the soft X-ray excess in AGN](https://arxiv.org/abs/1701.06704)
+* 
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
