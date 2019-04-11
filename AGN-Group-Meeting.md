@@ -11,7 +11,7 @@
 
 **ArXiv Papers**: _Group 1_
 
-* 
+* Lulu: [Major mergers are not the dominant trigger for high-accretion AGNs at z ∼ 2](https://arxiv.org/pdf/1904.00037.pdf)
 
 * 
 
