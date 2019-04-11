@@ -7,7 +7,7 @@
 
 * Yang Li: recent work
 
-* 
+* David: recent work
 
 **ArXiv Papers**: _Group 1_
 
