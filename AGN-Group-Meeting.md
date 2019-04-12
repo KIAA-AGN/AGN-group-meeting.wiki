@@ -11,7 +11,8 @@
 
 **ArXiv Papers**: _Group 1_
 
-* Lulu: [Major mergers are not the dominant trigger for high-accretion AGNs at z ∼ 2](https://arxiv.org/pdf/1904.00037.pdf); [The Polycyclic Aromatic Hydrocarbon Mass Fraction on a 10 pc scale in the Magellanic Clouds](https://arxiv.org/pdf/1904.02705.pdf)
+* Lulu: [Major mergers are not the dominant trigger for high-accretion AGNs at z ∼ 2](https://arxiv.org/pdf/1904.00037.pdf); 
+[The Polycyclic Aromatic Hydrocarbon Mass Fraction on a 10 pc scale in the Magellanic Clouds](https://arxiv.org/pdf/1904.02705.pdf)
 
 * Mingyang: A brief review of mixing between AGN and starburst (based on four papers: 1. [Starburst-AGN mixing - I. NGC 7130](http://adsabs.harvard.edu/abs/2014MNRAS.439.3835D); 2. [Starburst-AGN mixing - II. Optically selected active galaxies](http://adsabs.harvard.edu/abs/2014MNRAS.444.3961D); 3. [Dissecting galaxies: spatial and spectral separation of emission excited by star formation and AGN activity](http://adsabs.harvard.edu/abs/2016MNRAS.462.1616D); 4. [Mixing between Seyfert and H II Region Excitation in Local Active Galaxies](http://adsabs.harvard.edu/abs/2018ApJ...861L...2T))
 
