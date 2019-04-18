@@ -27,7 +27,7 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
   * _Group 1_: Mingyang Zhuang, Yulin Zhao, Lulu Zhang 
   * _Group 2_: Jianan Li, Yali Shao, Qiong Li, Yuanqi Liu
   * _Group 3_: Jin Wu, Yuanhang Ning, Shu Wang 
-  * _Group 4_: Yuming Fu, Qinchun Ma, Xiaotong Feng, Yang Li 
+  * _Group 4_: Yuming Fu, Qinchun Ma, Xiaotong Feng
 
 
 > Any topic relating to the recent work of the student would be worth reporting. The students of each group are free to lead the discussion in any format. Any students not included in the groups are also welcome to join the discussion.
