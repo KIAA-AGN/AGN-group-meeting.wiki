@@ -11,7 +11,7 @@
 
 **ArXiv Papers**: _Group 3_
 
-* 
+* Shu:[Spectral Variability of a Sample of Extreme Variability Quasars and Implications for the Mg ii Broad-line Region](https://arxiv.org/pdf/1904.10912.pdf)
 
 * 
 
