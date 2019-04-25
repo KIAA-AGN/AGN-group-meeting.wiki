@@ -1,15 +1,15 @@
-# 20190419
+# 20190426
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 2_
-
-* Jianan: ALMA proposal "Excitation and kinematics of the interstellar medium in the quasar host galaxies at the reionization era "
+**Recent Work**: _Group 3_
 
 * 
 
-**ArXiv Papers**: _Group 2_
+* 
+
+**ArXiv Papers**: _Group 3_
 
 * 
 
