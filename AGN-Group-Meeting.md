@@ -1,19 +1,19 @@
-# 20190426
+# 20190510
 **Time**: Friday 13:30~15:30
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 3_
+**Recent Work**: _Group 4_
 
 * 
 
 * 
 
-**ArXiv Papers**: _Group 3_
+**ArXiv Papers**: _Group 4_
 
-* Shu:[Spectral Variability of a Sample of Extreme Variability Quasars and Implications for the Mg ii Broad-line Region](https://arxiv.org/pdf/1904.10912.pdf)
+* 
 
-* Jin:[Clustering of Lyman-alpha Emitters Around Quasars at z∼4](https://arxiv.org/abs/1904.05894)
+* 
 
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
