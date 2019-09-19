@@ -1,3 +1,9 @@
+# 20190510
+
+**ArXiv Papers**: _Group 4_
+
+* Xiaotong: [Star formation in galaxies hosting AGN: A flat trend of star-formation rate with X-ray luminosity of galaxies hosting AGN in the SCUBA-2 Cosmology Legacy Survey](https://arxiv.org/abs/1904.07880)
+
 # 20190426
 
 **ArXiv Papers**: _Group 3_
