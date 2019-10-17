@@ -1,17 +1,17 @@
-# 20190510
-**Time**: Friday 13:30~15:30
+# 20191018
+**Time**: Friday 15:00~16:00
 
 **Venue**: 1st seminar room, KIAA
 
-**Recent Work**: _Group 4_
+**Recent Work**: 
 
 * 
 
 * 
 
-**ArXiv Papers**: _Group 4_
+**ArXiv Papers**: 
 
-* Xiaotong: [Star formation in galaxies hosting AGN: A flat trend of star-formation rate with X-ray luminosity of galaxies hosting AGN in the SCUBA-2 Cosmology Legacy Survey](https://arxiv.org/abs/1904.07880)
+* 
 
 * 
 
@@ -23,14 +23,9 @@ The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AG
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
 ***
 ### Format: 
-* _**SESSION 1**_: Discuss the recent works of students in one of the research group. Each person 5-10 minutes.
-  * _Group 1_: Mingyang Zhuang, Yulin Zhao, Lulu Zhang 
-  * _Group 2_: Jianan Li, Yali Shao, Qiong Li, Yuanqi Liu
-  * _Group 3_: Jin Wu, Yuanhang Ning, Shu Wang 
-  * _Group 4_: Yuming Fu, Qinchun Ma, Xiaotong Feng
+* _**SESSION 1**_: Discuss recent works. Each person 5-10 minutes.
 
-
-> Any topic relating to the recent work of the student would be worth reporting. The students of each group are free to lead the discussion in any format. Any students not included in the groups are also welcome to join the discussion.
+> Any topic relating to the recent work of the student would be worth reporting. The students are free to lead the discussion in any format. Anyone is welcome to join the discussion.
 
 * _**SESSION 2**_: Discuss the recent papers on the [arXiv](https://arxiv.org/). 
   * Each paper is limited **no more than 2** slides.  Just present the key results.
