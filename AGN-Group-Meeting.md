@@ -39,7 +39,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 * [Black hole masses of weak emission line quasars based on continuum disc-fitting method](https://arxiv.org/abs/1910.06175)
 * [X-ray signatures of the polar dusty gas in AGN](https://arxiv.org/abs/1910.05476)
 * [Quasar and galaxy classification in Gaia Data Release 2](https://arxiv.org/abs/1910.05255)
-* [How Black Holes Stop Their Host Galaxy from Growing Without AGN Feedback](https://arxiv.org/abs/1808.04377)
 * [Searching for Super-Eddington Quasars using a Photon Trapping Accretion Disc Model](https://arxiv.org/abs/1910.05049)
 * [Discovery of Metastable He I* λ10830 Mini-broad Absorption Lines and Very Narrow Paschen α Emission Lines in the ULIRG Quasar IRAS F11119+3257](https://arxiv.org/abs/1910.05068)
 * [Multi-wavelength observations of the triple-peaked AGN Mrk 622](https://arxiv.org/abs/1910.04916)
