@@ -1,13 +1,15 @@
-# 20191018
+# 20191101
 **Time**: Friday 15:00~16:00
 
-**Venue**: 1st seminar room, KIAA
+**Venue**: 1st meeting room, KIAA
 
 **Recent Work**: 
 
-* 
+* Qinchun
 
-* 
+* Xiaotong
+
+* Yuming
 
 **ArXiv Papers**: 
 
