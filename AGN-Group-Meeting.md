@@ -5,8 +5,6 @@
 
 **Recent Work**: 
 
-* Qinchun
-
 * Xiaotong
 
 * Yuming
