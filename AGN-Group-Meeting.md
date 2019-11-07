@@ -1,13 +1,13 @@
-# 20191101
-**Time**: Friday 15:00~16:00
+# 20191108
+**Time**: Friday 13:30~14:30
 
 **Venue**: 1st meeting room, KIAA
 
 **Recent Work**: 
 
-* Xiaotong
+* 
 
-* Yuming
+* 
 
 **ArXiv Papers**: 
 
@@ -15,6 +15,7 @@
 
 * 
 
+**Science Cases**
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
