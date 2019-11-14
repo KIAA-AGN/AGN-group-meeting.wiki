@@ -1,12 +1,17 @@
-# 20191108
-**Time**: Friday 13:30~14:30
+# 20191115
+**Time**: Friday 15:00~16:00
 
 **Venue**: 1st meeting room, KIAA
 
 **Recent Work**: 
 
-* 
-
+* Yuming: CSST white paper science case: gravitationally lensed AGN/QSO.  
+  - Some related papers:
+    - [H0LiCOW XIII. A 2.4% measurement of H0 from lensed quasars: 5.3σ tension between early and late-Universe probes](https://arxiv.org/abs/1907.04869)
+    - [Gravitationally lensed quasars in Gaia – III. 22 new lensed quasars from Gaia data release 2](https://academic.oup.com/mnras/article/483/3/4242/5237725)  
+  - Resources:
+    - H0LiCOW webpage: http://shsuyu.github.io/H0LiCOW/site/#publications
+    - Gravitationally Lensed Quasar Database: https://www.ast.cam.ac.uk/ioa/research/lensedquasars/
 * 
 
 **ArXiv Papers**: 
@@ -14,8 +19,6 @@
 * 
 
 * 
-
-**Science Cases**
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
