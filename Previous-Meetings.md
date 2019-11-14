@@ -1,3 +1,11 @@
+# 20191108
+
+**CSST white paper discussion**
+
+# 20191101
+
+**Recent Work**: Xiaotong, Yuming and Qinchun
+
 # 20190510
 
 **ArXiv Papers**: _Group 4_
