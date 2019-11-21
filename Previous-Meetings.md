@@ -1,3 +1,15 @@
+# 20191115
+
+**Recent Work**: 
+
+* Yuming: CSST white paper science case: gravitationally lensed AGN/QSO.  
+  - Some related papers:
+    - [H0LiCOW XIII. A 2.4% measurement of H0 from lensed quasars: 5.3σ tension between early and late-Universe probes](https://arxiv.org/abs/1907.04869)
+    - [Gravitationally lensed quasars in Gaia – III. 22 new lensed quasars from Gaia data release 2](https://academic.oup.com/mnras/article/483/3/4242/5237725)  
+  - Resources:
+    - H0LiCOW webpage: http://shsuyu.github.io/H0LiCOW/site/#publications
+    - Gravitationally Lensed Quasar Database: https://www.ast.cam.ac.uk/ioa/research/lensedquasars/
+
 # 20191108
 
 **CSST white paper discussion**
