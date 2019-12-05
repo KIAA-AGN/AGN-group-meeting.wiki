@@ -12,7 +12,7 @@
 
 **ArXiv Papers**: _Group 1_
 
-* 
+* Weiwei: [The Large Amplitude X-ray Variability in NGC 7589: Possible Evidence for Accretion Mode Transition](https://arxiv.org/abs/1912.01897)
 
 * 
 
@@ -34,19 +34,10 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 
 ### Division:
 
-* _**Group 1*_:  Minyu Wang, Qiong Li, Yuming Fu, Siwei Zou, Yuxi Duan, Weiwei Xu  
-* _**Group 2*_:  FanLam Ng, Shu wang, Qinchun Ma, Juan Molina, Zhengrong Li  
-* _**Group 3*_:  Huilin Chen, Yuanqi Liu, Jin Wu, Tomonari Michiyama, Zhiwei Pan  
-* _**Group 4*_:  Shuyan Li, Xiaotong Feng, Yucheng Guo, Yongjung Kim, Junjie Jin  
+* _**Group 1**_:  Minyu Wang, Qiong Li, Yuming Fu, Siwei Zou, Yuxi Duan, Weiwei Xu  
+* _**Group 2**_:  FanLam Ng, Shu wang, Qinchun Ma, Juan Molina, Zhengrong Li  
+* _**Group 3**_:  Huilin Chen, Yuanqi Liu, Jin Wu, Tomonari Michiyama, Zhiwei Pan  
+* _**Group 4**_:  Shuyan Li, Xiaotong Feng, Yucheng Guo, Yongjung Kim, Junjie Jin  
 
 ### AGN papers this week:
-* [Revealing the Origin and Cosmic Evolution of Supermassive Black Holes](https://arxiv.org/abs/1910.06346)
-* [Ultra-luminous quasars at redshift z>4.5 from SkyMapper](https://arxiv.org/abs/1910.05856)
-* [A search for optical AGN variability in 35,000 low-mass galaxies with the Palomar Transient Factory](https://arxiv.org/abs/1910.06342)
-* [Black hole masses of weak emission line quasars based on continuum disc-fitting method](https://arxiv.org/abs/1910.06175)
-* [X-ray signatures of the polar dusty gas in AGN](https://arxiv.org/abs/1910.05476)
-* [Quasar and galaxy classification in Gaia Data Release 2](https://arxiv.org/abs/1910.05255)
-* [Searching for Super-Eddington Quasars using a Photon Trapping Accretion Disc Model](https://arxiv.org/abs/1910.05049)
-* [Discovery of Metastable He I* λ10830 Mini-broad Absorption Lines and Very Narrow Paschen α Emission Lines in the ULIRG Quasar IRAS F11119+3257](https://arxiv.org/abs/1910.05068)
-* [Multi-wavelength observations of the triple-peaked AGN Mrk 622](https://arxiv.org/abs/1910.04916)
-* [Physical parameters of the torus for the type 2 Seyfert IC 5063 from mid-IR and X-ray simultaneous spectral fitting](https://arxiv.org/abs/1910.04912)
+* 
