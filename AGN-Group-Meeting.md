@@ -14,7 +14,7 @@
 
 * Weiwei: [The Large Amplitude X-ray Variability in NGC 7589: Possible Evidence for Accretion Mode Transition](https://arxiv.org/abs/1912.01897)
 
-* 
+* Juan: [Do AGN really suppress star formation?](https://arxiv.org/abs/1912.01020)
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
