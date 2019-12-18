@@ -1,8 +1,7 @@
 # 20191220
 **ArXiv Papers**: _Group 3_
 
-* Tomonari Michiyama: [ALMA observations of molecular tori around massive black holes]
-(http://www.aanda.org/10.1051/0004-6361/201834560/pdf)
+* Tomonari Michiyama:  [ALMA observations of molecular tori around massive black holes](http://www.aanda.org/10.1051/0004-6361/201834560/pdf)
 
 # 20191206 
 
