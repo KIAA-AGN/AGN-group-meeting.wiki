@@ -1,25 +1,10 @@
 # 20191220
 **ArXiv Papers**: _Group 3_
 
-* Tomonari Michiyama:  [ALMA observations of molecular tori around massive black holes](http://www.aanda.org/10.1051/0004-6361/201834560/pdf)
+* Tomonari Michiyama:  [ALMA observations of molecular tori around massive black holes](http://www.aanda.org/10.1051/0004-6361/201834560/pdf)  
+
 * Jianan Li:  Recent work - Spatially resolved ISM emissions in the host galaxy of a $z=6.6$ quasar
-# 20191206 
 
-**Time**: Friday 15:00~16:00
-
-**Venue**: 1st meeting room, KIAA
-
-**Recent Work**: _Group 1_
-
-* 
-
-*
-
-**ArXiv Papers**: _Group 1_
-
-* Weiwei: [The Large Amplitude X-ray Variability in NGC 7589: Possible Evidence for Accretion Mode Transition](https://arxiv.org/abs/1912.01897)
-
-* Juan: [Do AGN really suppress star formation?](https://arxiv.org/abs/1912.01020)
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
