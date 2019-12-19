@@ -1,3 +1,15 @@
+# 20191213 
+
+**ArXiv Papers**: _Group 2_
+
+* Juan: [Do AGN really suppress star formation?](https://arxiv.org/abs/1912.01020)
+
+# 20191206 
+
+**ArXiv Papers**: _Group 1_
+
+* Weiwei: [The Large Amplitude X-ray Variability in NGC 7589: Possible Evidence for Accretion Mode Transition](https://arxiv.org/abs/1912.01897)
+
 # 20191115
 
 **Recent Work**: 
