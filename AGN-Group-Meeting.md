@@ -1,16 +1,16 @@
-# 20191220
+# 20191227
 
 **Time**: Friday 15:00~16:00  
 
 **Venue**: 1st meeting room, KIAA  
 
-**ArXiv Papers**: _Group 3_  
+**ArXiv Papers**: _Group 4_  
 
-* Tomonari Michiyama:  [ALMA observations of molecular tori around massive black holes](http://www.aanda.org/10.1051/0004-6361/201834560/pdf)  
+* 
 
-**Recent Work**: _Group 3_
+**Recent Work**: _Group 4_
 
-* Jianan Li:  Recent work - Spatially resolved ISM emissions in the host galaxy of a $z=6.6$ quasar
+* 
 
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
