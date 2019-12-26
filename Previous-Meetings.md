@@ -1,3 +1,16 @@
+# 20191220
+
+**Time**: Friday 15:00~16:00  
+
+**Venue**: 1st meeting room, KIAA  
+
+**ArXiv Papers**: _Group 3_  
+
+* Tomonari Michiyama:  [ALMA observations of molecular tori around massive black holes](http://www.aanda.org/10.1051/0004-6361/201834560/pdf)  
+
+**Recent Work**: _Group 3_
+
+* Jianan Li:  Recent work - Spatially resolved ISM emissions in the host galaxy of a $z=6.6$ quasar
 # 20191213 
 
 **ArXiv Papers**: _Group 2_
