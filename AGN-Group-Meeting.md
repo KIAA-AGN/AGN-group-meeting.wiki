@@ -1,14 +1,14 @@
 # 20191227
 
-**Time**: Friday 15:00~16:00  
+**Time**: Friday 13:30~14:30  
 
 **Venue**: 1st meeting room, KIAA  
 
-**ArXiv Papers**: _Group 4_  
+**ArXiv Papers**: _Group 1_  
 
-* Xiaotong: Brief introduction of the Data Analysis Pipeline for the SDSS-IV MaNGA IFU Galaxy Survey([AJ, 158, 231](https://ui.adsabs.harvard.edu/abs/2019AJ....158..231W/abstract),[AJ, 158, 160](https://ui.adsabs.harvard.edu/abs/2019AJ....158..160B/abstract))
+* 
 
-**Recent Work**: _Group 4_
+**Recent Work**: _Group 1_
 
 * 
 
