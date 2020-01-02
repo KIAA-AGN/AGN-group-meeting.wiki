@@ -1,3 +1,10 @@
+# 20191227 
+
+**ArXiv Papers**: _Group 4_  
+
+* Xiaotong: Brief introduction of the Data Analysis Pipeline for the SDSS-IV MaNGA IFU Galaxy Survey([AJ, 158, 231](https://ui.adsabs.harvard.edu/abs/2019AJ....158..231W/abstract),[AJ, 158, 160](https://ui.adsabs.harvard.edu/abs/2019AJ....158..160B/abstract))
+
+
 # 20191220
 
 **Time**: Friday 15:00~16:00  
