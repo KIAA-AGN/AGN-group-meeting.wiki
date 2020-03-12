@@ -1,16 +1,18 @@
-# 20200103
+# 20200313
 
-**Time**: Friday 13:30~14:30  
+**Time**: Friday 15:00~16:00  
 
-**Venue**: 1st meeting room, KIAA  
+**Venue**: ZOOM  
 
-**ArXiv Papers**: _Group 1_  
+**Topic talks**: _Group 1_  
 
+* Yuming: Study the Milky Way gas with optical absorption lines of background quasars' spectra. Based on: 
+          1. [Ca II and Na I absorption signatures from extraplanar gas in the halo of the Milky Way](https://www.aanda.org/articles/aa/abs/2008/32/aa9067-07/aa9067-07.html) & 
+          2. [An absorption-selected survey of neutral gas in the Milky Way halo](https://www.aanda.org/articles/aa/abs/2012/06/aa18673-11/aa18673-11.html)
+         
 * 
 
-**Recent Work**: _Group 1_
-
-* 
+**Discussions on the group meeting format, future topics and so on.**
 
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
@@ -19,7 +21,8 @@ The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AG
 
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
 ***
-### Format: 
+### Format (Below listed is the old format. From the spring semester of 2020, we will gradually switch to topic talks and discussions.): 
+
 * _**SESSION 1**_: Discuss recent works. Each person 5-15 minutes.
 
 > Any topic relating to the recent work of the student would be worth reporting. The students are free to lead the discussion in any format. Anyone is welcome to join the discussion.
@@ -29,12 +32,9 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
   * List the paper link above.
   * All the papers relating to the AGN in the passing week would be listed below. Everyone please help to update the list.  
 
-### Division:
+### Subgroup division:
 
-* _**Group 1**_:  Minyu Wang, Qiong Li, Yuming Fu, Siwei Zou, Yuxi Duan, Weiwei Xu  
-* _**Group 2**_:  FanLam Ng, Shu wang, Qinchun Ma, Juan Molina, Zhengrong Li  
-* _**Group 3**_:  Huilin Chen, Yuanqi Liu, Jin Wu, Tomonari Michiyama, Zhiwei Pan  
-* _**Group 4**_:  Shuyan Li, Xiaotong Feng, Yucheng Guo, Yongjung Kim, Junjie Jin  
+* _**Group 1**_:  Jin Wu, Siwei Zou, Huilin Chen, Yuming Fu, Yongjung Kim, Qiong Li, Zhengrong Li  
+* _**Group 2**_:  Shu wang, Junjie Jin, Shuyan Li, Zhiwei Pan, Yuxi Duan, Qinchun Ma, Weiwei Xu  
+* _**Group 3**_:  Yuanqi Liu, Tomonari Michiyama, Minyu Wang, Yucheng Guo, FanLam Ng, Xiaotong Feng, Juan Molina, Jianan Li  
 
-### AGN papers this week:
-* 
