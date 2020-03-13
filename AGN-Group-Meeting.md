@@ -41,4 +41,6 @@ A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/
 ### Topics
 
 ## 1. The star formation rate of AGN hosts
-## 2. 
+## 2. Recent studies on changing-look AGN (CL-AGN)
+## 3. IFU study of AGN
+## 4. AGN accretion disks 
