@@ -18,9 +18,9 @@ The records of previous group meetings are [HERE](https://github.com/KIAA-AGN/AG
 A simple manual on how to edit the wiki page is [HERE](https://www.evernote.com/l/Ae6krVydAipN4ItihKOrsZJrOheiYKAKdmY)
 ***
 ### Formats: 
-## Topic talks.
-## Working progress.
-## [ArXiv](https://arxiv.org/) paper sharing.
+* Topic talks.
+* Working progress.
+* [ArXiv](https://arxiv.org/) paper sharing.
 
 Each subgroup will lead the meeting in turn.
 
