@@ -8,7 +8,7 @@
 
 **Topic talks**: _Group 2_  
 
-* 
+*  Junjie: [Gemini Imaging of the Host Galaxies of Changing-Look Quasars](https://ui.adsabs.harvard.edu/abs/2019ApJ...876...75C/abstract)
          
 * 
 
