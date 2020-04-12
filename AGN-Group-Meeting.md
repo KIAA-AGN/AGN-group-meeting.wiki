@@ -1,4 +1,4 @@
-# 20200403
+# 20200417
 
 **Time**: Friday 15:00~16:00  
 
@@ -6,9 +6,9 @@
 
 **Main Topic**:
 
-**Topic talks**: _Group 2_  
+**Topic talks**: _Group 3_  
 
-*  Junjie: [Gemini Imaging of the Host Galaxies of Changing-Look Quasars](https://ui.adsabs.harvard.edu/abs/2019ApJ...876...75C/abstract)
+*  
          
 * 
 
