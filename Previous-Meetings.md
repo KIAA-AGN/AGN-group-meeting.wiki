@@ -1,3 +1,15 @@
+# 20200403
+
+**Time**: Friday 15:00~16:00  
+
+**Venue**: ZOOM  
+
+**Main Topic**:
+
+**Topic talks**: _Group 2_  
+
+*  Junjie: [Gemini Imaging of the Host Galaxies of Changing-Look Quasars](https://ui.adsabs.harvard.edu/abs/2019ApJ...876...75C/abstract)
+
 # 20200313
 
 **Time**: Friday 15:00~16:00  
@@ -9,8 +21,6 @@
 * Yuming: Study the Milky Way gas with optical absorption lines of background quasars' spectra. Based on: 
           1. [Ca II and Na I absorption signatures from extraplanar gas in the halo of the Milky Way](https://www.aanda.org/articles/aa/abs/2008/32/aa9067-07/aa9067-07.html) & 
           2. [An absorption-selected survey of neutral gas in the Milky Way halo](https://www.aanda.org/articles/aa/abs/2012/06/aa18673-11/aa18673-11.html)
-         
-* 
 
 **Discussions on the group meeting format, future topics and so on.**
 
