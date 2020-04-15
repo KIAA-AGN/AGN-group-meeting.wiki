@@ -8,7 +8,9 @@
 
 **Topic talks**: _Group 3_  
 
-* Yuanqi Liu: work progress -- constrain the radio-loud fraction at z~6 with new radio observations
+*
+
+* Working progress -- Yuanqi Liu: constrain the radio-loud fraction at z~6 with new radio observations
          
 * 
 
