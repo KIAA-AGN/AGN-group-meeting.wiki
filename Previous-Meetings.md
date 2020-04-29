@@ -1,3 +1,16 @@
+# 20200417
+
+**Time**: Friday 15:00~16:00  
+
+**Venue**: ZOOM  
+
+**Main Topic**:
+
+**Topic talks**: _Group 3_  
+
+* Working progress -- Yuanqi Liu: constrain the radio-loud fraction at z~6 with new radio observations
+         
+
 # 20200403
 
 **Time**: Friday 15:00~16:00  
