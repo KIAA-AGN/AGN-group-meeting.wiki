@@ -1,16 +1,14 @@
-# 20200417
+# 20200508
 
 **Time**: Friday 15:00~16:00  
 
 **Venue**: ZOOM  
 
-**Main Topic**:
+**Main Topic**: AGN surveys
 
-**Topic talks**: _Group 3_  
+**Topic talks**: _Group 1_  
 
 *
-
-* Working progress -- Yuanqi Liu: constrain the radio-loud fraction at z~6 with new radio observations
          
 * 
 
