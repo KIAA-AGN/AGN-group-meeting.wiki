@@ -8,7 +8,7 @@
 
 **Topic talks**: _Group 1_  
 
-*
+* Yuming: Quasars behind the Galactic Plane -- Recent Progress
          
 * 
 
