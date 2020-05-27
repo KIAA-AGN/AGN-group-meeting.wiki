@@ -1,14 +1,14 @@
-# 20200515
+# 20200529
 
 **Time**: Friday 15:00~16:00  
 
-**Venue**: ZOOM  
+**Venue**: WebEx  
 
-**Main Topic**: AGN surveys
+**Main Topic**: 
 
-**Topic talks**: _Group 1_  
+**Topic talks**: _Group 2_  
 
-* Yuming: Quasars behind the Galactic Plane -- Recent Progress
+* 
          
 * 
 
