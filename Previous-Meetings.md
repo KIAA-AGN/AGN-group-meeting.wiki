@@ -1,3 +1,15 @@
+# 20200529
+
+**Time**: Friday 15:00~16:00  
+
+**Venue**: WebEx  
+
+**Main Topic**: 
+
+**Topic talks**: _Group 2_  
+
+* Zhiwei: Work introduction 
+         
 # 20200515
 
 **Time**: Friday 15:00~16:00  
