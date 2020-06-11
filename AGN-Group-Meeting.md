@@ -42,7 +42,7 @@ Each subgroup will lead the meeting in turn.
 
 - [Circumnuclear Molecular Gas in Low-redshift Quasars and Matched Star-forming Galaxies](https://arxiv.org/abs/2006.03072)
 
-- [On the AGN nature of two UV bright sources at z_spec~5.5 in the CANDELS fields: an update of the AGN space density at M1450~-22.5](https://arxiv.org/abs/2006.02451)
+- [On the AGN nature of two UV bright sources at z_spec\~5.5 in the CANDELS fields: an update of the AGN space density at M1450\~-22.5](https://arxiv.org/abs/2006.02451)
 
 ### Topics
 
