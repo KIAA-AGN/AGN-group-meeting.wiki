@@ -1,4 +1,4 @@
-# 20200529
+# 20200612
 
 **Time**: Friday 15:00~16:00  
 
@@ -6,9 +6,9 @@
 
 **Main Topic**: 
 
-**Topic talks**: _Group 2_  
+**Topic talks**: _Group 3_  
 
-* Zhiwei: Work introduction 
+*  
          
 * 
 
