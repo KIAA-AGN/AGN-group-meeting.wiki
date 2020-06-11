@@ -32,6 +32,18 @@ Each subgroup will lead the meeting in turn.
 * _**Group 2**_:  Shu wang, Junjie Jin, Shuyan Li, Zhiwei Pan, Yuxi Duan, Qinchun Ma, Weiwei Xu.
 * _**Group 3**_:  Yuanqi Liu, Tomonari Michiyama, Minyu Wang, Yucheng Guo, FanLam Ng, Xiaotong Feng, Juan Molina, Jianan Li.
 
+### Recommended papers
+
+## Call for speakers
+
+- [The Sloan Digital Sky Survey Reverberation Mapping Project: The M_BH-Host Relations at 0.2<z<0.6 from Reverberation Mapping and Hubble Space Telescope Imaging](https://arxiv.org/abs/2006.02522)
+
+- [Survey of Extremely High-velocity Outflows in Sloan Digital Sky Survey Quasars](https://arxiv.org/abs/2006.05633)
+
+- [Circumnuclear Molecular Gas in Low-redshift Quasars and Matched Star-forming Galaxies](https://arxiv.org/abs/2006.03072)
+
+- [On the AGN nature of two UV bright sources at z_spec~5.5 in the CANDELS fields: an update of the AGN space density at M1450~-22.5](https://arxiv.org/abs/2006.02451)
+
 ### Topics
 
 ## 1. Correlation (or no correlation) between AGN activity and host galaxy star formation rate
