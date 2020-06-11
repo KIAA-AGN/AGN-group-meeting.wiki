@@ -32,9 +32,9 @@ Each subgroup will lead the meeting in turn.
 * _**Group 2**_:  Shu wang, Junjie Jin, Shuyan Li, Zhiwei Pan, Yuxi Duan, Qinchun Ma, Weiwei Xu.
 * _**Group 3**_:  Yuanqi Liu, Tomonari Michiyama, Minyu Wang, Yucheng Guo, FanLam Ng, Xiaotong Feng, Juan Molina, Jianan Li.
 
-### Recommended papers
+## Recommended papers
 
-## Call for speakers
+### Call for speakers
 
 - [The Sloan Digital Sky Survey Reverberation Mapping Project: The M_BH-Host Relations at 0.2<z<0.6 from Reverberation Mapping and Hubble Space Telescope Imaging](https://arxiv.org/abs/2006.02522)
 
