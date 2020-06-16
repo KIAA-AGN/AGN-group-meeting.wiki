@@ -1,16 +1,18 @@
-# 20200612
+# 20200619
 
 **Time**: Friday 15:00~16:00  
 
 **Venue**: WebEx  
 
-**Main Topic**: 
-
-**Topic talks**: _Group 3_  
+**Arxiv paper**: _Group 3_  
 
 *  
-         
+*
+
+**Recent progress**: _Group 3_  
+
 * 
+*
 
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
