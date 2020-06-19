@@ -6,12 +6,12 @@
 
 **Arxiv paper**: _Group 3_  
 
-*  
+* Xiaotong Feng: 
 *
 
 **Recent progress**: _Group 3_  
 
-* New radio continuum observations of J0100+2802 --Yuanqi Liu
+* Yuanqi Liu: New radio continuum observations of J0100+2802 
 *
 
 
