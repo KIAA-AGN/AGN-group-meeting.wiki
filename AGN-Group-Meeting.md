@@ -6,7 +6,8 @@
 
 **Arxiv paper**: _Group 3_  
 
-* Xiaotong Feng: 
+* Xiaotong Feng: [High-redshift Extreme Variability Quasars from Sloan Digital Sky Survey Multi-Epoch Spectroscopy
+](https://arxiv.org/abs/2006.08645)
 *
 
 **Recent progress**: _Group 3_  
