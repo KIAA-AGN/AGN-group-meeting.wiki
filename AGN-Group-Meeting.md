@@ -1,18 +1,17 @@
-# 20200619
+# 20200703
 
 **Time**: Friday 15:00~16:00  
 
 **Venue**: WebEx  
 
-**Arxiv paper**: _Group 3_  
+**Arxiv paper**: _Group 1_  
 
-* Xiaotong Feng: [High-redshift Extreme Variability Quasars from Sloan Digital Sky Survey Multi-Epoch Spectroscopy
-](https://arxiv.org/abs/2006.08645)
+* 
 *
 
-**Recent progress**: _Group 3_  
+**Recent progress**: _Group 1_  
 
-* Yuanqi Liu: New radio continuum observations of J0100+2802 
+* 
 *
 
 
