@@ -6,7 +6,8 @@
 
 **Arxiv paper**: _Group 1_  
 
-* 
+* Yuming: [Candidate Electromagnetic Counterpart to the Binary Black Hole Merger Gravitational Wave Event S190521g
+](https://arxiv.org/abs/2006.14122)
 *
 
 **Recent progress**: _Group 1_  
