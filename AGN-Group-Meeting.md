@@ -1,16 +1,15 @@
-# 20200703
+# 20200925
 
 **Time**: Friday 15:00~16:00  
 
-**Venue**: WebEx  
+**Venue**: WebEx + KIAA 1st meeting room 
 
-**Arxiv paper**: _Group 1_  
+**Arxiv paper**:   
 
-* Yuming: [Candidate Electromagnetic Counterpart to the Binary Black Hole Merger Gravitational Wave Event S190521g
-](https://arxiv.org/abs/2006.14122)
+* 
 *
 
-**Recent progress**: _Group 1_  
+**Recent progress**:  
 
 * 
 *
