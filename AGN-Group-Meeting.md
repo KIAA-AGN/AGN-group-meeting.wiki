@@ -4,7 +4,7 @@
 
 **Venue**: WebEx + KIAA 1st meeting room 
 
-**Arxiv paper**:   
+**Paper discussion**:   
 
 * Yuxuan
 *
