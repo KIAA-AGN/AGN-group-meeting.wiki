@@ -11,7 +11,7 @@
 
 **Recent progress**:  
 
-* Yuxuan
+* Yuxuan: QSO's slitless spectra in 3D-HST survey
 *
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
