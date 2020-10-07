@@ -1,3 +1,17 @@
+# 20200925
+
+**Time**: Friday 15:00~16:00  
+
+**Venue**: WebEx + KIAA 1st meeting room 
+
+**Paper discussion**:   
+
+* Xiaotong
+
+**Recent progress**:  
+
+* Yuxuan: QSO's slitless spectra in 3D-HST survey
+
 # 20200703
 
 **Time**: Friday 15:00~16:00  
