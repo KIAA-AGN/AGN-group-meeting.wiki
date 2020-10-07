@@ -6,7 +6,7 @@
 
 **Paper discussion**:   
 
-* Yuming: 
+* Yuming: Introducing SDSS DR16Q [(The Sloan Digital Sky Survey Quasar Catalog: Sixteenth Data Release)](https://ui.adsabs.harvard.edu/abs/2020ApJS..250....8L/abstract)
 * Qinchun: 
 
 **Recent progress**:  
