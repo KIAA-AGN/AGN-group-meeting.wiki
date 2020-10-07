@@ -1,4 +1,4 @@
-# 20200925
+# 20201009
 
 **Time**: Friday 15:00~16:00  
 
@@ -6,12 +6,12 @@
 
 **Paper discussion**:   
 
-* Xiaotong
-*
+* Yuming: 
+* Qinchun: 
 
 **Recent progress**:  
 
-* Yuxuan: QSO's slitless spectra in 3D-HST survey
+* 
 *
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
