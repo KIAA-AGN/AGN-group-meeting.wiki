@@ -1,4 +1,4 @@
-# 20201009
+# 20201023
 
 **Time**: Friday 15:00~16:00  
 
@@ -6,8 +6,8 @@
 
 **Paper discussion**:   
 
-* Yuming: Introducing SDSS DR16Q [(The Sloan Digital Sky Survey Quasar Catalog: Sixteenth Data Release)](https://ui.adsabs.harvard.edu/abs/2020ApJS..250....8L/abstract)
-* Qinchun: [The Sloan Digital Sky Survey Reverberation Mapping Project: MgII Lag Results from Four Years of Monitoring](https://arxiv.org/abs/2005.03663)
+* 
+*
 
 **Recent progress**:  
 
