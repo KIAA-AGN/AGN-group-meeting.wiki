@@ -4,6 +4,10 @@
 
 **Venue**: WebEx + KIAA 1st meeting room 
 
+**Useful tools**:
+
+*
+
 **Paper discussion**:   
 
 * 
