@@ -6,7 +6,7 @@
 
 **Useful tools**:
 
-*
+*Zhiwei Pan (two python packages about quasar spectrums: SIMQSO & PyQSOFit)
 
 **Paper discussion**:   
 
