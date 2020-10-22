@@ -8,13 +8,12 @@
 
 * Zhiwei Pan: two python packages about quasar spectrums ([SIMQSO](https://github.com/imcgreer/simqso) & [PyQSOFit](https://github.com/legolason/PyQSOFit))
 
+* Qinyue Fei: [3D Barolo](https://bbarolo.readthedocs.io/en/latest/)
+
 **Paper discussion**:  
 
-*
 
-**Recent progress**:  
-
-*
+**Recent progress**:
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
