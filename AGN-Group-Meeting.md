@@ -1,19 +1,16 @@
-# 20201023
+# 20201106
 
 **Time**: Friday 15:00~16:00  
 
 **Venue**: WebEx + KIAA 1st meeting room 
 
-**Useful tools**:
-
-* Zhiwei Pan: two python packages about quasar spectrums ([SIMQSO](https://github.com/imcgreer/simqso) & [PyQSOFit](https://github.com/legolason/PyQSOFit))
-
-* Qinyue Fei: [3D Barolo](https://bbarolo.readthedocs.io/en/latest/)
-
 **Paper discussion**:  
 
+* Chengqi: [Host galaxy properties of changing-look AGNs revealed in the MaNGA survey](https://academic.oup.com/mnras/article/498/3/3985/5899069)
 
 **Recent progress**:
+
+* Junjie: 
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
