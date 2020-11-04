@@ -1,3 +1,16 @@
+# 20201023
+
+**Time**: Friday 15:00~16:00  
+
+**Venue**: WebEx + KIAA 1st meeting room 
+
+**Useful tools**:
+
+* Zhiwei Pan: two python packages about quasar spectrums ([SIMQSO](https://github.com/imcgreer/simqso) & [PyQSOFit](https://github.com/legolason/PyQSOFit))
+
+* Qinyue Fei: [3D Barolo](https://bbarolo.readthedocs.io/en/latest/)
+
+
 # 20201009
 
 **Time**: Friday 15:00~16:00  
