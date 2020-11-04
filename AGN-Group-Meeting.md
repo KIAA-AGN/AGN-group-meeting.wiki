@@ -27,9 +27,8 @@ Each subgroup will lead the meeting in turn.
 
 ### Subgroup division:
 
-* _**Group 1**_:  Jin Wu, Siwei Zou, Huilin Chen, Yuming Fu, Yongjung Kim, Qiong Li, Zhengrong Li, Yuanhang Ning. 
-* _**Group 2**_:  Shu wang, Junjie Jin, Shuyan Li, Zhiwei Pan, Yuxi Duan, Qinchun Ma, Weiwei Xu.
-* _**Group 3**_:  Yuanqi Liu, Tomonari Michiyama, Minyu Wang, Yucheng Guo, FanLam Ng, Xiaotong Feng, Juan Molina, Jianan Li.
+* _**Group 1**_:  
+* _**Group 2**_:  
 
 ## Recommended papers
 
