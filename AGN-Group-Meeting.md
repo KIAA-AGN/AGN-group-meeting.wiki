@@ -4,6 +4,8 @@
 
 **Venue**: WebEx + KIAA 1st meeting room 
 
+**Topic**: Host galaxy properties of changing-look AGNs
+
 **Paper discussion**:  
 
 * Chengqi: [Host galaxy properties of changing-look AGNs revealed in the MaNGA survey](https://academic.oup.com/mnras/article/498/3/3985/5899069)
