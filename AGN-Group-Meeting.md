@@ -12,8 +12,8 @@
 
 **Recent progress**:
 
-* Junjie: [MUSE observations of a changing-look AGN I: The re-appearance of the broad emission lines
-arXiv:1903.08696v2]
+* Junjie: [MUSE observations of a changing-look AGN I: The re-appearance of the broad emission lines]
+(https://arxiv.org/pdf/1903.08696.pdf)
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
