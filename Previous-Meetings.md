@@ -1,3 +1,20 @@
+# 20201106
+
+**Time**: Friday 15:00~16:00  
+
+**Venue**: WebEx + KIAA 1st meeting room 
+
+**Topic**: Host galaxy properties of changing-look AGNs
+
+**Paper discussion**:  
+
+* Chengqi: Host galaxy properties of changing-look AGNs revealed in the MaNGA survey(https://academic.oup.com/mnras/article/498/3/3985/5899069)
+
+**Recent progress**:
+
+* Junjie: [MUSE observations of a changing-look AGN I: The re-appearance of the broad emission lines]
+(https://arxiv.org/pdf/1903.08696.pdf)
+
 # 20201023
 
 **Time**: Friday 15:00~16:00  
