@@ -34,19 +34,19 @@ Each subgroup will lead the meeting in turn.
 
 ### Call for speakers
 
-- 1. [An AMUSING Look at the Host of the Periodic Nuclear Transient ASASSN-14ko Reveals a Second AGN
+1. [An AMUSING Look at the Host of the Periodic Nuclear Transient ASASSN-14ko Reveals a Second AGN
 ](https://arxiv.org/abs/2011.05998)
 
-- 2. [Low-redshift quasars in the SDSS Stripe 82 II: associated companion galaxies and signature of star formation
+2. [Low-redshift quasars in the SDSS Stripe 82 II: associated companion galaxies and signature of star formation
 ](https://arxiv.org/abs/2011.06448)
 
-- 3. [Discovering Strongly-lensed QSOs From Unresolved Light Curves](https://arxiv.org/abs/2011.04667)
+3. [Discovering Strongly-lensed QSOs From Unresolved Light Curves](https://arxiv.org/abs/2011.04667)
 
-- 4. [The black hole mass of the z=2.805 multiply imaged quasar SDSS J2222+2745 from velocity-resolved time lags of the CIV emission line](https://arxiv.org/abs/2011.02007)
+4. [The black hole mass of the z=2.805 multiply imaged quasar SDSS J2222+2745 from velocity-resolved time lags of the CIV emission line](https://arxiv.org/abs/2011.02007)
 
-- 5. [Magnetic flux inversion in a peculiar changing look AGN](https://arxiv.org/abs/2011.01954)
+5. [Magnetic flux inversion in a peculiar changing look AGN](https://arxiv.org/abs/2011.01954)
 
-- 6. [Kiloparsec-scale ALMA Imaging of [CII] and Dust continuum Emission of 27 Quasar Host Galaxies at z~ 6](https://arxiv.org/abs/2010.14874)
+6. [Kiloparsec-scale ALMA Imaging of [CII] and Dust continuum Emission of 27 Quasar Host Galaxies at z~ 6](https://arxiv.org/abs/2010.14874)
 
 
 ### Previous
