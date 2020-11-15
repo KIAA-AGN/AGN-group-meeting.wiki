@@ -44,6 +44,10 @@ Each subgroup will lead the meeting in turn.
 
 - 4. [The black hole mass of the z=2.805 multiply imaged quasar SDSS J2222+2745 from velocity-resolved time lags of the CIV emission line](https://arxiv.org/abs/2011.02007)
 
+- 5. [Magnetic flux inversion in a peculiar changing look AGN](https://arxiv.org/abs/2011.01954)
+
+- 6. [Kiloparsec-scale ALMA Imaging of [CII] and Dust continuum Emission of 27 Quasar Host Galaxies at z~ 6](https://arxiv.org/abs/2010.14874)
+
 
 ### Previous
 
