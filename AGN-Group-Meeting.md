@@ -6,7 +6,8 @@
 
 **Paper discussion**:  
 
-* 
+* Yuxuan [An AMUSING Look at the Host of the Periodic Nuclear Transient ASASSN-14ko Reveals a Second AGN
+](https://arxiv.org/abs/2011.05998)
 
 **Recent progress**:
 
