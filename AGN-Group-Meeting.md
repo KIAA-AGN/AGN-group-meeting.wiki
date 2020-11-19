@@ -35,9 +35,6 @@ Each subgroup will lead the meeting in turn.
 
 ### Call for speakers
 
-1. [An AMUSING Look at the Host of the Periodic Nuclear Transient ASASSN-14ko Reveals a Second AGN
-](https://arxiv.org/abs/2011.05998)
-
 2. [Low-redshift quasars in the SDSS Stripe 82 II: associated companion galaxies and signature of star formation
 ](https://arxiv.org/abs/2011.06448)
 
@@ -51,6 +48,9 @@ Each subgroup will lead the meeting in turn.
 
 
 ### Previous
+
+- [An AMUSING Look at the Host of the Periodic Nuclear Transient ASASSN-14ko Reveals a Second AGN
+](https://arxiv.org/abs/2011.05998)
 
 - [The Sloan Digital Sky Survey Reverberation Mapping Project: The M_BH-Host Relations at 0.2<z<0.6 from Reverberation Mapping and Hubble Space Telescope Imaging](https://arxiv.org/abs/2006.02522)
 
