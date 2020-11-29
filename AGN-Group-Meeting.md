@@ -1,4 +1,4 @@
-# 20201120
+# 20201204
 
 **Time**: Friday 15:00~16:00  
 
@@ -6,8 +6,8 @@
 
 **Paper discussion**:  
 
-* Yuxuan: [An AMUSING Look at the Host of the Periodic Nuclear Transient ASASSN-14ko Reveals a Second AGN
-](https://arxiv.org/abs/2011.05998)
+* Weiyang: [Low-redshift quasars in the SDSS Stripe 82 II: associated companion galaxies and signature of star formation
+](https://arxiv.org/abs/2011.06448)
 
 **Recent progress**:
 
@@ -34,9 +34,6 @@ Each subgroup will lead the meeting in turn.
 ## Recommended papers
 
 ### Call for speakers
-
-2. [Low-redshift quasars in the SDSS Stripe 82 II: associated companion galaxies and signature of star formation
-](https://arxiv.org/abs/2011.06448)
 
 3. [Discovering Strongly-lensed QSOs From Unresolved Light Curves](https://arxiv.org/abs/2011.04667)
 
