@@ -1,3 +1,14 @@
+# 20201120
+
+**Time**: Friday 15:00~16:00  
+
+**Venue**: WebEx + KIAA 1st meeting room 
+
+**Paper discussion**:  
+
+* Yuxuan: [An AMUSING Look at the Host of the Periodic Nuclear Transient ASASSN-14ko Reveals a Second AGN
+](https://arxiv.org/abs/2011.05998)
+
 # 20201106
 
 **Time**: Friday 15:00~16:00  
