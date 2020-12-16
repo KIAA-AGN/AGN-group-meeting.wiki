@@ -11,7 +11,7 @@
 
 **Recent progress**:
 
-* Yuanqi
+* 
 
 Edit the agenda [HERE](https://github.com/KIAA-AGN/AGN-group-meeting/wiki/AGN-Group-Meeting)
 
