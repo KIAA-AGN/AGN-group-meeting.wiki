@@ -1,3 +1,14 @@
+# 20210108
+
+**Time**: Friday 15:30~16:30  
+
+**Venue**: WebEx 
+
+**Paper discussion**:  
+
+* Yuanqi: [FR-type radio sources at 3 GHz VLA-COSMOS: Relation to physical properties and large-scale environment](https://ui.adsabs.harvard.edu/abs/2020arXiv200910721V/abstract)
+
+
 # 20201218
 
 **Time**: Friday 15:00~16:00  
